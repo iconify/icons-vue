@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/iconaut",
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "homepage": "https://icon-sets.iconify.design/iconaut/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -661,6 +661,54 @@
     "./align-center-solid": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/align-center-solid.vue"
+    },
+    "./align-horizontal-justify-center": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/align-horizontal-justify-center.vue"
+    },
+    "./align-horizontal-justify-center-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/align-horizontal-justify-center-duo.vue"
+    },
+    "./align-horizontal-justify-center-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/align-horizontal-justify-center-duotone.vue"
+    },
+    "./align-horizontal-justify-center-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/align-horizontal-justify-center-solid.vue"
+    },
+    "./align-horizontal-justify-end": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/align-horizontal-justify-end.vue"
+    },
+    "./align-horizontal-justify-end-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/align-horizontal-justify-end-duo.vue"
+    },
+    "./align-horizontal-justify-end-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/align-horizontal-justify-end-duotone.vue"
+    },
+    "./align-horizontal-justify-end-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/align-horizontal-justify-end-solid.vue"
+    },
+    "./align-horizontal-justify-start": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/align-horizontal-justify-start.vue"
+    },
+    "./align-horizontal-justify-start-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/align-horizontal-justify-start-duo.vue"
+    },
+    "./align-horizontal-justify-start-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/align-horizontal-justify-start-duotone.vue"
+    },
+    "./align-horizontal-justify-start-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/align-horizontal-justify-start-solid.vue"
     },
     "./align-horizontal-space-between": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3634,9 +3682,41 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/border-inside-duotone.vue"
     },
+    "./border-inside-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/border-inside-horizontal.vue"
+    },
+    "./border-inside-horizontal-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/border-inside-horizontal-duo.vue"
+    },
+    "./border-inside-horizontal-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/border-inside-horizontal-duotone.vue"
+    },
+    "./border-inside-horizontal-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/border-inside-horizontal-solid.vue"
+    },
     "./border-inside-solid": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/border-inside-solid.vue"
+    },
+    "./border-inside-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/border-inside-vertical.vue"
+    },
+    "./border-inside-vertical-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/border-inside-vertical-duo.vue"
+    },
+    "./border-inside-vertical-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/border-inside-vertical-duotone.vue"
+    },
+    "./border-inside-vertical-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/border-inside-vertical-solid.vue"
     },
     "./border-left": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3906,6 +3986,22 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/brain-duotone.vue"
     },
+    "./brain-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/brain-off.vue"
+    },
+    "./brain-off-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/brain-off-duo.vue"
+    },
+    "./brain-off-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/brain-off-duotone.vue"
+    },
+    "./brain-off-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/brain-off-solid.vue"
+    },
     "./brain-solid": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/brain-solid.vue"
@@ -3953,6 +4049,22 @@
     "./briefcase-duotone": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/briefcase-duotone.vue"
+    },
+    "./briefcase-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/briefcase-off.vue"
+    },
+    "./briefcase-off-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/briefcase-off-duo.vue"
+    },
+    "./briefcase-off-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/briefcase-off-duotone.vue"
+    },
+    "./briefcase-off-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/briefcase-off-solid.vue"
     },
     "./briefcase-solid": {
       "types": "./types/dd0bq22g.d.ts",
@@ -6450,6 +6562,22 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/clapperboard-duotone.vue"
     },
+    "./clapperboard-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clapperboard-off.vue"
+    },
+    "./clapperboard-off-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clapperboard-off-duo.vue"
+    },
+    "./clapperboard-off-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clapperboard-off-duotone.vue"
+    },
+    "./clapperboard-off-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clapperboard-off-solid.vue"
+    },
     "./clapperboard-solid": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/clapperboard-solid.vue"
@@ -8370,6 +8498,38 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/diamond-duotone.vue"
     },
+    "./diamond-minus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/diamond-minus.vue"
+    },
+    "./diamond-minus-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/diamond-minus-duo.vue"
+    },
+    "./diamond-minus-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/diamond-minus-duotone.vue"
+    },
+    "./diamond-minus-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/diamond-minus-solid.vue"
+    },
+    "./diamond-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/diamond-plus.vue"
+    },
+    "./diamond-plus-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/diamond-plus-duo.vue"
+    },
+    "./diamond-plus-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/diamond-plus-duotone.vue"
+    },
+    "./diamond-plus-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/diamond-plus-solid.vue"
+    },
     "./diamond-solid": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/diamond-solid.vue"
@@ -9125,6 +9285,22 @@
     "./egg-solid": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/egg-solid.vue"
+    },
+    "./eighth-note-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eighth-note-plus.vue"
+    },
+    "./eighth-note-plus-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eighth-note-plus-duo.vue"
+    },
+    "./eighth-note-plus-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eighth-note-plus-duotone.vue"
+    },
+    "./eighth-note-plus-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eighth-note-plus-solid.vue"
     },
     "./eject": {
       "types": "./types/dd0bq22g.d.ts",
@@ -10193,6 +10369,22 @@
     "./film-duotone": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/film-duotone.vue"
+    },
+    "./film-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/film-plus.vue"
+    },
+    "./film-plus-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/film-plus-duo.vue"
+    },
+    "./film-plus-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/film-plus-duotone.vue"
+    },
+    "./film-plus-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/film-plus-solid.vue"
     },
     "./film-solid": {
       "types": "./types/dd0bq22g.d.ts",
@@ -11545,6 +11737,22 @@
     "./gamepad": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/gamepad.vue"
+    },
+    "./gamepad-directional": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gamepad-directional.vue"
+    },
+    "./gamepad-directional-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gamepad-directional-duo.vue"
+    },
+    "./gamepad-directional-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gamepad-directional-duotone.vue"
+    },
+    "./gamepad-directional-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gamepad-directional-solid.vue"
     },
     "./gamepad-duo": {
       "types": "./types/dd0bq22g.d.ts",
@@ -13026,6 +13234,22 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/history-duotone.vue"
     },
+    "./history-pause": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/history-pause.vue"
+    },
+    "./history-pause-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/history-pause-duo.vue"
+    },
+    "./history-pause-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/history-pause-duotone.vue"
+    },
+    "./history-pause-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/history-pause-solid.vue"
+    },
     "./history-solid": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/history-solid.vue"
@@ -13449,6 +13673,22 @@
     "./inbox": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/inbox.vue"
+    },
+    "./inbox-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/inbox-check.vue"
+    },
+    "./inbox-check-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/inbox-check-duo.vue"
+    },
+    "./inbox-check-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/inbox-check-duotone.vue"
+    },
+    "./inbox-check-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/inbox-check-solid.vue"
     },
     "./inbox-dot": {
       "types": "./types/dd0bq22g.d.ts",
@@ -14018,6 +14258,22 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/laptop-duotone.vue"
     },
+    "./laptop-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/laptop-off.vue"
+    },
+    "./laptop-off-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/laptop-off-duo.vue"
+    },
+    "./laptop-off-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/laptop-off-duotone.vue"
+    },
+    "./laptop-off-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/laptop-off-solid.vue"
+    },
     "./laptop-solid": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/laptop-solid.vue"
@@ -14566,6 +14822,54 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/line-height-solid.vue"
     },
+    "./line-start-circle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/line-start-circle.vue"
+    },
+    "./line-start-circle-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/line-start-circle-duo.vue"
+    },
+    "./line-start-circle-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/line-start-circle-duotone.vue"
+    },
+    "./line-start-circle-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/line-start-circle-solid.vue"
+    },
+    "./line-start-diamond": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/line-start-diamond.vue"
+    },
+    "./line-start-diamond-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/line-start-diamond-duo.vue"
+    },
+    "./line-start-diamond-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/line-start-diamond-duotone.vue"
+    },
+    "./line-start-diamond-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/line-start-diamond-solid.vue"
+    },
+    "./line-start-triangle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/line-start-triangle.vue"
+    },
+    "./line-start-triangle-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/line-start-triangle-duo.vue"
+    },
+    "./line-start-triangle-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/line-start-triangle-duotone.vue"
+    },
+    "./line-start-triangle-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/line-start-triangle-solid.vue"
+    },
     "./link": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/link.vue"
@@ -14670,6 +14974,22 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/list-filter-duotone.vue"
     },
+    "./list-filter-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/list-filter-plus.vue"
+    },
+    "./list-filter-plus-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/list-filter-plus-duo.vue"
+    },
+    "./list-filter-plus-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/list-filter-plus-duotone.vue"
+    },
+    "./list-filter-plus-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/list-filter-plus-solid.vue"
+    },
     "./list-filter-solid": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/list-filter-solid.vue"
@@ -14721,6 +15041,22 @@
     "./list-ordered-solid": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/list-ordered-solid.vue"
+    },
+    "./list-pen": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/list-pen.vue"
+    },
+    "./list-pen-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/list-pen-duo.vue"
+    },
+    "./list-pen-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/list-pen-duotone.vue"
+    },
+    "./list-pen-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/list-pen-solid.vue"
     },
     "./list-pin": {
       "types": "./types/dd0bq22g.d.ts",
@@ -15893,6 +16229,22 @@
     "./message-circle-x-solid": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/message-circle-x-solid.vue"
+    },
+    "./message-cog": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/message-cog.vue"
+    },
+    "./message-cog-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/message-cog-duo.vue"
+    },
+    "./message-cog-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/message-cog-duotone.vue"
+    },
+    "./message-cog-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/message-cog-solid.vue"
     },
     "./message-dashed": {
       "types": "./types/dd0bq22g.d.ts",
@@ -23238,6 +23590,22 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/stroke-line-join-round-solid.vue"
     },
+    "./student": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/student.vue"
+    },
+    "./student-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/student-duo.vue"
+    },
+    "./student-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/student-duotone.vue"
+    },
+    "./student-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/student-solid.vue"
+    },
     "./submarine": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/submarine.vue"
@@ -25026,6 +25394,22 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/type-off-solid.vue"
     },
+    "./type-on-path": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/type-on-path.vue"
+    },
+    "./type-on-path-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/type-on-path-duo.vue"
+    },
+    "./type-on-path-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/type-on-path-duotone.vue"
+    },
+    "./type-on-path-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/type-on-path-solid.vue"
+    },
     "./type-size": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/type-size.vue"
@@ -25378,6 +25762,22 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/user-minus-solid.vue"
     },
+    "./user-music": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-music.vue"
+    },
+    "./user-music-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-music-duo.vue"
+    },
+    "./user-music-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-music-duotone.vue"
+    },
+    "./user-music-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-music-solid.vue"
+    },
     "./user-plus": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/user-plus.vue"
@@ -25525,6 +25925,22 @@
     "./vase-solid": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/v/vase-solid.vue"
+    },
+    "./vector-circle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/vector-circle.vue"
+    },
+    "./vector-circle-duo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/vector-circle-duo.vue"
+    },
+    "./vector-circle-duotone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/vector-circle-duotone.vue"
+    },
+    "./vector-circle-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/vector-circle-solid.vue"
     },
     "./vector-corner": {
       "types": "./types/dd0bq22g.d.ts",

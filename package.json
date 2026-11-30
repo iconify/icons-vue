@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/devicon",
   "type": "module",
-  "version": "1.0.44",
+  "version": "1.0.45",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -705,6 +705,14 @@
     "./coffeescript-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/coffeescript-wordmark.vue"
+    },
+    "./cohere": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cohere.vue"
+    },
+    "./cohere-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cohere-wordmark.vue"
     },
     "./composer": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4593,6 +4601,14 @@
     "./wireguard-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/w/wireguard-wordmark.vue"
+    },
+    "./wireshark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wireshark.vue"
+    },
+    "./wireshark-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wireshark-wordmark.vue"
     },
     "./wolfram": {
       "types": "./types/dd0bq22g.d.ts",

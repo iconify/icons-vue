@@ -1,10 +1,10 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/q/qjl-c0ezu.css';
+import '../../css/y/y77ye7mpg.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":128,"height":128};
-const content = `<path clip-rule="evenodd" class="qjl-c0ezu"/>`;
+const content = `<path class="y77ye7mpg"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="devicon-plain:vscode" /></template>

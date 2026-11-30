@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/devicon-plain",
   "type": "module",
-  "version": "1.0.39",
+  "version": "1.0.40",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -529,6 +529,14 @@
     "./codex": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/codex.vue"
+    },
+    "./cohere": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cohere.vue"
+    },
+    "./cohere-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cohere-wordmark.vue"
     },
     "./confluence": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3401,6 +3409,10 @@
     "./wireguard-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/w/wireguard-wordmark.vue"
+    },
+    "./wireshark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wireshark.vue"
     },
     "./wolfram": {
       "types": "./types/dd0bq22g.d.ts",

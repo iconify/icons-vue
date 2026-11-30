@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/pinhead",
   "type": "module",
-  "version": "1.0.44",
+  "version": "1.0.45",
   "homepage": "https://icon-sets.iconify.design/pinhead/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "CC0-1.0",
@@ -173,6 +173,10 @@
     "./3-plus-above-water": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/3/3-plus-above-water.vue"
+    },
+    "./3x3-grid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/3/3x3-grid.vue"
     },
     "./4-above-water": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4385,6 +4389,18 @@
     "./giraffe": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/giraffe.vue"
+    },
+    "./glider-circles": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/glider-circles.vue"
+    },
+    "./glider-circles-in-3x3-grid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/glider-circles-in-3x3-grid.vue"
+    },
+    "./glider-pattern-in-3x3-grid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/glider-pattern-in-3x3-grid.vue"
     },
     "./globe": {
       "types": "./types/dd0bq22g.d.ts",
@@ -8922,6 +8938,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/scaffold.vue"
     },
+    "./scalene-triangle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/scalene-triangle.vue"
+    },
+    "./scalene-triangle-outline": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/scalene-triangle-outline.vue"
+    },
     "./school-bus": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/school-bus.vue"
@@ -10181,6 +10205,14 @@
     "./tall-chevron-up-outline": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/tall-chevron-up-outline.vue"
+    },
+    "./tall-eaved-gabled-building-with-door": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tall-eaved-gabled-building-with-door.vue"
+    },
+    "./tall-eaved-gabled-building-with-door-and-scalene-triangle-outline": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tall-eaved-gabled-building-with-door-and-scalene-triangle-outline.vue"
     },
     "./tall-gate": {
       "types": "./types/dd0bq22g.d.ts",

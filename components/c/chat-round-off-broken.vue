@@ -4,12 +4,16 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ipq1z-bjh"><path class="e061s5bkz"/><path class="kmlq93bxm"/><path class="xh228jcir"/><path class="nfclxdb-l"/></g>`;
+const content = `<g class="ipq1z-bjh"><path class="e061s5bkz"/><path class="kmlq93bxm"/><path class="xh228jcir"/><path class="i54hzebdm"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="solar:chat-round-off-broken" /></template>
 <style>
 .e061s5bkz {
   d: path("M20.6622 7C21.513 8.47087 22 10.1786 22 12C22 13.8777 21.4825 15.6346 20.5822 17.1357");
+}
+
+.i54hzebdm {
+  d: path("M2 2C2.97631 2.97631 3.95262 3.95262 4.92893 4.92893C5.21199 5.21199 5.49505 5.49505 5.77811 5.77811C7.06458 7.06458 8.35106 8.35106 9.63753 9.63753C12.782 12.782 15.9266 15.9266 19.0711 19.0711C20.0474 20.0474 21.0237 21.0237 22 22");
 }
 
 .ipq1z-bjh {
@@ -21,10 +25,6 @@ const content = `<g class="ipq1z-bjh"><path class="e061s5bkz"/><path class="kmlq
 
 .kmlq93bxm {
   d: path("M17 3.33782C15.5291 2.48697 13.8214 2 12 2C10.1223 2 8.36541 2.51754 6.86429 3.41776");
-}
-
-.nfclxdb-l {
-  d: path("M2 2L4.92893 4.92893L5.77811 5.77811L9.63753 9.63753L19.0711 19.0711L22 22");
 }
 
 .xh228jcir {

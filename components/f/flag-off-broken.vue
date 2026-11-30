@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="hntgybcog"><path class="wsswtccxx"/><path class="xh_6qo5jd"/><path class="ea_vsab9a"/><path class="kez1s6byc"/><path class="zg42pabnh"/><path class="ayo73pbzj"/></g>`;
+const content = `<g class="hntgybcog"><path class="wsswtccxx"/><path class="v_zwuz56u"/><path class="ea_vsab9a"/><path class="kez1s6byc"/><path class="zg42pabnh"/><path class="ayo73pbzj"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="solar:flag-off-broken" /></template>
 <style>
@@ -28,12 +28,12 @@ const content = `<g class="hntgybcog"><path class="wsswtccxx"/><path class="xh_6
   d: path("M5 14L7.4707 13.5059C9.1212 13.1758 10.8321 13.3328 12.3949 13.958C13.0772 14.2309 13.787 14.4144 14.5073 14.5073");
 }
 
-.wsswtccxx {
-  d: path("M5 22V14");
+.v_zwuz56u {
+  d: path("M5 14V11.2");
 }
 
-.xh_6qo5jd {
-  d: path("M5 14.0002V11.2002");
+.wsswtccxx {
+  d: path("M5 22V14");
 }
 
 .zg42pabnh {

@@ -4,12 +4,16 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="hntgybcog"><path class="xpa6z1s3z"/><path class="kh3zvi7ko"/><path class="llkkk5b7x"/><path class="oagpnabue"/><path class="oe-k8ktaf"/><path class="ayo73pbzj"/></g>`;
+const content = `<g class="hntgybcog"><path class="xpa6z1s3z"/><path class="ba8i5jbnc"/><path class="hxkmyn9jf"/><path class="oagpnabue"/><path class="oe-k8ktaf"/><path class="ayo73pbzj"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="solar:bluetooth-off-broken" /></template>
 <style>
 .ayo73pbzj {
   d: path("M2 2L22 22");
+}
+
+.ba8i5jbnc {
+  d: path("M14.9739 9.1781L13.6055 10.1498");
 }
 
 .hntgybcog {
@@ -20,12 +24,8 @@ const content = `<g class="hntgybcog"><path class="xpa6z1s3z"/><path class="kh3z
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-.kh3zvi7ko {
-  d: path("M14.9739 9.17798L13.6055 10.1497");
-}
-
-.llkkk5b7x {
-  d: path("M17.9109 17.9109C17.7081 18.3189 17.1589 18.7089 16.2634 19.3448L16.2633 19.3449L14.5253 20.5791L14.5247 20.5795L14.5242 20.5799C12.9809 21.6757 12.2091 22.2238 11.6047 21.9144C11 21.605 11 20.6618 11 18.7754V12L14.4498 14.4498");
+.hxkmyn9jf {
+  d: path("M17.9109 17.9109C17.7081 18.3189 17.1589 18.7089 16.2634 19.3448L16.2633 19.3449L14.5253 20.5791L14.5247 20.5795C12.9811 21.6756 12.2092 22.2238 11.6047 21.9144C11 21.605 11 20.6618 11 18.7754V12L14.4498 14.4498");
 }
 
 .oagpnabue {

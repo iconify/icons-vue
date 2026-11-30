@@ -1,0 +1,15 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/n/nrj6p8qat.css';
+import '../../css/w/wctkq8bue.css';
+import '../../css/v/v_0l44pss.css';
+import '../../css/j/jjjb4jbqu.css';
+import '../../css/j/j-6s3xb1w.css';
+import '../../css/h/h66k29bsn.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="nrj6p8qat"><path class="wctkq8bue"/><path class="v_0l44pss"/><path class="jjjb4jbqu"/><path class="j-6s3xb1w"/><path class="h66k29bsn"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kubai-line:diagram-flow-horizontal" /></template>

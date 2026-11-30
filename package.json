@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/codex",
   "type": "module",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "homepage": "https://icon-sets.iconify.design/codex/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -330,6 +330,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/film.vue"
     },
+    "./filmstrip": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filmstrip.vue"
+    },
     "./filter": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/filter.vue"
@@ -442,6 +446,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/info.vue"
     },
+    "./inspect": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/inspect.vue"
+    },
     "./instagram": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/instagram.vue"
@@ -509,6 +517,10 @@
     "./mail": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/mail.vue"
+    },
+    "./mail-open": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mail-open.vue"
     },
     "./marker": {
       "types": "./types/dd0bq22g.d.ts",
@@ -617,6 +629,10 @@
     "./quote": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/q/quote.vue"
+    },
+    "./record": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/record.vue"
     },
     "./redo": {
       "types": "./types/dd0bq22g.d.ts",

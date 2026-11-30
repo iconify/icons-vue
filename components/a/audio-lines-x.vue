@@ -1,0 +1,18 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/s/sk88orbms.css';
+import '../../css/h/hl3r7itjh.css';
+import '../../css/p/pxjwqg17d.css';
+import '../../css/o/o0nq23b7e.css';
+import '../../css/o/ovnbbu1_j.css';
+import '../../css/o/op_wprl7t.css';
+import '../../css/p/p2hdbu2-v.css';
+import '../../css/n/njj_4bcir.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="sk88orbms"/><path class="hl3r7itjh"/><path class="pxjwqg17d"/><path class="o0nq23b7e"/><path class="ovnbbu1_j"/><path class="op_wprl7t"/><path class="p2hdbu2-v"/><path class="njj_4bcir"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kineticons:audio-lines-x" /></template>

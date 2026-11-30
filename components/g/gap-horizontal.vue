@@ -1,0 +1,16 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/x/xhoh5ub6f.css';
+import '../../css/o/o1a_9emmk.css';
+import '../../css/i/ivv_5yb9r.css';
+import '../../css/i/i_5ai5b-y.css';
+import '../../css/g/geuz8emxa.css';
+import '../../css/s/sas2etbho.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="xhoh5ub6f"/><path class="o1a_9emmk"/><path class="ivv_5yb9r"/><path class="i_5ai5b-y"/><path class="geuz8emxa"/><path class="sas2etbho"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kineticons:gap-horizontal" /></template>

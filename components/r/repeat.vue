@@ -1,0 +1,14 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/d/dz7tpbbts.css';
+import '../../css/k/kk0-csx8q.css';
+import '../../css/g/gb_dnfwpz.css';
+import '../../css/z/ze_zgdbna.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="dz7tpbbts"/><path class="kk0-csx8q"/><path class="gb_dnfwpz"/><path class="ze_zgdbna"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kineticons:repeat" /></template>

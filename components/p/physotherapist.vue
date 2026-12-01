@@ -1,10 +1,12 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/z/zeleeyw0b.css';
+import '../../css/n/nrj6p8qat.css';
+import '../../css/g/glfu_ra0r.css';
+import '../../css/l/l0a5jxbmk.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="zeleeyw0b"/>`;
+const content = `<g class="nrj6p8qat"><path class="glfu_ra0r"/><path class="l0a5jxbmk"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="tabler:physotherapist" /></template>

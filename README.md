@@ -1,6 +1,5 @@
 # @iconify-vue/circle-flags
 
-⚠️ This is an alternative repository. Main repository has moved to [GitLab](https://gitlab.com/iconify-icons/vue/-/tree/circle-flags).
 **Circle Flags**
 
 Author: [HatScripts](https://github.com/HatScripts/circle-flags)
@@ -28,7 +27,7 @@ Few usage examples:
 
 ```vue
 <script setup lang="ts">
-import SampleIcon from '@iconify-vue/circle-flags/ee';
+import SampleIcon from '@iconify-vue/circle-flags/klingon';
 </script>
 <template>
   <SampleIcon />
@@ -39,7 +38,7 @@ To resize icon, set `width` and/or `height` parameters:
 
 ```vue
 <script setup lang="ts">
-import SampleIcon from '@iconify-vue/circle-flags/klingon';
+import SampleIcon from '@iconify-vue/circle-flags/de';
 </script>
 <template>
   <SampleIcon height="1em" />

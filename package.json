@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/codex",
   "type": "module",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "homepage": "https://icon-sets.iconify.design/codex/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -469,6 +469,10 @@
     "./layers": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/layers.vue"
+    },
+    "./leaf": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/leaf.vue"
     },
     "./lightbulb": {
       "types": "./types/dd0bq22g.d.ts",

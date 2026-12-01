@@ -4,13 +4,13 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":32,"height":32};
-const content = `<path class="scymv09xs"/><circle class="s9u60x19o"/><path class="e7ned-box"/>`;
+const content = `<path class="scymv09xs"/><g transform="translate(-1.1 -1.1)"><circle class="s9u60x19o"/><path class="l95o9mbty"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="vscode-icons:folder-type-devcontainer" /></template>
 <style>
-.e7ned-box {
+.l95o9mbty {
   fill: var(--svg-color--add1ea, #add1ea);
-  d: path("m17.269 25.816l-1.024-.996l2.419-2.488l-2.417-2.462l1.02-1.001l3.394 3.459zm7.603-2.601l1.024-.996l-2.419-2.488l2.417-2.462l-1.02-1.001l-3.394 3.459z");
+  d: path("m17.27 25.82l-1.03-1l2.42-2.49l-2.41-2.46l1.02-1l3.4 3.46zm7.6-2.6l1.03-1l-2.42-2.49l2.41-2.46l-1.02-1l-3.39 3.46z");
 }
 
 .s9u60x19o {

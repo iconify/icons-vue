@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":32,"height":32};
-const content = `<path fill="url(#SVG1stRkdsC)" transform="rotate(255 369.18 364.16)scale(.20431)" class="id-gi902u"/><g class="fqys1vb-z"><path class="ep91z-bat"/><path class="nn8v99s3a"/></g><linearGradient id="SVG1stRkdsC" x2="1" gradientTransform="rotate(146.8 1910.57 846.06)scale(195.28)" gradientUnits="userSpaceOnUse"><stop offset="0" class="x80g5lbqz"/><stop offset=".33" class="xnbt_bbwx"/><stop offset="1" class="bnkkieb6j"/></linearGradient>`;
+const content = `<g transform="translate(.2)scale(.99107)"><path fill="url(#SVG1stRkdsC)" transform="rotate(255 369.18 364.16)scale(.20431)" class="id-gi902u"/><g class="fqys1vb-z"><path class="ep91z-bat"/><path class="nn8v99s3a"/></g><linearGradient id="SVG1stRkdsC" x2="1" gradientTransform="rotate(146.8 1910.57 846.06)scale(195.28)" gradientUnits="userSpaceOnUse"><stop offset="0" class="x80g5lbqz"/><stop offset=".33" class="xnbt_bbwx"/><stop offset="1" class="bnkkieb6j"/></linearGradient></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="vscode-icons:file-type-caddy" /></template>
 <style>

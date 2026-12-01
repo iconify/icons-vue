@@ -4,18 +4,18 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":32,"height":32};
-const content = `<path class="zghy_mbjo"/><path class="jxzdurb2m"/><path class="qlahy-byj"/>`;
+const content = `<path class="zghy_mbjo"/><path class="kxlpw-sem"/><path class="ac5tk8b5g"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="vscode-icons:default-root-folder" /></template>
 <style>
-.jxzdurb2m {
-  fill: var(--svg-color--c09553, #c09553);
-  d: path("M19.735 31.25h-5.924l9.794-21.5h5.985z");
+.ac5tk8b5g {
+  fill: var(--svg-color--ffeebe, #ffeebe);
+  d: path("M23.77 8.65h5.43l-9.62 21H14.2Z");
 }
 
-.qlahy-byj {
-  fill: var(--svg-color--ffeebe, #ffeebe);
-  d: path("M23.766 10H29.2l-9.625 21H14.2Z");
+.kxlpw-sem {
+  fill: var(--svg-color--c09553, #c09553);
+  d: path("M19.74 29.9H13.8l9.8-21.5h5.98z");
 }
 
 .zghy_mbjo {

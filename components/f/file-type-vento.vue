@@ -4,27 +4,27 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":32,"height":32};
-const content = `<g class="nn06kfvxk"><path class="camsl8b8v"/><path class="jc3w8o3ud"/><path class="es6h2ounk"/></g>`;
+const content = `<g class="kepiejwnj"><path class="sh3p9d35z"/><path class="x1cigacmd"/><path class="l8jpuacrd"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="vscode-icons:file-type-vento" /></template>
 <style>
-.camsl8b8v {
-  fill: var(--svg-color--0af, #0af);
-  d: path("M2.004 2.02h9.625l12.25 28h-8.75z");
+.kepiejwnj {
+  stroke-width: var(--svg-stroke-width--0-88px, 0.88px);
 }
 
-.es6h2ounk {
+.l8jpuacrd {
   fill: var(--svg-color--navy, navy);
-  d: path("m17.754 16.02l6.125 14h-8.75z");
+  d: path("m17.7 15.99l6.06 13.84h-8.65z");
 }
 
-.jc3w8o3ud {
+.sh3p9d35z {
+  fill: var(--svg-color--0af, #0af);
+  d: path("M2.13 2.14h9.52l12.11 27.7h-8.65z");
+}
+
+.x1cigacmd {
   fill: var(--svg-color--ff0080, #ff0080);
-  d: path("M20.38 2.02h9.624l-6.125 28h-8.75z");
-}
-
-.nn06kfvxk {
-  stroke-width: var(--svg-stroke-width--0-875px, 0.875px);
+  d: path("M20.3 2.14h9.52l-6.06 27.7h-8.65z");
 }
 
 </style>

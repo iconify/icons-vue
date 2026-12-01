@@ -4,15 +4,10 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":32,"height":32};
-const content = `<path class="a6gx3sbeq"/><g transform="translate(13.23 10.8)scale(.64286)"><rect class="nc4qcxl6u"/><path class="yspd4mbsx"/><path class="nbeanqbti"/></g>`;
+const content = `<path class="wnxhozt_w"/><g transform="translate(11.9 10.8)scale(.64286)"><rect class="nc4qcxl6u"/><path class="yspd4mbsx"/><path class="nbeanqbti"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="vscode-icons:folder-type-kiro" /></template>
 <style>
-.a6gx3sbeq {
-  fill: var(--svg-color--7f53c0, #7f53c0);
-  d: path("M27.67 3.2h-9.2l-2.1 4.2H4.57v16.8h25.2v-21zm0 4.2h-8.2l1.1-2.1h7.1z");
-}
-
 .nbeanqbti {
   d: path("M14.54 12.82c-.76 0-.88-.92-.88-1.46q0-.76.25-1.13a.7.7 0 0 1 .63-.34q.41 0 .66.34q.29.4.29 1.13c0 .91-.36 1.46-.94 1.46zm3.15 0c-.76 0-.88-.92-.88-1.46q0-.76.26-1.13q.22-.34.62-.34c.4 0 .5.12.66.34q.29.4.29 1.13c0 .91-.36 1.46-.94 1.46z");
 }
@@ -22,6 +17,11 @@ const content = `<path class="a6gx3sbeq"/><g transform="translate(13.23 10.8)sca
   height: 28px;
   fill: var(--svg-color--9046ff, #9046ff);
   rx: 6.07px;
+}
+
+.wnxhozt_w {
+  fill: var(--svg-color--7f53c0, #7f53c0);
+  d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 4.2h-8.2l1.1-2.1h7.1Z");
 }
 
 .yspd4mbsx {

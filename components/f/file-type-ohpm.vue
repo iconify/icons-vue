@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":32,"height":32};
-const content = `<defs><linearGradient id="SVGiwkXSbzl" x1="-.6" x2="161" y1="66.8" y2="66.8" gradientUnits="userSpaceOnUse"><stop offset="0" class="m3937pbho"/><stop offset=".9" class="uumho3jtv"/></linearGradient></defs><path fill="url(#SVGiwkXSbzl)" transform="translate(2 4.4)scale(.174)" class="rc6ymnums"/>`;
+const content = `<g transform="translate(.15)scale(.98886)"><defs><linearGradient id="SVGiwkXSbzl" x1="-.6" x2="161" y1="66.8" y2="66.8" gradientUnits="userSpaceOnUse"><stop offset="0" class="m3937pbho"/><stop offset=".9" class="uumho3jtv"/></linearGradient></defs><path fill="url(#SVGiwkXSbzl)" transform="translate(2 4.4)scale(.174)" class="rc6ymnums"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="vscode-icons:file-type-ohpm" /></template>
 <style>

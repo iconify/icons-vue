@@ -4,18 +4,13 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":32,"height":32};
-const content = `<path class="ch6wt4x1k"/><path class="lzvlrynzw"/><path class="zz71464kh"/><path class="f00f3jewy"/><path class="bugzh_bbr"/><path class="tjhac_ktc"/><path class="lzi6lbcpq"/>`;
+const content = `<path class="rdexbbctd"/><path class="lzvlrynzw"/><path class="zz71464kh"/><path class="f00f3jewy"/><path class="bugzh_bbr"/><path class="tjhac_ktc"/><path class="lzi6lbcpq"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="vscode-icons:folder-type-pytest-opened" /></template>
 <style>
 .bugzh_bbr {
   fill: var(--svg-color--c7d302, #c7d302);
   d: path("M16.2 10.5h3.12v.72H16.2zm0 3.85h3.12v12.84H16.2z");
-}
-
-.ch6wt4x1k {
-  fill: var(--svg-color--0088c7, #0088c7);
-  d: path("M27.4 5.5h-9.2l-2.1 4.2H4.3v16.8h25.2v-21Zm0 18.7H6.6V11.8h20.8Zm0-14.5h-8.2l1-2.1h7.1v2.1Z");
 }
 
 .f00f3jewy {
@@ -31,6 +26,11 @@ const content = `<path class="ch6wt4x1k"/><path class="lzvlrynzw"/><path class="
 .lzvlrynzw {
   fill: var(--svg-color--0088c7, #0088c7);
   d: path("M25.7 13.7H.5l3.8 12.8h25.2z");
+}
+
+.rdexbbctd {
+  fill: var(--svg-color--0088c7, #0088c7);
+  d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 18.7H6.6V11.8h20.8Zm0-14.5h-8.2l1.1-2.1h7.1Z");
 }
 
 .tjhac_ktc {

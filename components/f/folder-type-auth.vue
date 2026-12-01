@@ -4,44 +4,44 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":32,"height":32};
-const content = `<path class="tw4hh6b7d"/><g transform="matrix(1.14465 -.78383 .7697 1.16566 -6.01 2.614)"><rect transform="rotate(-.675)skewX(-.166)" class="r7306lblv"/><circle class="hp4825onv"/><rect transform="matrix(.99978 .02075 .0211 .99978 0 0)" class="e_oogkbmu"/><rect transform="matrix(.99968 .0254 .0054 .99999 0 0)" class="ehrifibxr"/></g>`;
+const content = `<path class="tw4hh6b7d"/><g transform="matrix(1.14465 -.78383 .7697 1.16566 -6.11 2.51)"><rect transform="rotate(-.5)skewY(-.17)" class="t4apebbnh"/><circle class="rgzzt7bmh"/><rect transform="rotate(1.19)scale(1 .99913)skewX(2.4)" class="olmrn25ji"/><rect transform="rotate(-.3)scale(.99953 1)skewY(1.76)" class="qu28mabwx"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="vscode-icons:folder-type-auth" /></template>
 <style>
-.e_oogkbmu {
-  width: 4.055px;
-  height: 2.143px;
-  x: 8.743px;
-  y: 25.018px;
+.olmrn25ji {
+  width: 4.05px;
+  height: 2.14px;
+  x: 8.74px;
+  y: 25.02px;
   fill: var(--svg-color--efc800, #efc800);
-  ry: 0.727px;
+  ry: 0.73px;
 }
 
-.ehrifibxr {
-  width: 2.716px;
-  height: 2.142px;
-  x: 9.213px;
-  y: 22.057px;
+.qu28mabwx {
+  width: 2.72px;
+  height: 2.14px;
+  x: 9.21px;
+  y: 22.06px;
   fill: var(--svg-color--efc800, #efc800);
-  ry: 0.727px;
+  ry: 0.73px;
 }
 
-.hp4825onv {
+.rgzzt7bmh {
   cx: 8.66px;
-  cy: 16.119px;
-  r: 3.199px;
+  cy: 16.12px;
+  r: 3.2px;
   fill: none;
   stroke: var(--svg-color--efc800, #efc800);
-  stroke-width: var(--svg-stroke-width--2-095px, 2.095px);
+  stroke-width: var(--svg-stroke-width--2-1px, 2.1px);
 }
 
-.r7306lblv {
-  width: 2.799px;
-  height: 10.513px;
-  x: 7.214px;
-  y: 18.782px;
+.t4apebbnh {
+  width: 2.8px;
+  height: 10.51px;
+  x: 7.21px;
+  y: 18.78px;
   fill: var(--svg-color--a68b00, #a68b00);
-  ry: 1.588px;
+  ry: 1.59px;
 }
 
 .tw4hh6b7d {

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/vscode-icons",
   "type": "module",
-  "version": "1.0.76",
+  "version": "1.0.77",
   "homepage": "https://icon-sets.iconify.design/vscode-icons/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -4110,6 +4110,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-rust-toolchain.vue"
     },
+    "./file-type-rustfmt": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-rustfmt.vue"
+    },
     "./file-type-s-lang": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-s-lang.vue"
@@ -4333,6 +4337,10 @@
     "./file-type-sparql": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-sparql.vue"
+    },
+    "./file-type-spectral": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-spectral.vue"
     },
     "./file-type-spin": {
       "types": "./types/dd0bq22g.d.ts",
@@ -6905,6 +6913,14 @@
     "./folder-type-windsurf-opened": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-windsurf-opened.vue"
+    },
+    "./folder-type-wit": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-wit.vue"
+    },
+    "./folder-type-wit-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-wit-opened.vue"
     },
     "./folder-type-www": {
       "types": "./types/dd0bq22g.d.ts",

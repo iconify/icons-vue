@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/thesvg-color",
   "type": "module",
-  "version": "1.0.32",
+  "version": "1.0.33",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -20173,6 +20173,14 @@
     "./whatsapp": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/w/whatsapp.vue"
+    },
+    "./whatsapp-dark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/whatsapp-dark.vue"
+    },
+    "./whatsapp-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/whatsapp-light.vue"
     },
     "./when-i-work": {
       "types": "./types/dd0bq22g.d.ts",

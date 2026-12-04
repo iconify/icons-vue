@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/cbi",
   "type": "module",
-  "version": "1.0.60",
+  "version": "1.0.61",
   "homepage": "https://icon-sets.iconify.design/cbi/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "CC-BY-NC-SA-4.0",
@@ -29,6 +29,30 @@
     "./3d-filament": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/3/3d-filament.vue"
+    },
+    "./3d-printer-corexy": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/3/3d-printer-corexy.vue"
+    },
+    "./3d-printer-corexy-multimaterial": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/3/3d-printer-corexy-multimaterial.vue"
+    },
+    "./3d-printer-dryer": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/3/3d-printer-dryer.vue"
+    },
+    "./3d-printer-extruder": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/3/3d-printer-extruder.vue"
+    },
+    "./3d-printer-hotend": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/3/3d-printer-hotend.vue"
+    },
+    "./3d-printer-nozzle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/3/3d-printer-nozzle.vue"
     },
     "./3dprinter-printing": {
       "types": "./types/dd0bq22g.d.ts",
@@ -718,6 +742,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bento-pdf.vue"
     },
+    "./bespok3d": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bespok3d.vue"
+    },
     "./beyond": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/beyond.vue"
@@ -741,6 +769,14 @@
     "./binge": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/binge.vue"
+    },
+    "./biqu": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/biqu.vue"
+    },
+    "./biqu-panda-breath": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/biqu-panda-breath.vue"
     },
     "./bitcoin-btc": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1966,6 +2002,42 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/elec-blanket.vue"
     },
+    "./elegoo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/elegoo.vue"
+    },
+    "./elegoo-centauri": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/elegoo-centauri.vue"
+    },
+    "./elegoo-centauri-2": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/elegoo-centauri-2.vue"
+    },
+    "./elegoo-centauri-2-combo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/elegoo-centauri-2-combo.vue"
+    },
+    "./elegoo-centauri-carbon": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/elegoo-centauri-carbon.vue"
+    },
+    "./elegoo-centauri-carbon-2": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/elegoo-centauri-carbon-2.vue"
+    },
+    "./elegoo-m1-ultra": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/elegoo-m1-ultra.vue"
+    },
+    "./elegoo-neptune-4": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/elegoo-neptune-4.vue"
+    },
+    "./elegoo-orangestorm-giga": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/elegoo-orangestorm-giga.vue"
+    },
     "./elgato-key-light": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/elgato-key-light.vue"
@@ -2117,6 +2189,10 @@
     "./fiat": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/fiat.vue"
+    },
+    "./filaman": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filaman.vue"
     },
     "./fingerbot": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2994,6 +3070,18 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/immich.vue"
     },
+    "./infimech": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/infimech.vue"
+    },
+    "./infimech-mx": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/infimech-mx.vue"
+    },
+    "./infimech-mx-pro": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/infimech-mx-pro.vue"
+    },
     "./infiniti": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/infiniti.vue"
@@ -3186,6 +3274,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/k/klara.vue"
     },
+    "./klipper": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/klipper.vue"
+    },
     "./knx": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/k/knx.vue"
@@ -3293,6 +3385,10 @@
     "./levoit-air-purifier": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/levoit-air-purifier.vue"
+    },
+    "./levoit-vital-200s": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/levoit-vital-200s.vue"
     },
     "./lexus": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4266,6 +4362,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/o/orbi.vue"
     },
+    "./orca-slicer": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/orca-slicer.vue"
+    },
     "./other-reading": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/o/other-reading.vue"
@@ -4858,9 +4958,25 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/proxmox.vue"
     },
+    "./prusa": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/prusa.vue"
+    },
     "./prusa-core": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/prusa-core.vue"
+    },
+    "./prusa-core-indx": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/prusa-core-indx.vue"
+    },
+    "./prusa-core-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/prusa-core-plus.vue"
+    },
+    "./prusa-core-plus-indx": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/prusa-core-plus-indx.vue"
     },
     "./prusa-mini": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4874,9 +4990,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/prusa-mk4.vue"
     },
+    "./prusa-slicer": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/prusa-slicer.vue"
+    },
     "./prusa-xl": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/prusa-xl.vue"
+    },
+    "./prusa-xl-enclosure": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/prusa-xl-enclosure.vue"
     },
     "./pulse": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5726,6 +5850,18 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/snapcast.vue"
     },
+    "./snapmaker": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/snapmaker.vue"
+    },
+    "./snapmaker-u1": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/snapmaker-u1.vue"
+    },
+    "./snapmaker-u1-top-cover": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/snapmaker-u1-top-cover.vue"
+    },
     "./snes": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/snes.vue"
@@ -5898,6 +6034,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/splitdoor-open.vue"
     },
+    "./spoolman": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/spoolman.vue"
+    },
     "./spooly": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/spooly.vue"
@@ -6061,6 +6201,10 @@
     "./sump-pump": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sump-pump.vue"
+    },
+    "./sunex-fish-s15-200": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sunex-fish-s15-200.vue"
     },
     "./sunsynk": {
       "types": "./types/dd0bq22g.d.ts",

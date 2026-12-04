@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/vscode-icons",
   "type": "module",
-  "version": "1.0.77",
+  "version": "1.0.78",
   "homepage": "https://icon-sets.iconify.design/vscode-icons/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -33,6 +33,10 @@
     "./file-type-access2": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-access2.vue"
+    },
+    "./file-type-accessibility": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-accessibility.vue"
     },
     "./file-type-actionscript": {
       "types": "./types/dd0bq22g.d.ts",
@@ -534,6 +538,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-cfm2.vue"
     },
+    "./file-type-changelog": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-changelog.vue"
+    },
     "./file-type-changelogen": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-changelogen.vue"
@@ -626,6 +634,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-codemagic.vue"
     },
+    "./file-type-codeofconduct": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-codeofconduct.vue"
+    },
     "./file-type-codeowners": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-codeowners.vue"
@@ -681,6 +693,10 @@
     "./file-type-context7": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-context7.vue"
+    },
+    "./file-type-contributing": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-contributing.vue"
     },
     "./file-type-convex": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1362,6 +1378,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-git2.vue"
     },
+    "./file-type-githubactions": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-githubactions.vue"
+    },
     "./file-type-gitlab": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-gitlab.vue"
@@ -1493,6 +1513,10 @@
     "./file-type-greenkeeper": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-greenkeeper.vue"
+    },
+    "./file-type-greptile": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-greptile.vue"
     },
     "./file-type-gridsome": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1874,9 +1898,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-karma.vue"
     },
+    "./file-type-kdl": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-kdl.vue"
+    },
     "./file-type-key": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-key.vue"
+    },
+    "./file-type-keystatic": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-keystatic.vue"
     },
     "./file-type-kitchenci": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1897,6 +1929,10 @@
     "./file-type-knip": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-knip.vue"
+    },
+    "./file-type-ko": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-ko.vue"
     },
     "./file-type-kodiak": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2086,6 +2122,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-light-copilot.vue"
     },
+    "./file-type-light-crowdin": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-light-crowdin.vue"
+    },
     "./file-type-light-crystal": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-light-crystal.vue"
@@ -2178,6 +2218,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-light-font.vue"
     },
+    "./file-type-light-fossa": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-light-fossa.vue"
+    },
     "./file-type-light-gamemaker2": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-light-gamemaker2.vue"
@@ -2249,6 +2293,10 @@
     "./file-type-light-jsonld": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-light-jsonld.vue"
+    },
+    "./file-type-light-keystatic": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-light-keystatic.vue"
     },
     "./file-type-light-kite": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2950,6 +2998,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-neo4j.vue"
     },
+    "./file-type-neon": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-neon.vue"
+    },
     "./file-type-nest-adapter-js": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-nest-adapter-js.vue"
@@ -3394,6 +3446,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-opam.vue"
     },
+    "./file-type-openapi": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-openapi.vue"
+    },
     "./file-type-opencl": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-opencl.vue"
@@ -3802,6 +3858,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-pyinstaller.vue"
     },
+    "./file-type-pylint": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-pylint.vue"
+    },
     "./file-type-pypi": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-pypi.vue"
@@ -4098,6 +4158,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-ruby.vue"
     },
+    "./file-type-rubygems": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-rubygems.vue"
+    },
     "./file-type-ruff": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-ruff.vue"
@@ -4178,6 +4242,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-search-result.vue"
     },
+    "./file-type-security": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-security.vue"
+    },
     "./file-type-seedkit": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-seedkit.vue"
@@ -4185,6 +4253,10 @@
     "./file-type-semanticrelease": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-semanticrelease.vue"
+    },
+    "./file-type-semgrep": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-semgrep.vue"
     },
     "./file-type-sentry": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4506,6 +4578,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-tamagui.vue"
     },
+    "./file-type-tanstack-router": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-tanstack-router.vue"
+    },
     "./file-type-taplo": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-taplo.vue"
@@ -4585,6 +4661,10 @@
     "./file-type-thinkscript": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-thinkscript.vue"
+    },
+    "./file-type-tidelift": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-tidelift.vue"
     },
     "./file-type-tiltfile": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5682,6 +5762,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-fonts-opened.vue"
     },
+    "./folder-type-forgejo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-forgejo.vue"
+    },
+    "./folder-type-forgejo-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-forgejo-opened.vue"
+    },
     "./folder-type-frontcommerce": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-frontcommerce.vue"
@@ -5738,6 +5826,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-github-opened.vue"
     },
+    "./folder-type-githubactions": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-githubactions.vue"
+    },
+    "./folder-type-githubactions-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-githubactions-opened.vue"
+    },
     "./folder-type-gitlab": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-gitlab.vue"
@@ -5745,6 +5841,14 @@
     "./folder-type-gitlab-opened": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-gitlab-opened.vue"
+    },
+    "./folder-type-globals": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-globals.vue"
+    },
+    "./folder-type-globals-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-globals-opened.vue"
     },
     "./folder-type-godot": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5769,6 +5873,14 @@
     "./folder-type-graphql-opened": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-graphql-opened.vue"
+    },
+    "./folder-type-greptile": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-greptile.vue"
+    },
+    "./folder-type-greptile-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-greptile-opened.vue"
     },
     "./folder-type-grok": {
       "types": "./types/dd0bq22g.d.ts",
@@ -6058,6 +6170,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-light-mysql-opened.vue"
     },
+    "./folder-type-light-netlify": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-light-netlify.vue"
+    },
+    "./folder-type-light-netlify-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-light-netlify-opened.vue"
+    },
     "./folder-type-light-node": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-light-node.vue"
@@ -6097,6 +6217,14 @@
     "./folder-type-light-skill-opened": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-light-skill-opened.vue"
+    },
+    "./folder-type-light-tanstack": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-light-tanstack.vue"
+    },
+    "./folder-type-light-tanstack-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-light-tanstack-opened.vue"
     },
     "./folder-type-light-zed": {
       "types": "./types/dd0bq22g.d.ts",
@@ -6281,6 +6409,14 @@
     "./folder-type-mysql-opened": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-mysql-opened.vue"
+    },
+    "./folder-type-neon": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-neon.vue"
+    },
+    "./folder-type-neon-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-neon-opened.vue"
     },
     "./folder-type-netlify": {
       "types": "./types/dd0bq22g.d.ts",
@@ -6506,6 +6642,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-route-opened.vue"
     },
+    "./folder-type-rubygems": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-rubygems.vue"
+    },
+    "./folder-type-rubygems-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-rubygems-opened.vue"
+    },
     "./folder-type-sass": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-sass.vue"
@@ -6537,6 +6681,14 @@
     "./folder-type-seedkit-opened": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-seedkit-opened.vue"
+    },
+    "./folder-type-semgrep": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-semgrep.vue"
+    },
+    "./folder-type-semgrep-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-semgrep-opened.vue"
     },
     "./folder-type-server": {
       "types": "./types/dd0bq22g.d.ts",
@@ -6657,6 +6809,14 @@
     "./folder-type-swagger-opened": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-swagger-opened.vue"
+    },
+    "./folder-type-tanstack": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-tanstack.vue"
+    },
+    "./folder-type-tanstack-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-tanstack-opened.vue"
     },
     "./folder-type-tauri": {
       "types": "./types/dd0bq22g.d.ts",

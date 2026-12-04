@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/lucide",
   "type": "module",
-  "version": "1.0.97",
+  "version": "1.0.98",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "ISC",
@@ -1225,6 +1225,14 @@
     "./bug-play": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bug-play.vue"
+    },
+    "./bug-stop": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bug-stop.vue"
+    },
+    "./bug-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bug-x.vue"
     },
     "./building": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3978,6 +3986,18 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/grid-3x3-off.vue"
     },
+    "./grid-lines": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/grid-lines.vue"
+    },
+    "./grid-lines-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/grid-lines-horizontal.vue"
+    },
+    "./grid-lines-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/grid-lines-vertical.vue"
+    },
     "./grip": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/grip.vue"
@@ -4065,6 +4085,10 @@
     "./handle-bottom-right": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/handle-bottom-right.vue"
+    },
+    "./hands-folded": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/hands-folded.vue"
     },
     "./handshake": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4261,6 +4285,10 @@
     "./house-plus": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/house-plus.vue"
+    },
+    "./house-plus-center": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/house-plus-center.vue"
     },
     "./house-wifi": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5622,6 +5650,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/n/navigation-off.vue"
     },
+    "./navigation-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/navigation-vertical.vue"
+    },
+    "./navigation-vertical-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/navigation-vertical-off.vue"
+    },
     "./nepali-rupee": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/n/nepali-rupee.vue"
@@ -6401,6 +6437,10 @@
     "./rectangle-vertical": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/rectangle-vertical.vue"
+    },
+    "./rectangle-vertical-arrow-down": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/rectangle-vertical-arrow-down.vue"
     },
     "./recycle": {
       "types": "./types/dd0bq22g.d.ts",
@@ -8633,6 +8673,10 @@
     "./user-round-star": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/user-round-star.vue"
+    },
+    "./user-round-stethoscope": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-round-stethoscope.vue"
     },
     "./user-round-x": {
       "types": "./types/dd0bq22g.d.ts",

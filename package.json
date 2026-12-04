@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/thesvg",
   "type": "module",
-  "version": "1.0.21",
+  "version": "1.0.22",
   "homepage": "https://icon-sets.iconify.design/thesvg/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -25,6 +25,10 @@
     "./1and1": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/1/1and1.vue"
+    },
+    "./1c": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/1/1c.vue"
     },
     "./1dot1dot1dot1": {
       "types": "./types/dd0bq22g.d.ts",
@@ -517,6 +521,10 @@
     "./alpha-vantage": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/alpha-vantage.vue"
+    },
+    "./alphaxiv": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alphaxiv.vue"
     },
     "./alpine-linux": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1058,6 +1066,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/askverdict-ai.vue"
     },
+    "./aspire": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/aspire.vue"
+    },
     "./assemblyai": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/assemblyai.vue"
@@ -1401,6 +1413,10 @@
     "./battledotnet": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/battledotnet.vue"
+    },
+    "./bayerischerrundfunk": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bayerischerrundfunk.vue"
     },
     "./bazel": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1814,6 +1830,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/broadcom.vue"
     },
+    "./browserslist": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/browserslist.vue"
+    },
     "./browserstack": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/browserstack.vue"
@@ -1993,6 +2013,10 @@
     "./camunda": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/camunda.vue"
+    },
+    "./canadapost": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/canadapost.vue"
     },
     "./canonical": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3190,6 +3214,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/dazn.vue"
     },
+    "./dbdiagramdotio": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dbdiagramdotio.vue"
+    },
     "./dbeaver": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/dbeaver.vue"
@@ -3393,6 +3421,10 @@
     "./dictionarydotcom": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/dictionarydotcom.vue"
+    },
+    "./diesel": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/diesel.vue"
     },
     "./dify": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3745,6 +3777,10 @@
     "./ebox": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/ebox.vue"
+    },
+    "./echo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/echo.vue"
     },
     "./eclipse-adoptium": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4946,6 +4982,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/gitbook.vue"
     },
+    "./gitcliff": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gitcliff.vue"
+    },
     "./gitcode": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/gitcode.vue"
@@ -5129,6 +5169,10 @@
     "./godot-engine": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/godot-engine.vue"
+    },
+    "./godox": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/godox.vue"
     },
     "./gofundme": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5654,6 +5698,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/happycow.vue"
     },
+    "./haproxy": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/haproxy.vue"
+    },
     "./harbor": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/harbor.vue"
@@ -6038,6 +6086,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/hyperx.vue"
     },
+    "./hypit": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/hypit.vue"
+    },
     "./hypothesis": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/hypothesis.vue"
@@ -6189,6 +6241,10 @@
     "./imgur": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/imgur.vue"
+    },
+    "./imhex": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/imhex.vue"
     },
     "./immer": {
       "types": "./types/dd0bq22g.d.ts",
@@ -6481,6 +6537,10 @@
     "./iveco": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/iveco.vue"
+    },
+    "./izzyondroid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/izzyondroid.vue"
     },
     "./jabber": {
       "types": "./types/dd0bq22g.d.ts",
@@ -8154,6 +8214,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/mermaid.vue"
     },
+    "./meson": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/meson.vue"
+    },
     "./messenger": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/messenger.vue"
@@ -8334,6 +8398,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/miro.vue"
     },
+    "./miseenplace": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/miseenplace.vue"
+    },
     "./misskey": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/misskey.vue"
@@ -8485,6 +8553,10 @@
     "./moodle": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/moodle.vue"
+    },
+    "./moonlight": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/moonlight.vue"
     },
     "./moonrepo": {
       "types": "./types/dd0bq22g.d.ts",
@@ -9206,6 +9278,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/o/obtainium.vue"
     },
+    "./ocado": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/ocado.vue"
+    },
     "./ocaml": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/o/ocaml.vue"
@@ -9266,6 +9342,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/o/odysee.vue"
     },
+    "./offsec": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/offsec.vue"
+    },
     "./oh-dear": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/o/oh-dear.vue"
@@ -9325,6 +9405,10 @@
     "./onstar": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/o/onstar.vue"
+    },
+    "./oomol": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/oomol.vue"
     },
     "./opel": {
       "types": "./types/dd0bq22g.d.ts",
@@ -9525,6 +9609,10 @@
     "./openvpn": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/o/openvpn.vue"
+    },
+    "./openvsx": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/openvsx.vue"
     },
     "./openwebui": {
       "types": "./types/dd0bq22g.d.ts",
@@ -9841,6 +9929,10 @@
     "./paypal": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/paypal.vue"
+    },
+    "./paypay": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/paypay.vue"
     },
     "./paysafe": {
       "types": "./types/dd0bq22g.d.ts",
@@ -11890,6 +11982,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sequelize.vue"
     },
+    "./serpapi": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/serpapi.vue"
+    },
     "./servbay": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/servbay.vue"
@@ -12282,6 +12378,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sonatype.vue"
     },
+    "./sonatypenexus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sonatypenexus.vue"
+    },
     "./songkick": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/songkick.vue"
@@ -12289,6 +12389,10 @@
     "./songoda": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/songoda.vue"
+    },
+    "./songsterr": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/songsterr.vue"
     },
     "./sonicwall": {
       "types": "./types/dd0bq22g.d.ts",
@@ -12546,6 +12650,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/stadia.vue"
     },
+    "./stadler": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/stadler.vue"
+    },
     "./staffbase": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/staffbase.vue"
@@ -12797,6 +12905,10 @@
     "./sumo-logic": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sumo-logic.vue"
+    },
+    "./sumup": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sumup.vue"
     },
     "./suno": {
       "types": "./types/dd0bq22g.d.ts",
@@ -13562,6 +13674,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/traefik-proxy.vue"
     },
+    "./trafficdotcv": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/trafficdotcv.vue"
+    },
     "./trailforks": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/trailforks.vue"
@@ -14122,6 +14238,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/v/vega.vue"
     },
+    "./vegaaltair": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/vegaaltair.vue"
+    },
     "./vegas": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/v/vegas.vue"
@@ -14177,6 +14297,10 @@
     "./vfairs": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/v/vfairs.vue"
+    },
+    "./vgen": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/vgen.vue"
     },
     "./viadeo": {
       "types": "./types/dd0bq22g.d.ts",
@@ -14381,6 +14505,10 @@
     "./vrchat": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/v/vrchat.vue"
+    },
+    "./vrr": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/vrr.vue"
     },
     "./vsco": {
       "types": "./types/dd0bq22g.d.ts",
@@ -14822,6 +14950,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/w/writedotas.vue"
     },
+    "./writeupcafe": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/writeupcafe.vue"
+    },
     "./wwe": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/w/wwe.vue"
@@ -14973,6 +15105,10 @@
     "./yapi-kredi": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/y/yapi-kredi.vue"
+    },
+    "./yara": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/y/yara.vue"
     },
     "./yarn": {
       "types": "./types/dd0bq22g.d.ts",
@@ -15154,6 +15290,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/z/zensar.vue"
     },
+    "./zensical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/z/zensical.vue"
+    },
     "./zero": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/z/zero.vue"
@@ -15197,6 +15337,10 @@
     "./zilch": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/z/zilch.vue"
+    },
+    "./zilliz": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/z/zilliz.vue"
     },
     "./zillow": {
       "types": "./types/dd0bq22g.d.ts",

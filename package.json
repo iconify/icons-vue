@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/material-symbols-light",
   "type": "module",
-  "version": "1.0.64",
+  "version": "1.0.65",
   "homepage": "https://icon-sets.iconify.design/material-symbols-light/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "Apache-2.0",
@@ -5661,22 +5661,6 @@
     "./backspace-sharp": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/backspace-sharp.vue"
-    },
-    "./backup": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/b/backup.vue"
-    },
-    "./backup-outline": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/b/backup-outline.vue"
-    },
-    "./backup-outline-rounded": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/b/backup-outline-rounded.vue"
-    },
-    "./backup-rounded": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/b/backup-rounded.vue"
     },
     "./backup-table": {
       "types": "./types/dd0bq22g.d.ts",
@@ -12089,6 +12073,22 @@
     "./chess-queen": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chess-queen.vue"
+    },
+    "./chess-queen-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chess-queen-off.vue"
+    },
+    "./chess-queen-off-outline": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chess-queen-off-outline.vue"
+    },
+    "./chess-queen-off-outline-rounded": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chess-queen-off-outline-rounded.vue"
+    },
+    "./chess-queen-off-rounded": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chess-queen-off-rounded.vue"
     },
     "./chess-queen-outline": {
       "types": "./types/dd0bq22g.d.ts",
@@ -34177,6 +34177,30 @@
     "./mail-asterisk-sharp": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/mail-asterisk-sharp.vue"
+    },
+    "./mail-gear": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mail-gear.vue"
+    },
+    "./mail-gear-outline": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mail-gear-outline.vue"
+    },
+    "./mail-gear-outline-rounded": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mail-gear-outline-rounded.vue"
+    },
+    "./mail-gear-outline-sharp": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mail-gear-outline-sharp.vue"
+    },
+    "./mail-gear-rounded": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mail-gear-rounded.vue"
+    },
+    "./mail-gear-sharp": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mail-gear-sharp.vue"
     },
     "./mail-lock": {
       "types": "./types/dd0bq22g.d.ts",
@@ -68030,9 +68054,25 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/backlight-low-sharp.vue"
     },
+    "./backup": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/backup.vue"
+    },
+    "./backup-outline": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/backup-outline.vue"
+    },
+    "./backup-outline-rounded": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/backup-outline-rounded.vue"
+    },
     "./backup-outline-sharp": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/backup-outline-sharp.vue"
+    },
+    "./backup-rounded": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/backup-rounded.vue"
     },
     "./backup-sharp": {
       "types": "./types/dd0bq22g.d.ts",
@@ -70625,6 +70665,14 @@
     "./chess-pawn-sharp": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chess-pawn-sharp.vue"
+    },
+    "./chess-queen-off-outline-sharp": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chess-queen-off-outline-sharp.vue"
+    },
+    "./chess-queen-off-sharp": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chess-queen-off-sharp.vue"
     },
     "./chess-queen-outline-sharp": {
       "types": "./types/dd0bq22g.d.ts",

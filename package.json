@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/devicon",
   "type": "module",
-  "version": "1.0.46",
+  "version": "1.0.47",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -362,6 +362,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/backbonejs-wordmark.vue"
     },
+    "./backstage": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/backstage.vue"
+    },
+    "./backstage-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/backstage-wordmark.vue"
+    },
     "./ballerina": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/ballerina.vue"
@@ -401,6 +409,14 @@
     "./behance-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/behance-wordmark.vue"
+    },
+    "./betterstack": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/betterstack.vue"
+    },
+    "./betterstack-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/betterstack-wordmark.vue"
     },
     "./bevyengine": {
       "types": "./types/dd0bq22g.d.ts",
@@ -846,6 +862,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/d3js.vue"
     },
+    "./dapr": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dapr.vue"
+    },
+    "./dapr-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dapr-wordmark.vue"
+    },
     "./dart": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/dart.vue"
@@ -1286,6 +1310,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/fish.vue"
     },
+    "./fivetran": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/fivetran.vue"
+    },
+    "./fivetran-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/fivetran-wordmark.vue"
+    },
     "./flask": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/flask.vue"
@@ -1574,6 +1606,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/google-wordmark.vue"
     },
+    "./googleanalytics": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/googleanalytics.vue"
+    },
     "./googleappscript": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/googleappscript.vue"
@@ -1589,6 +1625,14 @@
     "./googlecolab": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/googlecolab.vue"
+    },
+    "./goravel": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/goravel.vue"
+    },
+    "./goravel-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/goravel-wordmark.vue"
     },
     "./gradle": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1641,6 +1685,14 @@
     "./grunt-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/grunt-wordmark.vue"
+    },
+    "./gstreamer": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gstreamer.vue"
+    },
+    "./gstreamer-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gstreamer-wordmark.vue"
     },
     "./hadoop": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1885,6 +1937,14 @@
     "./istio-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/istio-wordmark.vue"
+    },
+    "./itchio": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/itchio.vue"
+    },
+    "./itchio-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/itchio-wordmark.vue"
     },
     "./jaegertracing": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2226,6 +2286,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/latex.vue"
     },
+    "./lean4-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lean4-wordmark.vue"
+    },
     "./leetcode": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/leetcode.vue"
@@ -2273,6 +2337,14 @@
     "./liquibase-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/liquibase-wordmark.vue"
+    },
+    "./livekit": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/livekit.vue"
+    },
+    "./livekit-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/livekit-wordmark.vue"
     },
     "./livewire": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2946,6 +3018,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/perl.vue"
     },
+    "./pestphp": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pestphp.vue"
+    },
+    "./pestphp-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pestphp-wordmark.vue"
+    },
     "./pfsense": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/pfsense.vue"
@@ -3229,6 +3309,14 @@
     "./pycharm-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/pycharm-wordmark.vue"
+    },
+    "./pygame": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pygame.vue"
+    },
+    "./pygame-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pygame-wordmark.vue"
     },
     "./pypi": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3765,6 +3853,10 @@
     "./spack": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/spack.vue"
+    },
+    "./spacy": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/spacy.vue"
     },
     "./spicedb": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4717,6 +4809,14 @@
     "./zend-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/z/zend-wordmark.vue"
+    },
+    "./zeromq": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/z/zeromq.vue"
+    },
+    "./zeromq-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/z/zeromq-wordmark.vue"
     },
     "./zig": {
       "types": "./types/dd0bq22g.d.ts",

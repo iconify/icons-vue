@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/vadivam",
   "type": "module",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "homepage": "https://icon-sets.iconify.design/vadivam/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -17,10 +17,6 @@
     "./a-large-small": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/a-large-small.vue"
-    },
-    "./accessibility": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/a/accessibility.vue"
     },
     "./activity": {
       "types": "./types/dd0bq22g.d.ts",
@@ -197,6 +193,30 @@
     "./app-window-mac": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/app-window-mac.vue"
+    },
+    "./app-window-mac-minus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/app-window-mac-minus.vue"
+    },
+    "./app-window-mac-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/app-window-mac-plus.vue"
+    },
+    "./app-window-mac-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/app-window-mac-x.vue"
+    },
+    "./app-window-minus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/app-window-minus.vue"
+    },
+    "./app-window-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/app-window-plus.vue"
+    },
+    "./app-window-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/app-window-x.vue"
     },
     "./apple": {
       "types": "./types/dd0bq22g.d.ts",
@@ -398,6 +418,38 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/arrow-up-z-a.vue"
     },
+    "./arrows-from-axis-dashed-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrows-from-axis-dashed-horizontal.vue"
+    },
+    "./arrows-from-axis-dashed-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrows-from-axis-dashed-vertical.vue"
+    },
+    "./arrows-from-axis-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrows-from-axis-horizontal.vue"
+    },
+    "./arrows-from-axis-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrows-from-axis-vertical.vue"
+    },
+    "./arrows-to-axis-dashed-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrows-to-axis-dashed-horizontal.vue"
+    },
+    "./arrows-to-axis-dashed-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrows-to-axis-dashed-vertical.vue"
+    },
+    "./arrows-to-axis-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrows-to-axis-horizontal.vue"
+    },
+    "./arrows-to-axis-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrows-to-axis-vertical.vue"
+    },
     "./arrows-up-from-line": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/arrows-up-from-line.vue"
@@ -405,6 +457,10 @@
     "./asterisk": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/asterisk.vue"
+    },
+    "./asterism": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/asterism.vue"
     },
     "./astroid": {
       "types": "./types/dd0bq22g.d.ts",
@@ -542,6 +598,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/baggage-claim.vue"
     },
+    "./balcony": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/balcony.vue"
+    },
     "./ball-wave": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/ball-wave.vue"
@@ -594,9 +654,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/barrel.vue"
     },
+    "./baseball": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/baseball.vue"
+    },
     "./baseline": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/baseline.vue"
+    },
+    "./basketball": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/basketball.vue"
     },
     "./bath": {
       "types": "./types/dd0bq22g.d.ts",
@@ -629,6 +697,10 @@
     "./battery-plus": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/battery-plus.vue"
+    },
+    "./beach-ball": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/beach-ball.vue"
     },
     "./beaker": {
       "types": "./types/dd0bq22g.d.ts",
@@ -725,10 +797,6 @@
     "./biceps-flexed": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/biceps-flexed.vue"
-    },
-    "./bike": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/b/bike.vue"
     },
     "./binary": {
       "types": "./types/dd0bq22g.d.ts",
@@ -938,13 +1006,29 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bot.vue"
     },
+    "./bot-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bot-check.vue"
+    },
     "./bot-message-square": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bot-message-square.vue"
     },
+    "./bot-minus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bot-minus.vue"
+    },
     "./bot-off": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bot-off.vue"
+    },
+    "./bot-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bot-plus.vue"
+    },
+    "./bot-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bot-x.vue"
     },
     "./bottle-wine": {
       "types": "./types/dd0bq22g.d.ts",
@@ -954,9 +1038,21 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bow-arrow.vue"
     },
+    "./bowl-chopsticks": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bowl-chopsticks.vue"
+    },
+    "./bowling": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bowling.vue"
+    },
     "./box": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/box.vue"
+    },
+    "./box-dashed": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/box-dashed.vue"
     },
     "./boxes": {
       "types": "./types/dd0bq22g.d.ts",
@@ -966,9 +1062,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/boxes-linked.vue"
     },
+    "./boxing-glove": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/boxing-glove.vue"
+    },
     "./braces": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/braces.vue"
+    },
+    "./braces-sigma": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/braces-sigma.vue"
     },
     "./brackets": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1065,6 +1169,14 @@
     "./bug-play": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bug-play.vue"
+    },
+    "./bug-stop": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bug-stop.vue"
+    },
+    "./bug-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bug-x.vue"
     },
     "./building": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1250,6 +1362,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cannabis-off.vue"
     },
+    "./cap": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cap.vue"
+    },
     "./captions": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/captions.vue"
@@ -1281,6 +1397,38 @@
     "./card-sim": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/card-sim.vue"
+    },
+    "./carets-from-axis-dashed-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/carets-from-axis-dashed-horizontal.vue"
+    },
+    "./carets-from-axis-dashed-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/carets-from-axis-dashed-vertical.vue"
+    },
+    "./carets-from-axis-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/carets-from-axis-horizontal.vue"
+    },
+    "./carets-from-axis-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/carets-from-axis-vertical.vue"
+    },
+    "./carets-to-axis-dashed-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/carets-to-axis-dashed-horizontal.vue"
+    },
+    "./carets-to-axis-dashed-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/carets-to-axis-dashed-vertical.vue"
+    },
+    "./carets-to-axis-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/carets-to-axis-horizontal.vue"
+    },
+    "./carets-to-axis-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/carets-to-axis-vertical.vue"
     },
     "./carrot": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1450,6 +1598,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/check-line.vue"
     },
+    "./cheese": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cheese.vue"
+    },
     "./chef-hat": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chef-hat.vue"
@@ -1514,6 +1666,26 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chevrons-down-up.vue"
     },
+    "./chevrons-down-up-offset": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevrons-down-up-offset.vue"
+    },
+    "./chevrons-from-axis-dashed-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevrons-from-axis-dashed-horizontal.vue"
+    },
+    "./chevrons-from-axis-dashed-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevrons-from-axis-dashed-vertical.vue"
+    },
+    "./chevrons-from-axis-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevrons-from-axis-horizontal.vue"
+    },
+    "./chevrons-from-axis-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevrons-from-axis-vertical.vue"
+    },
     "./chevrons-left": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chevrons-left.vue"
@@ -1534,6 +1706,26 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chevrons-right-left.vue"
     },
+    "./chevrons-right-left-offset": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevrons-right-left-offset.vue"
+    },
+    "./chevrons-to-axis-dashed-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevrons-to-axis-dashed-horizontal.vue"
+    },
+    "./chevrons-to-axis-dashed-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevrons-to-axis-dashed-vertical.vue"
+    },
+    "./chevrons-to-axis-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevrons-to-axis-horizontal.vue"
+    },
+    "./chevrons-to-axis-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevrons-to-axis-vertical.vue"
+    },
     "./chevrons-up": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chevrons-up.vue"
@@ -1541,6 +1733,10 @@
     "./chevrons-up-down": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chevrons-up-down.vue"
+    },
+    "./chocolate-bar": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chocolate-bar.vue"
     },
     "./church": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1554,6 +1750,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cigarette-off.vue"
     },
+    "./cinema": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cinema.vue"
+    },
     "./circle": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/circle.vue"
@@ -1562,25 +1762,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/circle-arrow-down.vue"
     },
+    "./circle-arrow-down-left-exit": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/circle-arrow-down-left-exit.vue"
+    },
+    "./circle-arrow-down-right-exit": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/circle-arrow-down-right-exit.vue"
+    },
     "./circle-arrow-left": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/circle-arrow-left.vue"
-    },
-    "./circle-arrow-out-down-left": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/c/circle-arrow-out-down-left.vue"
-    },
-    "./circle-arrow-out-down-right": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/c/circle-arrow-out-down-right.vue"
-    },
-    "./circle-arrow-out-up-left": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/c/circle-arrow-out-up-left.vue"
-    },
-    "./circle-arrow-out-up-right": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/c/circle-arrow-out-up-right.vue"
     },
     "./circle-arrow-right": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1589,6 +1781,18 @@
     "./circle-arrow-up": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/circle-arrow-up.vue"
+    },
+    "./circle-arrow-up-left-exit": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/circle-arrow-up-left-exit.vue"
+    },
+    "./circle-arrow-up-right-exit": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/circle-arrow-up-right-exit.vue"
+    },
+    "./circle-bounce": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/circle-bounce.vue"
     },
     "./circle-check": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1673,6 +1877,10 @@
     "./circle-fading-arrow-up": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/circle-fading-arrow-up.vue"
+    },
+    "./circle-fading-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/circle-fading-check.vue"
     },
     "./circle-fading-play": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1794,6 +2002,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/circle-letter-z.vue"
     },
+    "./circle-list": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/circle-list.vue"
+    },
     "./circle-minus": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/circle-minus.vue"
@@ -1817,6 +2029,10 @@
     "./circle-percent": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/circle-percent.vue"
+    },
+    "./circle-person-arms-spread": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/circle-person-arms-spread.vue"
     },
     "./circle-pile": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3102,14 +3318,6 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/focus.vue"
     },
-    "./fold-horizontal": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/f/fold-horizontal.vue"
-    },
-    "./fold-vertical": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/f/fold-vertical.vue"
-    },
     "./folder": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder.vue"
@@ -4258,13 +4466,21 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/link.vue"
     },
-    "./link-2": {
+    "./link-broken": {
       "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/l/link-2.vue"
+      "default": "./components/l/link-broken.vue"
     },
-    "./link-2-off": {
+    "./link-horizontal": {
       "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/l/link-2-off.vue"
+      "default": "./components/l/link-horizontal.vue"
+    },
+    "./link-horizontal-broken": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/link-horizontal-broken.vue"
+    },
+    "./link-horizontal-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/link-horizontal-off.vue"
     },
     "./list": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5034,17 +5250,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/n/navigation.vue"
     },
-    "./navigation-2": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/n/navigation-2.vue"
-    },
-    "./navigation-2-off": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/n/navigation-2-off.vue"
-    },
     "./navigation-off": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/n/navigation-off.vue"
+    },
+    "./navigation-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/navigation-vertical.vue"
+    },
+    "./navigation-vertical-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/navigation-vertical-off.vue"
     },
     "./nepali-rupee": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5370,9 +5586,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/perfume-bottle.vue"
     },
-    "./person-standing": {
+    "./person-arms-spread": {
       "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/p/person-standing.vue"
+      "default": "./components/p/person-arms-spread.vue"
+    },
+    "./person-cycling": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/person-cycling.vue"
+    },
+    "./person-wheelchair-mobility": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/person-wheelchair-mobility.vue"
     },
     "./phi": {
       "types": "./types/dd0bq22g.d.ts",
@@ -6486,29 +6710,21 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/square-arrow-down-left.vue"
     },
+    "./square-arrow-down-left-exit": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-arrow-down-left-exit.vue"
+    },
     "./square-arrow-down-right": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/square-arrow-down-right.vue"
     },
+    "./square-arrow-down-right-exit": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-arrow-down-right-exit.vue"
+    },
     "./square-arrow-left": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/square-arrow-left.vue"
-    },
-    "./square-arrow-out-down-left": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/s/square-arrow-out-down-left.vue"
-    },
-    "./square-arrow-out-down-right": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/s/square-arrow-out-down-right.vue"
-    },
-    "./square-arrow-out-up-left": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/s/square-arrow-out-up-left.vue"
-    },
-    "./square-arrow-out-up-right": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/s/square-arrow-out-up-right.vue"
     },
     "./square-arrow-right": {
       "types": "./types/dd0bq22g.d.ts",
@@ -6530,13 +6746,37 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/square-arrow-up-left.vue"
     },
+    "./square-arrow-up-left-exit": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-arrow-up-left-exit.vue"
+    },
     "./square-arrow-up-right": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/square-arrow-up-right.vue"
     },
+    "./square-arrow-up-right-exit": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-arrow-up-right-exit.vue"
+    },
     "./square-asterisk": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/square-asterisk.vue"
+    },
+    "./square-axis-dashed-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-axis-dashed-horizontal.vue"
+    },
+    "./square-axis-dashed-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-axis-dashed-vertical.vue"
+    },
+    "./square-axis-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-axis-horizontal.vue"
+    },
+    "./square-axis-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-axis-vertical.vue"
     },
     "./square-bookmark": {
       "types": "./types/dd0bq22g.d.ts",
@@ -6545,14 +6785,6 @@
     "./square-bottom-dashed-scissors": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/square-bottom-dashed-scissors.vue"
-    },
-    "./square-centerline-dashed-horizontal": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/s/square-centerline-dashed-horizontal.vue"
-    },
-    "./square-centerline-dashed-vertical": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/s/square-centerline-dashed-vertical.vue"
     },
     "./square-chart-gantt": {
       "types": "./types/dd0bq22g.d.ts",
@@ -6885,14 +7117,6 @@
     "./square-sparkles": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/square-sparkles.vue"
-    },
-    "./square-split-horizontal": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/s/square-split-horizontal.vue"
-    },
-    "./square-split-vertical": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/s/square-split-vertical.vue"
     },
     "./square-square": {
       "types": "./types/dd0bq22g.d.ts",
@@ -7510,14 +7734,6 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/triangle-right.vue"
     },
-    "./triangles-centerline-dashed-horizontal": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/t/triangles-centerline-dashed-horizontal.vue"
-    },
-    "./triangles-centerline-dashed-vertical": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/t/triangles-centerline-dashed-vertical.vue"
-    },
     "./trophy": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/trophy.vue"
@@ -7590,14 +7806,6 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/undo-dot.vue"
     },
-    "./unfold-horizontal": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/u/unfold-horizontal.vue"
-    },
-    "./unfold-vertical": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/u/unfold-vertical.vue"
-    },
     "./ungroup": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/ungroup.vue"
@@ -7605,14 +7813,6 @@
     "./university": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/university.vue"
-    },
-    "./unlink": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/u/unlink.vue"
-    },
-    "./unlink-2": {
-      "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/u/unlink-2.vue"
     },
     "./unplug": {
       "types": "./types/dd0bq22g.d.ts",
@@ -8110,6 +8310,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/z/zoom-out.vue"
     },
+    "./accessibility": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/accessibility.vue"
+    },
     "./badge-alert": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/badge-alert.vue"
@@ -8117,6 +8321,10 @@
     "./battery-warning": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/battery-warning.vue"
+    },
+    "./bike": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bike.vue"
     },
     "./bold": {
       "types": "./types/dd0bq22g.d.ts",
@@ -8130,6 +8338,22 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/circle-alert.vue"
     },
+    "./circle-arrow-out-down-left": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/circle-arrow-out-down-left.vue"
+    },
+    "./circle-arrow-out-down-right": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/circle-arrow-out-down-right.vue"
+    },
+    "./circle-arrow-out-up-left": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/circle-arrow-out-up-left.vue"
+    },
+    "./circle-arrow-out-up-right": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/circle-arrow-out-up-right.vue"
+    },
     "./clock-alert": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/clock-alert.vue"
@@ -8138,9 +8362,25 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud-alert.vue"
     },
+    "./fold-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/fold-horizontal.vue"
+    },
+    "./fold-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/fold-vertical.vue"
+    },
     "./heading": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/heading.vue"
+    },
+    "./link-2": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/link-2.vue"
+    },
+    "./link-2-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/link-2-off.vue"
     },
     "./mail-warning": {
       "types": "./types/dd0bq22g.d.ts",
@@ -8158,9 +8398,21 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/music.vue"
     },
+    "./navigation-2": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/navigation-2.vue"
+    },
+    "./navigation-2-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/navigation-2-off.vue"
+    },
     "./octagon-alert": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/o/octagon-alert.vue"
+    },
+    "./person-standing": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/person-standing.vue"
     },
     "./search-alert": {
       "types": "./types/dd0bq22g.d.ts",
@@ -8169,6 +8421,30 @@
     "./shield-alert": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/shield-alert.vue"
+    },
+    "./square-arrow-out-down-left": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-arrow-out-down-left.vue"
+    },
+    "./square-arrow-out-down-right": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-arrow-out-down-right.vue"
+    },
+    "./square-arrow-out-up-left": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-arrow-out-up-left.vue"
+    },
+    "./square-arrow-out-up-right": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-arrow-out-up-right.vue"
+    },
+    "./square-centerline-dashed-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-centerline-dashed-horizontal.vue"
+    },
+    "./square-centerline-dashed-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-centerline-dashed-vertical.vue"
     },
     "./square-m": {
       "types": "./types/dd0bq22g.d.ts",
@@ -8182,6 +8458,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/square-parking-off.vue"
     },
+    "./square-split-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-split-horizontal.vue"
+    },
+    "./square-split-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-split-vertical.vue"
+    },
     "./trash-2": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/trash-2.vue"
@@ -8189,6 +8473,30 @@
     "./triangle-alert": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/triangle-alert.vue"
+    },
+    "./triangles-centerline-dashed-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/triangles-centerline-dashed-horizontal.vue"
+    },
+    "./triangles-centerline-dashed-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/triangles-centerline-dashed-vertical.vue"
+    },
+    "./unfold-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/unfold-horizontal.vue"
+    },
+    "./unfold-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/unfold-vertical.vue"
+    },
+    "./unlink": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/unlink.vue"
+    },
+    "./unlink-2": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/unlink-2.vue"
     },
     "./*": "./*"
   },

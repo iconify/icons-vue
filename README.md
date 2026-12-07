@@ -106,8 +106,8 @@ There are 273 branches in this repository, one for each icon set.
 - [#griddy-icons](https://github.com/iconify/icons-vue/tree/griddy-icons): **Griddy Icons** (2010 icons, MIT)
 - [#iconamoon](https://github.com/iconify/icons-vue/tree/iconamoon): **IconaMoon** (1781 icons, CC BY 4.0)
 - [#iconoir](https://github.com/iconify/icons-vue/tree/iconoir): **Iconoir** (1671 icons, MIT)
-- [#lucide](https://github.com/iconify/icons-vue/tree/lucide): **Lucide** (2177 icons, ISC)
-- [#lucide-extended](https://github.com/iconify/icons-vue/tree/lucide-extended): **Lucide Extended** (3069 icons, ISC)
+- [#lucide](https://github.com/iconify/icons-vue/tree/lucide): **Lucide** (2181 icons, ISC)
+- [#lucide-extended](https://github.com/iconify/icons-vue/tree/lucide-extended): **Lucide Extended** (3108 icons, ISC)
 - [#lucide-lab](https://github.com/iconify/icons-vue/tree/lucide-lab): **Lucide Lab** (373 icons, ISC)
 - [#uil](https://github.com/iconify/icons-vue/tree/uil): **Unicons** (1215 icons, Apache 2.0)
 - [#tdesign](https://github.com/iconify/icons-vue/tree/tdesign): **TDesign Icons** (2358 icons, MIT)
@@ -115,7 +115,7 @@ There are 273 branches in this repository, one for each icon set.
 - [#majesticons](https://github.com/iconify/icons-vue/tree/majesticons): **Majesticons** (760 icons, MIT)
 - [#gg](https://github.com/iconify/icons-vue/tree/gg): **css.gg** (704 icons, MIT)
 - [#flowbite](https://github.com/iconify/icons-vue/tree/flowbite): **Flowbite Icons** (751 icons, MIT)
-- [#vadivam](https://github.com/iconify/icons-vue/tree/vadivam): **Vadivam** (2020 icons, MIT)
+- [#vadivam](https://github.com/iconify/icons-vue/tree/vadivam): **Vadivam** (2070 icons, MIT)
 - [#basil](https://github.com/iconify/icons-vue/tree/basil): **Basil** (493 icons, CC BY 4.0)
 - [#pixelarticons](https://github.com/iconify/icons-vue/tree/pixelarticons): **Pixelarticons** (1036 icons, MIT)
 - [#pixel](https://github.com/iconify/icons-vue/tree/pixel): **Pixel Icon** (578 icons, CC BY 4.0)
@@ -145,7 +145,7 @@ There are 273 branches in this repository, one for each icon set.
 - [#uix-solid](https://github.com/iconify/icons-vue/tree/uix-solid): **UIX Icons Solid** (23322 icons, MIT)
 - [#kineticons](https://github.com/iconify/icons-vue/tree/kineticons): **Kineticons** (8550 icons, MIT)
 - [#withicons](https://github.com/iconify/icons-vue/tree/withicons): **with icons** (7000 icons, MIT)
-- [#reicon](https://github.com/iconify/icons-vue/tree/reicon): **Reicon** (6590 icons, MIT)
+- [#reicon](https://github.com/iconify/icons-vue/tree/reicon): **Reicon** (6572 icons, MIT)
 - [#hugeicons](https://github.com/iconify/icons-vue/tree/hugeicons): **Huge Icons** (6114 icons, MIT)
 - [#lets-icons](https://github.com/iconify/icons-vue/tree/lets-icons): **Lets Icons** (1528 icons, CC BY 4.0)
 - [#streamline-ultimate](https://github.com/iconify/icons-vue/tree/streamline-ultimate): **Ultimate free icons** (1999 icons, CC BY 4.0)
@@ -207,7 +207,7 @@ There are 273 branches in this repository, one for each icon set.
 - [#radix-icons](https://github.com/iconify/icons-vue/tree/radix-icons): **Radix Icons** (332 icons, MIT)
 - [#zondicons](https://github.com/iconify/icons-vue/tree/zondicons): **Zondicons** (297 icons, MIT)
 - [#uiw](https://github.com/iconify/icons-vue/tree/uiw): **uiw icons** (214 icons, MIT)
-- [#codex](https://github.com/iconify/icons-vue/tree/codex): **CodeX Icons** (217 icons, MIT)
+- [#codex](https://github.com/iconify/icons-vue/tree/codex): **CodeX Icons** (222 icons, MIT)
 - [#ei](https://github.com/iconify/icons-vue/tree/ei): **Evil Icons** (70 icons, MIT)
 - [#heroicons](https://github.com/iconify/icons-vue/tree/heroicons): **HeroIcons** (1288 icons, MIT)
 - [#sidekickicons](https://github.com/iconify/icons-vue/tree/sidekickicons): **SidekickIcons** (672 icons, MIT)
@@ -226,7 +226,7 @@ There are 273 branches in this repository, one for each icon set.
 - [#oui](https://github.com/iconify/icons-vue/tree/oui): **OpenSearch UI** (437 icons, Apache 2.0)
 - [#nrk](https://github.com/iconify/icons-vue/tree/nrk): **NRK Core Icons** (637 icons, CC BY 4.0)
 - [#dinkie-icons](https://github.com/iconify/icons-vue/tree/dinkie-icons): **Dinkie Icons** (1198 icons, MIT)
-- [#qlementine-icons](https://github.com/iconify/icons-vue/tree/qlementine-icons): **Qlementine Icons** (905 icons, MIT)
+- [#qlementine-icons](https://github.com/iconify/icons-vue/tree/qlementine-icons): **Qlementine Icons** (921 icons, MIT)
 
 ### UI Multicolor
 
@@ -263,12 +263,12 @@ There are 273 branches in this repository, one for each icon set.
 
 ### Programming
 
-- [#vscode-icons](https://github.com/iconify/icons-vue/tree/vscode-icons): **VSCode Icons** (1767 icons, MIT)
+- [#vscode-icons](https://github.com/iconify/icons-vue/tree/vscode-icons): **VSCode Icons** (1770 icons, MIT)
 - [#codicon](https://github.com/iconify/icons-vue/tree/codicon): **Codicons** (661 icons, CC BY 4.0)
 - [#material-icon-theme](https://github.com/iconify/icons-vue/tree/material-icon-theme): **Material Icon Theme** (911 icons, MIT)
 - [#file-icons](https://github.com/iconify/icons-vue/tree/file-icons): **File Icons** (930 icons, ISC)
-- [#devicon](https://github.com/iconify/icons-vue/tree/devicon): **Devicon** (1202 icons, MIT)
-- [#devicon-plain](https://github.com/iconify/icons-vue/tree/devicon-plain): **Devicon Plain** (860 icons, MIT)
+- [#devicon](https://github.com/iconify/icons-vue/tree/devicon): **Devicon** (1209 icons, MIT)
+- [#devicon-plain](https://github.com/iconify/icons-vue/tree/devicon-plain): **Devicon Plain** (864 icons, MIT)
 - [#catppuccin](https://github.com/iconify/icons-vue/tree/catppuccin): **Catppuccin Icons** (656 icons, MIT)
 - [#skill-icons](https://github.com/iconify/icons-vue/tree/skill-icons): **Skill Icons** (400 icons, MIT)
 - [#gcp](https://github.com/iconify/icons-vue/tree/gcp): **Google Cloud Icons** (214 icons, Apache 2.0)
@@ -277,16 +277,16 @@ There are 273 branches in this repository, one for each icon set.
 
 ### Logos
 
-- [#simple-icons](https://github.com/iconify/icons-vue/tree/simple-icons): **Simple Icons** (3476 icons, CC0 1.0)
+- [#simple-icons](https://github.com/iconify/icons-vue/tree/simple-icons): **Simple Icons** (3477 icons, CC0 1.0)
 - [#logos](https://github.com/iconify/icons-vue/tree/logos): **SVG Logos** (2093 icons, CC0)
 - [#streamline-logos](https://github.com/iconify/icons-vue/tree/streamline-logos): **Logos free icons** (1362 icons, CC BY 4.0)
 - [#cib](https://github.com/iconify/icons-vue/tree/cib): **CoreUI Brands** (830 icons, CC0 1.0)
 - [#fa7-brands](https://github.com/iconify/icons-vue/tree/fa7-brands): **Font Awesome Brands** (608 icons, CC BY 4.0)
 - [#bxl](https://github.com/iconify/icons-vue/tree/bxl): **Boxicons Brands** (295 icons, MIT)
 - [#nonicons](https://github.com/iconify/icons-vue/tree/nonicons): **Nonicons** (69 icons, MIT)
-- [#thesvg](https://github.com/iconify/icons-vue/tree/thesvg): **theSVG** (3846 icons, MIT)
-- [#thesvg-color](https://github.com/iconify/icons-vue/tree/thesvg-color): **theSVG Color** (5376 icons, MIT)
-- [#selfhst](https://github.com/iconify/icons-vue/tree/selfhst): **selfh.st/icons** (7521 icons, CC BY 4.0)
+- [#thesvg](https://github.com/iconify/icons-vue/tree/thesvg): **theSVG** (3848 icons, MIT)
+- [#thesvg-color](https://github.com/iconify/icons-vue/tree/thesvg-color): **theSVG Color** (5378 icons, MIT)
+- [#selfhst](https://github.com/iconify/icons-vue/tree/selfhst): **selfh.st/icons** (7524 icons, CC BY 4.0)
 - [#cbi](https://github.com/iconify/icons-vue/tree/cbi): **Custom Brand Icons** (1862 icons, CC BY-NC-SA 4.0)
 - [#brandico](https://github.com/iconify/icons-vue/tree/brandico): **Brandico** (45 icons, CC BY SA)
 - [#entypo-social](https://github.com/iconify/icons-vue/tree/entypo-social): **Entypo+ Social** (76 icons, CC BY-SA 4.0)
@@ -312,7 +312,7 @@ There are 273 branches in this repository, one for each icon set.
 
 ### Location
 
-- [#pinhead](https://github.com/iconify/icons-vue/tree/pinhead): **Pinhead Map Icons** (2878 icons, CC0)
+- [#pinhead](https://github.com/iconify/icons-vue/tree/pinhead): **Pinhead Map Icons** (2938 icons, CC0)
 - [#roentgen](https://github.com/iconify/icons-vue/tree/roentgen): **Röntgen** (574 icons, CC BY 4.0)
 - [#maki](https://github.com/iconify/icons-vue/tree/maki): **Maki** (215 icons, CC0)
 - [#temaki](https://github.com/iconify/icons-vue/tree/temaki): **Temaki** (557 icons, CC0)
@@ -400,4 +400,4 @@ There are 273 branches in this repository, one for each icon set.
 - [#vaadin](https://github.com/iconify/icons-vue/tree/vaadin): **Vaadin Icons** (636 icons, Apache 2.0)
 - [#grommet-icons](https://github.com/iconify/icons-vue/tree/grommet-icons): **Grommet Icons** (636 icons, Apache 2.0)
 
-Total: 273 icon sets, 581322 icons.
+Total: 273 icon sets, 581500 icons.

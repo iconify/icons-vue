@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/qlementine-icons",
   "type": "module",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "homepage": "https://icon-sets.iconify.design/qlementine-icons/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -218,9 +218,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/arrows-left-right-12.vue"
     },
+    "./arrows-left-right-16": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrows-left-right-16.vue"
+    },
     "./arrows-up-down-12": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/arrows-up-down-12.vue"
+    },
+    "./arrows-up-down-16": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrows-up-down-16.vue"
     },
     "./asio-16": {
       "types": "./types/dd0bq22g.d.ts",
@@ -910,6 +918,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/duplicate-16.vue"
     },
+    "./ear-16": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/ear-16.vue"
+    },
+    "./ear-crossed-16": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/ear-crossed-16.vue"
+    },
     "./education-16": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/education-16.vue"
@@ -1186,6 +1202,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/function-angle-16.vue"
     },
+    "./function-constant-16": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/function-constant-16.vue"
+    },
     "./function-curve-16": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/function-curve-16.vue"
@@ -1334,6 +1354,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/go-first-16.vue"
     },
+    "./go-from-start-16": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/go-from-start-16.vue"
+    },
     "./go-last-16": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/go-last-16.vue"
@@ -1433,6 +1457,10 @@
     "./hand-rock-16": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/hand-rock-16.vue"
+    },
+    "./hare-16": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/hare-16.vue"
     },
     "./harmonica-16": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1706,6 +1734,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/k/kick-24.vue"
     },
+    "./language-16": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/language-16.vue"
+    },
     "./laptop-16": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/laptop-16.vue"
@@ -1782,6 +1814,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/library-16.vue"
     },
+    "./light-bulb-16": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/light-bulb-16.vue"
+    },
     "./light-bulb-off-16": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/light-bulb-off-16.vue"
@@ -1809,6 +1845,10 @@
     "./lock-24": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/lock-24.vue"
+    },
+    "./lock-filled-16": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lock-filled-16.vue"
     },
     "./lock-screen-16": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2810,6 +2850,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/shuffle-16.vue"
     },
+    "./signature-16": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/signature-16.vue"
+    },
     "./sitar-16": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sitar-16.vue"
@@ -3218,6 +3262,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/tool-24.vue"
     },
+    "./tortoise-16": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tortoise-16.vue"
+    },
     "./tracklist-16": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/tracklist-16.vue"
@@ -3290,9 +3338,25 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/ui-panel-left-16.vue"
     },
+    "./ui-panel-left-collapse-16": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/ui-panel-left-collapse-16.vue"
+    },
+    "./ui-panel-left-expand-16": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/ui-panel-left-expand-16.vue"
+    },
     "./ui-panel-right-16": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/ui-panel-right-16.vue"
+    },
+    "./ui-panel-right-collapse-16": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/ui-panel-right-collapse-16.vue"
+    },
+    "./ui-panel-right-expand-16": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/ui-panel-right-expand-16.vue"
     },
     "./ui-panel-top-16": {
       "types": "./types/dd0bq22g.d.ts",

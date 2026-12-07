@@ -11,6 +11,11 @@ Browse all icons: [preview Qlementine Icons on Iconify](https://icon-sets.iconif
 ## Installation
 
 ```bash
+npm install gitlab:iconify-icons/vue#qlementine-icons
+```
+
+or
+```bash
 npm install github:iconify/icons-vue#qlementine-icons
 ```
 

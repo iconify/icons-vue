@@ -1,6 +1,5 @@
 # @iconify-vue/reicon
 
-⚠️ This is an alternative repository. Main repository has moved to [GitLab](https://gitlab.com/iconify-icons/vue/-/tree/reicon).
 **Reicon**
 
 Author: [REICON](https://github.com/dqev/reicon)

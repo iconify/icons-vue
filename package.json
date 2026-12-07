@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/selfhst",
   "type": "module",
-  "version": "1.0.37",
+  "version": "1.0.38",
   "homepage": "https://icon-sets.iconify.design/selfhst/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "CC-BY-4.0",
@@ -1689,6 +1689,18 @@
     "./atlas-network-light": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/atlas-network-light.vue"
+    },
+    "./atlas-ourplace": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/atlas-ourplace.vue"
+    },
+    "./atlas-ourplace-dark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/atlas-ourplace-dark.vue"
+    },
+    "./atlas-ourplace-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/atlas-ourplace-light.vue"
     },
     "./atlasnode": {
       "types": "./types/dd0bq22g.d.ts",

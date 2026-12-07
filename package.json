@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/vscode-icons",
   "type": "module",
-  "version": "1.0.78",
+  "version": "1.0.79",
   "homepage": "https://icon-sets.iconify.design/vscode-icons/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -1161,6 +1161,10 @@
     "./file-type-fantasticon": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-fantasticon.vue"
+    },
+    "./file-type-fastlane": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-fastlane.vue"
     },
     "./file-type-fastly": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5721,6 +5725,14 @@
     "./folder-type-expo-opened": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-expo-opened.vue"
+    },
+    "./folder-type-fastlane": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-fastlane.vue"
+    },
+    "./folder-type-fastlane-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-fastlane-opened.vue"
     },
     "./folder-type-favicon": {
       "types": "./types/dd0bq22g.d.ts",

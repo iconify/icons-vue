@@ -1,10 +1,10 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/x/xa4slwabl.css';
+import '../../css/z/zr-9w8aup.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":15,"height":15};
-const content = `<path class="xa4slwabl"/>`;
+const content = `<path class="zr-9w8aup"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="pinhead:book-with-bookmark" /></template>

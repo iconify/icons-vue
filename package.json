@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/lucide",
   "type": "module",
-  "version": "1.0.98",
+  "version": "1.0.99",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "ISC",
@@ -1358,6 +1358,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/calendar-range.vue"
     },
+    "./calendar-rss": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-rss.vue"
+    },
     "./calendar-search": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/calendar-search.vue"
@@ -1377,6 +1381,14 @@
     "./calendars": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/calendars.vue"
+    },
+    "./camcorder": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/camcorder.vue"
+    },
+    "./camcorder-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/camcorder-off.vue"
     },
     "./camera": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4325,6 +4337,10 @@
     "./image-down": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/image-down.vue"
+    },
+    "./image-exclamation-point": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/image-exclamation-point.vue"
     },
     "./image-minus": {
       "types": "./types/dd0bq22g.d.ts",

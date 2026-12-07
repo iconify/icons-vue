@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/devicon-plain",
   "type": "module",
-  "version": "1.0.42",
+  "version": "1.0.43",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -1134,6 +1134,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/glitch.vue"
     },
+    "./glpi": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/glpi.vue"
+    },
     "./gnuradio-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/gnuradio-wordmark.vue"
@@ -1633,6 +1637,14 @@
     "./kdeneon": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/k/kdeneon.vue"
+    },
+    "./kdenlive": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/kdenlive.vue"
+    },
+    "./kdenlive-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/kdenlive-wordmark.vue"
     },
     "./keras": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2401,6 +2413,10 @@
     "./polygon-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/polygon-wordmark.vue"
+    },
+    "./pony": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pony.vue"
     },
     "./positron": {
       "types": "./types/dd0bq22g.d.ts",

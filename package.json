@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/devicon",
   "type": "module",
-  "version": "1.0.47",
+  "version": "1.0.48",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -970,6 +970,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/detaspace-wordmark.vue"
     },
+    "./developmentcontainers": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/developmentcontainers.vue"
+    },
     "./devicon": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/devicon.vue"
@@ -1553,6 +1557,10 @@
     "./glitch": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/glitch.vue"
+    },
+    "./glpi": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/glpi.vue"
     },
     "./gnome": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2178,6 +2186,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/k/kdeneon.vue"
     },
+    "./kdenlive": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/kdenlive.vue"
+    },
+    "./kdenlive-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/kdenlive-wordmark.vue"
+    },
     "./keras": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/k/keras.vue"
@@ -2497,6 +2513,14 @@
     "./meteor-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/meteor-wordmark.vue"
+    },
+    "./micronaut": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/micronaut.vue"
+    },
+    "./micronaut-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/micronaut-wordmark.vue"
     },
     "./microsoftgraph": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3141,6 +3165,10 @@
     "./polygon-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/polygon-wordmark.vue"
+    },
+    "./pony": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pony.vue"
     },
     "./portainer": {
       "types": "./types/dd0bq22g.d.ts",

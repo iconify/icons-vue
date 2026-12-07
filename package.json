@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/codex",
   "type": "module",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "homepage": "https://icon-sets.iconify.design/codex/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -74,6 +74,18 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bar-chart.vue"
     },
+    "./battery": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/battery.vue"
+    },
+    "./battery-full": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/battery-full.vue"
+    },
+    "./battery-half": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/battery-half.vue"
+    },
     "./bell": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bell.vue"
@@ -137,6 +149,10 @@
     "./calendar": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/calendar.vue"
+    },
+    "./camera": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/camera.vue"
     },
     "./cart": {
       "types": "./types/dd0bq22g.d.ts",
@@ -597,6 +613,10 @@
     "./picture": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/picture.vue"
+    },
+    "./pie-chart": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pie-chart.vue"
     },
     "./pin": {
       "types": "./types/dd0bq22g.d.ts",

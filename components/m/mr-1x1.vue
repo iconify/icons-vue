@@ -1,13 +1,13 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/o/ou-9bxqmq.css';
-import '../../css/a/art0zmfvp.css';
-import '../../css/t/t-8qjbbze.css';
-import '../../css/p/plgq51beq.css';
+import '../../css/w/w37bw-bot.css';
+import '../../css/u/uu24dcc0l.css';
+import '../../css/f/fqr3e8v6q.css';
+import '../../css/s/sfztxg--y.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":512,"height":512};
-const content = `<path class="ou-9bxqmq"/><path class="art0zmfvp"/><path class="mr-st1 t-8qjbbze"/><path class="plgq51beq"/>`;
+const content = `<path class="w37bw-bot"/><path class="uu24dcc0l"/><path class="fqr3e8v6q"/><path class="sfztxg--y"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="flag:mr-1x1" /></template>

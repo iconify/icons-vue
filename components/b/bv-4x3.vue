@@ -1,15 +1,14 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/o/o83hmlbdl.css';
-import '../../css/n/nv9qcacyl.css';
-import '../../css/z/zlyujhrlt.css';
-import '../../css/g/gy9vsbc7g.css';
-import '../../css/s/s5k3ey5bp.css';
-import '../../css/s/sibrvubte.css';
+import '../../css/v/vpvcczq8a.css';
+import '../../css/j/jtbbcksnj.css';
+import '../../css/l/lm6pm0b8y.css';
+import '../../css/m/md-xipb2i.css';
+import '../../css/x/x8fq0ozzp.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":640,"height":480};
-const content = `<defs><clipPath id="SVGw2PjFdIA"><path class="o83hmlbdl"/></clipPath></defs><g clip-path="url(#SVGw2PjFdIA)" class="nv9qcacyl"><path class="zlyujhrlt"/><path class="gy9vsbc7g"/><path class="s5k3ey5bp"/><path class="sibrvubte"/></g>`;
+const content = `<path class="vpvcczq8a"/><path class="jtbbcksnj"/><path class="lm6pm0b8y"/><path class="md-xipb2i"/><path class="x8fq0ozzp"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="flag:bv-4x3" /></template>

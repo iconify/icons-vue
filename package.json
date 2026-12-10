@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/devicon-plain",
   "type": "module",
-  "version": "1.0.43",
+  "version": "1.0.44",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -993,6 +993,10 @@
     "./frankenphp-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/frankenphp-wordmark.vue"
+    },
+    "./freebsd-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/freebsd-wordmark.vue"
     },
     "./fsharp": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2146,6 +2150,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/n/nomad-wordmark.vue"
     },
+    "./nomi": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/nomi.vue"
+    },
+    "./nomi-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/nomi-wordmark.vue"
+    },
     "./norg": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/n/norg.vue"
@@ -2913,6 +2925,10 @@
     "./sonarqube-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sonarqube-wordmark.vue"
+    },
+    "./sonarqubecloud-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sonarqubecloud-wordmark.vue"
     },
     "./sourceengine": {
       "types": "./types/dd0bq22g.d.ts",

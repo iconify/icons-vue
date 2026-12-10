@@ -1,12 +1,13 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/j/jx0p4fbya.css';
-import '../../css/g/gyr3uh4se.css';
-import '../../css/h/hb997obgc.css';
+import '../../css/i/iqqn36bbk.css';
+import '../../css/j/j48yelbua.css';
+import '../../css/l/lnnvewygg.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="jx0p4fbya"><path class="gyr3uh4se"/><path class="hb997obgc"/></g>`;
+const content = `<g class="jx0p4fbya"><path class="iqqn36bbk"/><path class="j48yelbua"/><path class="lnnvewygg"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="wordpress:gallery" /></template>

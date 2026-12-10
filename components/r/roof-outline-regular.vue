@@ -4,16 +4,16 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="kc2e0qvxl"/><path class="cfd43lbgp"/><path class="utcr20lug"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="lomzz5abh"/><path class="l01wrb87q"/><path class="xtpdjx99u"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="iconmind:roof-outline-regular" /></template>
 <style>
-.cfd43lbgp {
-  d: path("M7 13h10");
+.l01wrb87q {
+  d: path("M7 10.5h10");
 }
 
-.kc2e0qvxl {
-  d: path("M2 18 12 8l10 10Z");
+.lomzz5abh {
+  d: path("m2 15.5 10 -10 10 10Z");
 }
 
 .nrj6p8qat {
@@ -24,8 +24,8 @@ const content = `<g class="nrj6p8qat"><path class="kc2e0qvxl"/><path class="cfd4
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.utcr20lug {
-  d: path("M12 13v5");
+.xtpdjx99u {
+  d: path("M12 10.5v5");
 }
 
 </style>

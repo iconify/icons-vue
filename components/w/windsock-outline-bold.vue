@@ -4,16 +4,20 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="s0phu2bbs"><path class="uw5kuce7r"/><path class="h66tg3bvx"/><path class="oe-98mb0w"/></g>`;
+const content = `<g class="s0phu2bbs"><path class="jrmqdhyqk"/><path class="fsymu9q7s"/><path class="gk2sjf0kf"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="iconmind:windsock-outline-bold" /></template>
 <style>
-.h66tg3bvx {
-  d: path("M6 6h6l6 6 -6 6H6Z");
+.fsymu9q7s {
+  d: path("M8.5 6h6l6 6 -6 6h-6Z");
 }
 
-.oe-98mb0w {
-  d: path("M12 6v12");
+.gk2sjf0kf {
+  d: path("M14.5 6v12");
+}
+
+.jrmqdhyqk {
+  d: path("M5.5 3v18");
 }
 
 .s0phu2bbs {
@@ -22,10 +26,6 @@ const content = `<g class="s0phu2bbs"><path class="uw5kuce7r"/><path class="h66t
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
-}
-
-.uw5kuce7r {
-  d: path("M3 3v18");
 }
 
 </style>

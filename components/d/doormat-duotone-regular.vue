@@ -4,12 +4,12 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="obcmadc5g"/><path class="okiuenbyh"/><path class="l0v-b4kbr"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="y2z9g3bsb"/><path class="iz-9jac4h"/><path class="uxyzhxvwz"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="iconmind:doormat-duotone-regular" /></template>
 <style>
-.l0v-b4kbr {
-  d: path("M8 12h8");
+.iz-9jac4h {
+  d: path("M2 18 7 6h10l5 12Z");
 }
 
 .nrj6p8qat {
@@ -20,15 +20,15 @@ const content = `<g class="nrj6p8qat"><path class="obcmadc5g"/><path class="okiu
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.obcmadc5g {
-  fill: currentColor;
-  d: path("m3 16 7 -7h4l7 7Z");
-  opacity: var(--svg-opacity--0-2, 0.2);
-  stroke: none;
+.uxyzhxvwz {
+  d: path("M7 12h10");
 }
 
-.okiuenbyh {
-  d: path("m3 16 7 -7h4l7 7Z");
+.y2z9g3bsb {
+  fill: currentColor;
+  d: path("M2 18 7 6h10l5 12Z");
+  opacity: var(--svg-opacity--0-2, 0.2);
+  stroke: none;
 }
 
 </style>

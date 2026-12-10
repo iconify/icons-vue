@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="nmmk5p_xc"/><path class="akhe8vn1q"/><path class="v5bcfeb_i"/><path class="hjzvc-b8b"/><path class="qxn8isffb"/><path class="lbkuffism"/><path class="tj_906bjf"/><path class="l8dn9jbyp"/><path class="w60p31c9m"/><path class="e2nq-yvbg"/><path class="e-3fufbxq"/><path class="oqfv9rb9x"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="nmmk5p_xc"/><path class="akhe8vn1q"/><path class="v5bcfeb_i"/><path class="hjzvc-b8b"/><path class="qxn8isffb"/><path class="tj_906bjf"/><path class="l8dn9jbyp"/><path class="w60p31c9m"/><path class="e2nq-yvbg"/><path class="e-3fufbxq"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="iconmind:home-balcony-duotone-regular" /></template>
 <style>
@@ -32,12 +32,6 @@ const content = `<g class="nrj6p8qat"><path class="nmmk5p_xc"/><path class="akhe
   d: path("M2 15h20");
 }
 
-.lbkuffism {
-  stroke-width: var(--svg-stroke-width--5px, 5px);
-  d: path("M2 21h20");
-  opacity: var(--svg-opacity--0-2, 0.2);
-}
-
 .nmmk5p_xc {
   stroke-width: var(--svg-stroke-width--5px, 5px);
   d: path("M4 3v9h16V3");
@@ -50,10 +44,6 @@ const content = `<g class="nrj6p8qat"><path class="nmmk5p_xc"/><path class="akhe
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-}
-
-.oqfv9rb9x {
-  d: path("M2 21h20");
 }
 
 .qxn8isffb {

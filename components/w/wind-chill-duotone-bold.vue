@@ -4,26 +4,34 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="s0phu2bbs"><path class="l5ji9nb1h"/><path class="y6d6ymb5v"/><path class="zbe_bibfe"/><path class="filuri95n"/><path class="p9fnnqwai"/><path class="g7rxpleju"/></g>`;
+const content = `<g class="s0phu2bbs"><path class="jwum2-9_a"/><path class="dv_d_iiwb"/><path class="lkcygn72w"/><path class="iem1pyb4w"/><path class="v_33wotju"/><path class="me6k632rv"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="iconmind:wind-chill-duotone-bold" /></template>
 <style>
-.filuri95n {
-  d: path("M8 4v8m-4 0 8 -8");
-}
-
-.g7rxpleju {
-  d: path("M4 20h14");
-}
-
-.l5ji9nb1h {
+.dv_d_iiwb {
   stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
-  d: path("M8 4v8m-4 0 8 -8");
+  d: path("M3 14h12a3 3 0 1 1 -3 3");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.p9fnnqwai {
-  d: path("M4 16h11a3 3 0 1 1 -3 3");
+.iem1pyb4w {
+  d: path("M16 2v8m-4 0 8 -8");
+}
+
+.jwum2-9_a {
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M16 2v8m-4 0 8 -8");
+  opacity: var(--svg-opacity--0-2, 0.2);
+}
+
+.lkcygn72w {
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M4 20h10");
+  opacity: var(--svg-opacity--0-2, 0.2);
+}
+
+.me6k632rv {
+  d: path("M4 20h10");
 }
 
 .s0phu2bbs {
@@ -34,16 +42,8 @@ const content = `<g class="s0phu2bbs"><path class="l5ji9nb1h"/><path class="y6d6
   stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
 }
 
-.y6d6ymb5v {
-  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
-  d: path("M4 16h11a3 3 0 1 1 -3 3");
-  opacity: var(--svg-opacity--0-2, 0.2);
-}
-
-.zbe_bibfe {
-  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
-  d: path("M4 20h14");
-  opacity: var(--svg-opacity--0-2, 0.2);
+.v_33wotju {
+  d: path("M3 14h12a3 3 0 1 1 -3 3");
 }
 
 </style>

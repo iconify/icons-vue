@@ -4,14 +4,10 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="s0phu2bbs"><path class="uzqto6b0t"/><path class="qmiganh_y"/><path class="gkuwt-n7o"/><path class="hqvb0ld9c"/><path class="bos0j4biy"/></g>`;
+const content = `<g class="s0phu2bbs"><path class="uzqto6b0t"/><path class="qmiganh_y"/><path class="gkuwt-n7o"/><path class="hqvb0ld9c"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="iconmind:smoke-alert-outline-bold" /></template>
 <style>
-.bos0j4biy {
-  d: path("M3 21h18");
-}
-
 .gkuwt-n7o {
   d: path("M9 21a3 3 0 0 1 0 -6");
 }

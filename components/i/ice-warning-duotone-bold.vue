@@ -4,23 +4,20 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="s0phu2bbs"><path class="l48yz708p"/><path class="uweslxo3x"/><path class="o5dmv_b0u"/><path class="j7s0b5bvf"/></g>`;
+const content = `<g class="s0phu2bbs"><path class="su9t5qbqy"/><path class="nm1j_m59p"/><path class="mm71im9oq"/><path class="i8vylwb1k"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="iconmind:ice-warning-duotone-bold" /></template>
 <style>
-.j7s0b5bvf {
-  d: path("M15 13.5v5m-2.5 0 5 -5");
+.i8vylwb1k {
+  d: path("M15 12v5m-2.5 0 5 -5");
 }
 
-.l48yz708p {
-  fill: currentColor;
-  d: path("M12 3.5 21.5 20h-19Z");
-  opacity: var(--svg-opacity--0-2, 0.2);
-  stroke: none;
+.mm71im9oq {
+  d: path("M9 10v5m-2.5 0 5 -5");
 }
 
-.o5dmv_b0u {
-  d: path("M9 11.5v5m-2.5 0 5 -5");
+.nm1j_m59p {
+  d: path("m12 2 9.5 16.5h-19Z");
 }
 
 .s0phu2bbs {
@@ -31,8 +28,11 @@ const content = `<g class="s0phu2bbs"><path class="l48yz708p"/><path class="uwes
   stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
 }
 
-.uweslxo3x {
-  d: path("M12 3.5 21.5 20h-19Z");
+.su9t5qbqy {
+  fill: currentColor;
+  d: path("m12 2 9.5 16.5h-19Z");
+  opacity: var(--svg-opacity--0-2, 0.2);
+  stroke: none;
 }
 
 </style>

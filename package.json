@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/pinhead",
   "type": "module",
-  "version": "1.0.46",
+  "version": "1.0.47",
   "homepage": "https://icon-sets.iconify.design/pinhead/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "CC0-1.0",
@@ -1754,6 +1754,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bull.vue"
     },
+    "./bull-behind-barred-fence": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bull-behind-barred-fence.vue"
+    },
+    "./bull-on-cattle-grid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bull-on-cattle-grid.vue"
+    },
     "./bulldozer": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bulldozer.vue"
@@ -2437,6 +2445,10 @@
     "./cattle-grid": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cattle-grid.vue"
+    },
+    "./cattle-grid-top": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cattle-grid-top.vue"
     },
     "./cave": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3426,6 +3438,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/dogeared-paper.vue"
     },
+    "./dogeared-paper-atop-paper": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dogeared-paper-atop-paper.vue"
+    },
     "./dogeared-paper-outline": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/dogeared-paper-outline.vue"
@@ -3445,6 +3461,10 @@
     "./dogeared-paper-with-justified-text": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/dogeared-paper-with-justified-text.vue"
+    },
+    "./dogeared-paper-with-justified-text-atop-paper-with-justified-text": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dogeared-paper-with-justified-text-atop-paper-with-justified-text.vue"
     },
     "./dollar": {
       "types": "./types/dd0bq22g.d.ts",
@@ -9189,6 +9209,10 @@
     "./sea-lion-and-whistle": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sea-lion-and-whistle.vue"
+    },
+    "./sea-lion-behind-barred-fence": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sea-lion-behind-barred-fence.vue"
     },
     "./sea-star": {
       "types": "./types/dd0bq22g.d.ts",

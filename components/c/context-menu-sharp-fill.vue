@@ -1,0 +1,29 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="gp_8x1bzb"><path class="q0s_n0itz"/><path clip-rule="evenodd" class="bzwe1ouyq"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:context-menu-sharp-fill" /></template>
+<style>
+.bzwe1ouyq {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M4.8296 11.499L2.0531 3.3215C2.0179 3.218 2 3.1094 2 3C2 2.4477 2.4477 2 3 2C3.1144 2 3.228 2.0197 3.3358 2.0581L11.5066 4.9708C11.9049 5.1127 12.1708 5.4899 12.1708 5.9127C12.1708 6.296 11.9517 6.6456 11.6066 6.8127L8.4421 8.3452L6.6565 11.6526C6.4819 11.9759 6.144 12.1775 5.7765 12.1775C5.3482 12.1775 4.9674 11.9046 4.8296 11.499Z");
+  stroke: none;
+}
+
+.gp_8x1bzb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.q0s_n0itz {
+  d: path("M14.17 7L21 7L21 21L7 21L7 14.17M10 12L18 12M10 16L18 16");
+}
+
+</style>

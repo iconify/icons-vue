@@ -4,10 +4,17 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="zy0ctcwpt"/><path class="zxg1t5bmt"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="ktmjbnb5e"/><path class="zxg1t5bmt"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:hand-heart-two-tone" /></template>
 <style>
+.ktmjbnb5e {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M3 16.3L5.8 13.5C6.1 13.2 6.5 13 7 13H9.5C10.32843 13 11 13.67157 11 14.5L11.17 14.17L14.17 11.17C14.95105 10.38895 16.21895 10.38895 17 11.17C17.78105 11.95105 17.78105 13.21895 17 14L13 18C12.4 18.6 11.5 19 10.5 19H5.82843C5.29847 19 4.78921 19.21079 4.41421 19.58579L3 21ZM16.2002 2C15.0002 2 13.9259 2.4369 13 3.2002C12.0741 2.4369 10.9998 2 9.7998 2C7.149 2.0001 5.0002 4.0593 5 6.5996C5 9.1068 6.7093 11.0964 8.8838 13L9.5 13C10.3284 13 11 13.6716 11 14.5L11.1699 14.1699L14.1699 11.1699C14.951 10.3889 16.2189 10.3889 17 11.1699C17.3893 11.5592 17.5838 12.0694 17.585 12.5801C19.5311 10.802 21 8.9234 21 6.5996C20.9998 4.0593 18.851 2.0001 16.2002 2Z");
+  stroke: none;
+}
+
 .nrj6p8qat {
   fill: none;
   stroke: currentColor;
@@ -18,13 +25,6 @@ const content = `<g class="nrj6p8qat"><path class="zy0ctcwpt"/><path class="zxg1
 
 .zxg1t5bmt {
   d: path("M8.9168 13.0295C6.7265 11.1171 5 9.12 5 6.6C5 4.0594 7.149 2 9.8 2C11 2 12.0741 2.4367 13 3.2C13.9259 2.4367 15 2 16.2 2C18.851 2 21 4.0594 21 6.6C21 8.94 19.5113 10.8292 17.5449 12.6183M3 14V22M11 14.5C11 13.67157 10.32843 13 9.5 13H7C6.5 13 6.1 13.2 5.8 13.5L3 16.3M3 21L4.41421 19.58579C4.78921 19.21079 5.29847 19 5.82843 19H10.5C11.5 19 12.4 18.6 13 18L17 14C17.78105 13.21895 17.78105 11.95105 17 11.17C16.21895 10.38895 14.95105 10.38895 14.17 11.17L11.17 14.17");
-}
-
-.zy0ctcwpt {
-  fill: currentColor;
-  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M3 16.3L5.8 13.5C6.1 13.2 6.5 13 7 13H9.5C10.32843 13 11 13.67157 11 14.5L11.17 14.17L14.17 11.17C14.95105 10.38895 16.21895 10.38895 17 11.17C17.78105 11.95105 17.78105 13.21895 17 14L13 18C12.4 18.6 11.5 19 10.5 19H5.82843C5.29847 19 4.78921 19.21079 4.41421 19.58579L3 21Z");
-  stroke: none;
 }
 
 </style>

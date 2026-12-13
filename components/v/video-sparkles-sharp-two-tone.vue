@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="jdnpnfbih"/><path class="smhxg-b7v"/><path class="fmu2vzbby"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="jtp5e2bps"/><path class="jdnpnfbih"/><path class="smhxg-b7v"/><path class="fmu2vzbby"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:video-sparkles-sharp-two-tone" /></template>
 <style>
@@ -24,6 +24,13 @@ const content = `<g class="gp_8x1bzb"><path class="jdnpnfbih"/><path class="smhx
 
 .jdnpnfbih {
   d: path("M16 14L16 22L2 22L2 13L7 13M16 16L22 13L22 22L16 19M8 6.5C8 7.8807 6.8807 9 5.5 9C4.1193 9 3 7.8807 3 6.5C3 5.1193 4.1193 4 5.5 4C6.8807 4 8 5.1193 8 6.5Z");
+}
+
+.jtp5e2bps {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M8 6.5C8 7.8807 6.8807 9 5.5 9C4.1193 9 3 7.8807 3 6.5C3 5.1193 4.1193 4 5.5 4C6.8807 4 8 5.1193 8 6.5ZM16 16L22 13L22 22L16 19Z");
+  stroke: none;
 }
 
 .smhxg-b7v {

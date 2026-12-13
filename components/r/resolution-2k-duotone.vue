@@ -1,0 +1,31 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="nrj6p8qat"><path class="g7_7bto6o"/><path class="mposwe8be"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:resolution-2k-duotone" /></template>
+<style>
+.g7_7bto6o {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M5 3H19C21.2091 3 23 4.7909 23 7V17C23 19.2091 21.2091 21 19 21H5C2.7909 21 1 19.2091 1 17V7C1 4.7909 2.7909 3 5 3Z");
+  stroke: none;
+}
+
+.mposwe8be {
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.75 9.867C5.975 8.667 6.875 8 8 8C9.238 8 10.25 9.067 10.25 10.4C10.25 11.467 9.688 12.133 8.9 12.933L5.75 16L10.25 16M13.75 8L13.75 16M18.25 8L13.75 12.96M15.55 11.2L18.25 16");
+}
+
+.nrj6p8qat {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+</style>

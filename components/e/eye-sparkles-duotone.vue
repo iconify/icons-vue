@@ -4,10 +4,16 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="s85zem2-k"/><path class="xon_9ib8a"/><path class="i2j9gzb7h"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="nsogavbfj"/><path class="d5e-818lj"/><path class="xon_9ib8a"/><path class="i2j9gzb7h"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:eye-sparkles-duotone" /></template>
 <style>
+.d5e-818lj {
+  fill: currentColor;
+  d: path("M16 13C16 15.2091 14.2091 17 12 17C9.7909 17 8 15.2091 8 13C8 10.7909 9.7909 9 12 9C14.2091 9 16 10.7909 16 13Z");
+  stroke: none;
+}
+
 .i2j9gzb7h {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
@@ -23,8 +29,9 @@ const content = `<g class="nrj6p8qat"><path class="s85zem2-k"/><path class="xon_
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.s85zem2-k {
-  d: path("M18.0828 19C16.3675 20.2651 14.2546 21 12 21C7.206 21 3.0523 17.6771 2 13C3.0523 8.3229 7.206 5 12 5M15 13C15 14.6569 13.6569 16 12 16C10.3431 16 9 14.6569 9 13C9 11.3431 10.3431 10 12 10C13.6569 10 15 11.3431 15 13Z");
+.nsogavbfj {
+  stroke-opacity: 0.4;
+  d: path("M18.0828 19C16.3675 20.2651 14.2546 21 12 21C7.206 21 3.0523 17.6771 2 13C3.0523 8.3229 7.206 5 12 5");
 }
 
 .xon_9ib8a {

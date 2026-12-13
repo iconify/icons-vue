@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="v047bxs3n"/><path clip-rule="evenodd" class="fz-u13n7b"/><path class="mps0nrbuk"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="jkn1hxi1e"/><path class="v047bxs3n"/><path clip-rule="evenodd" class="fz-u13n7b"/><path class="mps0nrbuk"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:panel-left-sparkles-two-tone" /></template>
 <style>
@@ -12,6 +12,13 @@ const content = `<g class="nrj6p8qat"><path class="v047bxs3n"/><path clip-rule="
   fill: currentColor;
   fill-rule: evenodd;
   d: path("M19.5492 1.374L20.1373 2.865C20.3173 3.321 20.6787 3.683 21.1352 3.863L22.6261 4.451C22.8518 4.54 23 4.758 23 5C23 5.242 22.8518 5.46 22.6261 5.549L21.1352 6.137C20.6787 6.317 20.3173 6.679 20.1373 7.135L19.5492 8.626C19.4603 8.852 19.2424 9 19 9C18.7576 9 18.5397 8.852 18.4508 8.626L17.8627 7.135C17.6827 6.679 17.3213 6.317 16.8648 6.137L15.3739 5.549C15.1482 5.46 15 5.242 15 5C15 4.758 15.1482 4.54 15.3739 4.451L16.8648 3.863C17.3213 3.683 17.6827 3.321 17.8627 2.865L18.4508 1.374C18.5397 1.148 18.7576 1 19 1C19.2424 1 19.4603 1.148 19.5492 1.374Z");
+  stroke: none;
+}
+
+.jkn1hxi1e {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M8 4H5C3.3431 4 2 5.343 2 7V19C2 20.657 3.3431 22 5 22H8Z");
   stroke: none;
 }
 

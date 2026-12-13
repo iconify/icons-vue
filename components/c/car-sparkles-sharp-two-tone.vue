@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="uwpe6hb7u"/><path clip-rule="evenodd" class="m4i325btt"/><path class="meadp9baj"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="i38_aq0bv"/><path class="uwpe6hb7u"/><path clip-rule="evenodd" class="m4i325btt"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:car-sparkles-sharp-two-tone" /></template>
 <style>
@@ -15,17 +15,17 @@ const content = `<g class="gp_8x1bzb"><path class="uwpe6hb7u"/><path clip-rule="
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
+.i38_aq0bv {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M13 7C13.287 7 13.56 7.124 13.75 7.339L18.571 12.803L22.316 14.052C22.725 14.188 23 14.57 23 15V20C23 20.552 22.552 21 22 21H2C1.448 21 1 20.552 1 20V16C1 15.893 1.018 15.786 1.052 15.684L3.718 7.684C3.854 7.275 4.237 7 4.667 7H13ZM11 1C11.121 1 11.23 1.074 11.275 1.187L11.71 2.29L12.813 2.725C12.926 2.77 13 2.879 13 3C13 3.121 12.926 3.23 12.813 3.275L11.71 3.71L11.275 4.813C11.23 4.926 11.121 5 11 5C10.879 5 10.77 4.926 10.725 4.813L10.29 3.71L9.187 3.275C9.074 3.23 9 3.121 9 3C9 2.879 9.074 2.77 9.187 2.725L10.29 2.29L10.725 1.187C10.77 1.074 10.879 1 11 1Z");
+  stroke: none;
+}
+
 .m4i325btt {
   fill: currentColor;
   fill-rule: evenodd;
   d: path("M19.549 1.374L20.42 3.58L22.626 4.451C22.852 4.54 23 4.758 23 5C23 5.242 22.852 5.46 22.626 5.549L20.42 6.42L19.549 8.626C19.46 8.852 19.242 9 19 9C18.758 9 18.54 8.852 18.451 8.626L17.58 6.42L15.374 5.549C15.148 5.46 15 5.242 15 5C15 4.758 15.148 4.54 15.374 4.451L17.58 3.58L18.451 1.374C18.54 1.148 18.758 1 19 1C19.242 1 19.46 1.148 19.549 1.374Z");
-  stroke: none;
-}
-
-.meadp9baj {
-  fill: currentColor;
-  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M11.275 1.187L11.71 2.29L12.813 2.725C12.926 2.77 13 2.879 13 3C13 3.121 12.926 3.23 12.813 3.275L11.71 3.71L11.275 4.813C11.23 4.926 11.121 5 11 5C10.879 5 10.77 4.926 10.725 4.813L10.29 3.71L9.187 3.275C9.074 3.23 9 3.121 9 3C9 2.879 9.074 2.77 9.187 2.725L10.29 2.29L10.725 1.187C10.77 1.074 10.879 1 11 1C11.121 1 11.23 1.074 11.275 1.187Z");
   stroke: none;
 }
 

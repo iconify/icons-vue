@@ -4,10 +4,16 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="qutcm6znd"/><path clip-rule="evenodd" class="g1waartix"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="dsd56wb1b"/><path class="qutcm6znd"/><path clip-rule="evenodd" class="g1waartix"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:id-card-sparkles-sharp-fill" /></template>
 <style>
+.dsd56wb1b {
+  fill: currentColor;
+  d: path("M11 12C11 13.105 10.105 14 9 14C7.895 14 7 13.105 7 12C7 10.895 7.895 10 9 10C10.105 10 11 10.895 11 12ZM5 22C5 19.791 6.791 18 9 18C11.209 18 13 19.791 13 22Z");
+  stroke: none;
+}
+
 .g1waartix {
   fill: currentColor;
   fill-rule: evenodd;

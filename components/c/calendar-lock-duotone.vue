@@ -4,12 +4,19 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="sc4lwvb1g"/><path class="iacwnlbto"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="sc4lwvb1g"/><path clip-rule="evenodd" class="mkn7kb6pa"/><path class="iacwnlbto"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:calendar-lock-duotone" /></template>
 <style>
 .iacwnlbto {
   d: path("M15 16H20C20.5523 16 21 16.4477 21 17V20C21 20.5523 20.5523 21 20 21H15C14.4477 21 14 20.5523 14 20V17C14 16.4477 14.4477 16 15 16ZM15.5 16V14C15.5 12.8954 16.3954 12 17.5 12C18.6046 12 19.5 12.8954 19.5 14V16");
+}
+
+.mkn7kb6pa {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M15 16H20C20.5523 16 21 16.4477 21 17V20C21 20.5523 20.5523 21 20 21H15C14.4477 21 14 20.5523 14 20V17C14 16.4477 14.4477 16 15 16Z");
+  stroke: none;
 }
 
 .nrj6p8qat {

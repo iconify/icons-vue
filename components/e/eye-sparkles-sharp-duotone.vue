@@ -4,13 +4,24 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="j7-oa0fhr"/><path class="c6upwkbge"/><path class="sjzx1lb1f"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="c27ayx_qa"/><path class="d5e-818lj"/><path class="c6upwkbge"/><path class="sjzx1lb1f"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:eye-sparkles-sharp-duotone" /></template>
 <style>
+.c27ayx_qa {
+  stroke-opacity: 0.4;
+  d: path("M18.4893 18.7002L18.0828 19C16.3675 20.2651 14.2546 21 12 21C7.206 21 3.0523 17.6771 2 13C3.0523 8.3229 7.206 5 12 5L13 5");
+}
+
 .c6upwkbge {
   fill: currentColor;
   d: path("M19.5492 2.3739L20.4196 4.5804L22.6261 5.4508C22.8518 5.5397 23 5.7576 23 6C23 6.2424 22.8518 6.4603 22.6261 6.5492L20.4196 7.4196L19.5492 9.6261C19.4603 9.8518 19.2424 10 19 10C18.7576 10 18.5397 9.8518 18.4508 9.6261L17.5804 7.4196L15.3739 6.5492C15.1482 6.4603 15 6.2424 15 6C15 5.7576 15.1482 5.5397 15.3739 5.4508L17.5804 4.5804L18.4508 2.3739C18.5397 2.1482 18.7576 2 19 2C19.2424 2 19.4603 2.1482 19.5492 2.3739Z");
+  stroke: none;
+}
+
+.d5e-818lj {
+  fill: currentColor;
+  d: path("M16 13C16 15.2091 14.2091 17 12 17C9.7909 17 8 15.2091 8 13C8 10.7909 9.7909 9 12 9C14.2091 9 16 10.7909 16 13Z");
   stroke: none;
 }
 
@@ -19,10 +30,6 @@ const content = `<g class="gp_8x1bzb"><path class="j7-oa0fhr"/><path class="c6up
   stroke: currentColor;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-}
-
-.j7-oa0fhr {
-  d: path("M18.4893 18.7002L18.0828 19C16.3675 20.2651 14.2546 21 12 21C7.206 21 3.0523 17.6771 2 13C3.0523 8.3229 7.206 5 12 5L13 5M15 13C15 14.6569 13.6569 16 12 16C10.3431 16 9 14.6569 9 13C9 11.3431 10.3431 10 12 10C13.6569 10 15 11.3431 15 13Z");
 }
 
 .sjzx1lb1f {

@@ -4,10 +4,16 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="l9wm50sqb"/><path class="n3lt_acge"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="f34o4okyt"/><path class="l9wm50sqb"/><path class="n3lt_acge"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:mail-sparkles-sharp-fill" /></template>
 <style>
+.f34o4okyt {
+  fill: currentColor;
+  d: path("M2 5L2 2L22 2L22 5L12.7071 9C12.2846 9.2817 11.7154 9.2817 11.2929 9Z");
+  stroke: none;
+}
+
 .gp_8x1bzb {
   fill: none;
   stroke: currentColor;

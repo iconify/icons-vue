@@ -4,10 +4,17 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="ya0ec9b9h"/><path clip-rule="evenodd" class="s6_98cb3f"/><path class="eholvabdi"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="bhpcmqbvk"/><path class="u577zmxpl"/><path clip-rule="evenodd" class="s6_98cb3f"/><path class="eholvabdi"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:book-open-sparkles-sharp-duotone" /></template>
 <style>
+.bhpcmqbvk {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M2 3L8 3C9.5738 3 11.0557 3.741 12 5L12 20L11 20C11 18.8954 10.1046 18 9 18L2 18C1.4477 18 1 17.5523 1 17L1 4C1 3.4477 1.4477 3 2 3Z");
+  stroke: none;
+}
+
 .eholvabdi {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
@@ -29,8 +36,8 @@ const content = `<g class="gp_8x1bzb"><path class="ya0ec9b9h"/><path clip-rule="
   stroke: none;
 }
 
-.ya0ec9b9h {
-  d: path("M14.6668 16.935L14 17.1707C12.8348 17.5825 12 18.6937 12 20C12 18.3431 10.6569 17 9 17L2 17L2 4L8 4C10.2091 4 12 5.7909 12 8C12 5.7909 13.7909 4 16 4L22 4L22 13M12 8L12 20");
+.u577zmxpl {
+  d: path("M14.6668 16.935L14 17.1707C12.8348 17.5825 12 18.6937 12 20M12 8C12 5.7909 13.7909 4 16 4L22 4L22 13M12 8L12 20");
 }
 
 </style>

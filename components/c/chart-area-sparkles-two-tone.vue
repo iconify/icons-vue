@@ -4,14 +4,10 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="gdz0xobll"/><path class="tv7polb_o"/><path class="yfmf3s9ul"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="t7-6w8blw"/><path class="wkzrmibkf"/><path class="t5ypvry0c"/><path class="tv7polb_o"/><path class="yfmf3s9ul"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:chart-area-sparkles-two-tone" /></template>
 <style>
-.gdz0xobll {
-  d: path("M3 9L3 20C3 21.1046 3.8954 22 5 22L21 22M7 16L13 10L16 13L21 8L21 17C21 17.5523 20.5523 18 20 18L8 18C7.4477 18 7 17.5523 7 17L7 16Z");
-}
-
 .nrj6p8qat {
   fill: none;
   stroke: currentColor;
@@ -20,10 +16,26 @@ const content = `<g class="nrj6p8qat"><path class="gdz0xobll"/><path class="tv7p
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
+.t5ypvry0c {
+  d: path("M7 16L13 10L16 13L21 8L21 17C21 17.5523 20.5523 18 20 18L8 18C7.4477 18 7 17.5523 7 17L7 16Z");
+}
+
+.t7-6w8blw {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M6.2929 15.2929L12.2929 9.2929C12.4804 9.1054 12.7348 9 13 9C13.2652 9 13.5196 9.1054 13.7071 9.2929L16 11.5858L20.2929 7.2929C20.4804 7.1054 20.7348 7 21 7C21.5523 7 22 7.4477 22 8L22 17C22 18.1046 21.1046 19 20 19L8 19C6.8954 19 6 18.1046 6 17L6 16C6 15.7348 6.1054 15.4804 6.2929 15.2929Z");
+  stroke: none;
+}
+
 .tv7polb_o {
   fill: currentColor;
   d: path("M8.5492 1.3739L9.1373 2.8648C9.3173 3.3213 9.6787 3.6827 10.1352 3.8627L11.6261 4.4508C11.8518 4.5397 12 4.7576 12 5C12 5.2424 11.8518 5.4603 11.6261 5.5492L10.1352 6.1373C9.6787 6.3173 9.3173 6.6787 9.1373 7.1352L8.5492 8.6261C8.4603 8.8518 8.2424 9 8 9C7.7576 9 7.5397 8.8518 7.4508 8.6261L6.8627 7.1352C6.6827 6.6787 6.3213 6.3173 5.8648 6.1373L4.3739 5.5492C4.1482 5.4603 4 5.2424 4 5C4 4.7576 4.1482 4.5397 4.3739 4.4508L5.8648 3.8627C6.3213 3.6827 6.6827 3.3213 6.8627 2.8648L7.4508 1.3739C7.5397 1.1482 7.7576 1 8 1C8.2424 1 8.4603 1.1482 8.5492 1.3739Z");
   stroke: none;
+}
+
+.wkzrmibkf {
+  stroke-opacity: 0.4;
+  d: path("M3 9L3 20C3 21.1046 3.8954 22 5 22L21 22");
 }
 
 .yfmf3s9ul {

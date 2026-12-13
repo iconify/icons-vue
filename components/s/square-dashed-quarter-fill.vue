@@ -4,20 +4,22 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="smliiibgb"/><path class="d73-bct-o"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="smliiibgb"/><path class="nrt-tdl2l"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:square-dashed-quarter-fill" /></template>
 <style>
-.d73-bct-o {
-  d: path("M12 7H15.5C16.3284 7 17 7.67157 17 8.5V12H12V7Z");
-}
-
 .nrj6p8qat {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.nrt-tdl2l {
+  fill: currentColor;
+  d: path("M12 6L15.5 6C16.8807 6 18 7.1193 18 8.5L18 12C18 12.5523 17.5523 13 17 13L12 13C11.4477 13 11 12.5523 11 12L11 7C11 6.4477 11.4477 6 12 6Z");
+  stroke: none;
 }
 
 .smliiibgb {

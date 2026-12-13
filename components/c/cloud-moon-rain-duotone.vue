@@ -4,12 +4,12 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="x-vgh5und"/><path class="ii83jpbag"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="q1i-9qyed"/><path class="x-vgh5und"/><path class="khpjsdbpl"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:cloud-moon-rain-duotone" /></template>
 <style>
-.ii83jpbag {
-  d: path("M3.719 12.904C2.614 11.704 2 10.132 2 8.5C2 4.91 4.91 2 8.5 2C7.844 2.82 7.487 3.839 7.487 4.889C7.487 5.747 7.725 6.588 8.176 7.318M12.5 19V22M16.5 19V22");
+.khpjsdbpl {
+  d: path("M12.5 19V22M16.5 19V22");
 }
 
 .nrj6p8qat {
@@ -18,6 +18,12 @@ const content = `<g class="nrj6p8qat"><path class="x-vgh5und"/><path class="ii83
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.q1i-9qyed {
+  fill: currentColor;
+  d: path("M8.5 1C8.8843 1 9.2358 1.2201 9.4023 1.5664C9.5689 1.9129 9.5213 2.3248 9.2813 2.625C8.7673 3.2674 8.4884 4.0656 8.4883 4.8887C8.4883 5.5615 8.6744 6.2216 9.0273 6.793C9.2492 7.1521 9.2202 7.6113 8.957 7.9414L8.8994 8.0127C8.7219 8.2119 8.5561 8.4213 8.4004 8.6387L6.2832 11.291C5.5626 11.8606 4.9753 12.5913 4.5771 13.4297L4.5 13.5273C4.318 13.7555 4.0456 13.892 3.7539 13.9023C3.4624 13.9125 3.182 13.7966 2.9844 13.582C1.7096 12.1975 1 10.383 1 8.5C1 4.3577 4.3577 1 8.5 1Z");
+  stroke: none;
 }
 
 .x-vgh5und {

@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="kse2j4bnn"/><path clip-rule="evenodd" class="b442c0bgv"/><path class="kkkfxvbwi"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="c87jxe7nq"/><path class="kse2j4bnn"/><path clip-rule="evenodd" class="b442c0bgv"/><path class="kkkfxvbwi"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:panel-right-sparkles-sharp-two-tone" /></template>
 <style>
@@ -12,6 +12,13 @@ const content = `<g class="gp_8x1bzb"><path class="kse2j4bnn"/><path clip-rule="
   fill: currentColor;
   fill-rule: evenodd;
   d: path("M5.549 1.374L6.42 3.58L8.626 4.451C8.852 4.54 9 4.758 9 5C9 5.242 8.852 5.46 8.626 5.549L6.42 6.42L5.549 8.626C5.46 8.852 5.242 9 5 9C4.758 9 4.54 8.852 4.451 8.626L3.58 6.42L1.374 5.549C1.148 5.46 1 5.242 1 5C1 4.758 1.148 4.54 1.374 4.451L3.58 3.58L4.451 1.374C4.54 1.148 4.758 1 5 1C5.242 1 5.46 1.148 5.549 1.374Z");
+  stroke: none;
+}
+
+.c87jxe7nq {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M16 4H22V22H16Z");
   stroke: none;
 }
 

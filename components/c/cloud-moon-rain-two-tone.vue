@@ -4,12 +4,19 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="x-vgh5und"/><path class="ii83jpbag"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="kwkjrccgi"/><path class="x-vgh5und"/><path class="ii83jpbag"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:cloud-moon-rain-two-tone" /></template>
 <style>
 .ii83jpbag {
   d: path("M3.719 12.904C2.614 11.704 2 10.132 2 8.5C2 4.91 4.91 2 8.5 2C7.844 2.82 7.487 3.839 7.487 4.889C7.487 5.747 7.725 6.588 8.176 7.318M12.5 19V22M16.5 19V22");
+}
+
+.kwkjrccgi {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M3.719 12.904C2.614 11.704 2 10.132 2 8.5C2 4.91 4.91 2 8.5 2C7.844 2.82 7.487 3.839 7.487 4.889C7.487 5.747 7.725 6.588 8.176 7.318L8.8326 7.8419L4.3756 13.4279Z");
+  stroke: none;
 }
 
 .nrj6p8qat {

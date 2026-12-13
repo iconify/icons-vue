@@ -4,10 +4,17 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="qb6gxjbus"/><path class="vnhzefb8d"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="qb6gxjbus"/><path clip-rule="evenodd" class="a7zmz2kcs"/><path class="vnhzefb8d"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:calendar-lock-sharp-duotone" /></template>
 <style>
+.a7zmz2kcs {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M14 16L21 16L21 21L14 21Z");
+  stroke: none;
+}
+
 .gp_8x1bzb {
   fill: none;
   stroke: currentColor;

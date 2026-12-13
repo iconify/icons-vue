@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="xuavuhbkk"/><path class="lxr-c948j"/><path class="fumgbtb-p"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="vhsjgu6rk"/><path class="xuavuhbkk"/><path class="lxr-c948j"/><path class="fumgbtb-p"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:inbox-sparkles-two-tone" /></template>
 <style>
@@ -27,6 +27,13 @@ const content = `<g class="nrj6p8qat"><path class="xuavuhbkk"/><path class="lxr-
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.vhsjgu6rk {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M2 15L8 15L10 18L14 18L16 15L22 15L22 19C22 20.6569 20.6569 22 19 22L5 22C3.3431 22 2 20.6569 2 19Z");
+  stroke: none;
 }
 
 .xuavuhbkk {

@@ -4,10 +4,17 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="vk9v_xb8o"/><path class="snibgdcaa"/><path class="n19x7nf9h"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="fl6k2-ueo"/><path class="vk9v_xb8o"/><path class="snibgdcaa"/><path class="n19x7nf9h"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:phone-sparkles-sharp-two-tone" /></template>
 <style>
+.fl6k2-ueo {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M2 4L2 2L9 2L9 8L7.0953 9.4285C8.5144 12.802 11.198 15.4856 14.5715 16.9047L16 15L22 15L22 22L20 22C10.0589 22 2 13.9411 2 4Z");
+  stroke: none;
+}
+
 .gp_8x1bzb {
   fill: none;
   stroke: currentColor;

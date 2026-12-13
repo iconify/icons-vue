@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="j8t4qvb4d"/><path clip-rule="evenodd" class="fz-u13n7b"/><path class="quwn0hbzf"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="la1h8ab6n"/><path class="j8t4qvb4d"/><path clip-rule="evenodd" class="fz-u13n7b"/><path class="quwn0hbzf"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:id-card-sparkles-two-tone" /></template>
 <style>
@@ -17,6 +17,13 @@ const content = `<g class="nrj6p8qat"><path class="j8t4qvb4d"/><path clip-rule="
 
 .j8t4qvb4d {
   d: path("M22 12V19C22 20.657 20.6569 22 19 22H13M13 22H5M13 22C13 19.791 11.2091 18 9 18C6.7909 18 5 19.791 5 22M5 22C3.3431 22 2 20.657 2 19V9C2 7.343 3.3431 6 5 6H12M11 12C11 13.105 10.1046 14 9 14C7.8954 14 7 13.105 7 12C7 10.895 7.8954 10 9 10C10.1046 10 11 10.895 11 12Z");
+}
+
+.la1h8ab6n {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M11 12C11 13.105 10.1046 14 9 14C7.8954 14 7 13.105 7 12C7 10.895 7.8954 10 9 10C10.1046 10 11 10.895 11 12ZM13 22C13 19.791 11.2091 18 9 18C6.7909 18 5 19.791 5 22Z");
+  stroke: none;
 }
 
 .nrj6p8qat {

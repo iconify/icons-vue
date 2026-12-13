@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="u_8pz596c"/><path clip-rule="evenodd" class="bvlas33zs"/><path class="ysdwszfdo"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="hqye-8vxl"/><path class="u_8pz596c"/><path clip-rule="evenodd" class="bvlas33zs"/><path class="ysdwszfdo"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:user-sparkles-sharp-two-tone" /></template>
 <style>
@@ -20,6 +20,13 @@ const content = `<g class="gp_8x1bzb"><path class="u_8pz596c"/><path clip-rule="
   stroke: currentColor;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.hqye-8vxl {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M9 4C10.657 4 12 5.343 12 7C12 8.657 10.657 10 9 10C7.343 10 6 8.657 6 7C6 5.343 7.343 4 9 4Z");
+  stroke: none;
 }
 
 .u_8pz596c {

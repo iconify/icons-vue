@@ -4,10 +4,16 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="fe1sr8boi"/><path clip-rule="evenodd" class="o5b84k2ez"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="dsw8lebpv"/><path class="fe1sr8boi"/><path clip-rule="evenodd" class="o5b84k2ez"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:book-open-sparkles-fill" /></template>
 <style>
+.dsw8lebpv {
+  fill: currentColor;
+  d: path("M12 8C12 5.7909 10.2091 4 8 4L4 4C2.8954 4 2 4.8954 2 6L2 15C2 16.1046 2.8954 17 4 17L9 17C10.6569 17 12 18.3431 12 20Z");
+  stroke: none;
+}
+
 .fe1sr8boi {
   d: path("M14 17.1707C12.8348 17.5825 12 18.6937 12 20C12 18.3431 10.6569 17 9 17L4 17C2.8954 17 2 16.1046 2 15L2 6C2 4.8954 2.8954 4 4 4L8 4C10.2091 4 12 5.7909 12 8C12 5.7909 13.7909 4 16 4L20 4C21.1046 4 22 4.8954 22 6L22 12M12 8L12 20");
 }

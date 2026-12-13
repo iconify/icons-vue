@@ -4,10 +4,14 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="nm633saev"/><path class="mus5l3b9c"/><path class="uc_pegbex"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="tgxuodznu"/><path class="e-3_3od2h"/><path class="mus5l3b9c"/><path class="uc_pegbex"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:broom-sparkles-sharp-duotone" /></template>
 <style>
+.e-3_3od2h {
+  d: path("M15.9271 11.1603L21.1186 1.4723");
+}
+
 .gp_8x1bzb {
   fill: none;
   stroke: currentColor;
@@ -21,8 +25,11 @@ const content = `<g class="gp_8x1bzb"><path class="nm633saev"/><path class="mus5
   stroke: none;
 }
 
-.nm633saev {
-  d: path("M11.5304 13.5362C10.1768 14.466 6.5597 16.1295 2.9198 15.3456C5.7967 18.8355 12.1346 24.7603 14.4719 20.5399C15.086 19.4704 16.2577 17.1141 16.0316 16.2453ZM11.5304 13.5362C11.9756 12.2895 13.4622 10.069 15.8469 11.1603M16.0316 16.2453C16.8369 15.0561 17.9275 12.3742 15.8469 11.1603M15.8469 11.1603L21.2053 1.4845");
+.tgxuodznu {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M12.4209 10.6875C13.3999 9.9121 14.7639 9.5287 16.3427 10.251C16.3725 10.2647 16.4023 10.2794 16.4306 10.2959C17.1356 10.7073 17.6104 11.2724 17.874 11.9258C18.1309 12.5629 18.1647 13.2265 18.0947 13.8272C17.9765 14.8401 17.5476 15.8077 17.1386 16.4903C17.1401 16.8058 17.0833 17.1154 17.0214 17.3692C16.9173 17.7967 16.7528 18.2576 16.5722 18.6973C16.2129 19.5722 15.7482 20.4607 15.4257 21.0235L15.4267 21.0245C15.0626 21.6817 14.5898 22.1948 14.0068 22.5352C13.423 22.876 12.7863 23.0099 12.1484 22.9991C10.9108 22.9779 9.6225 22.4123 8.4501 21.6836C6.0819 20.2117 3.6981 17.7643 2.2285 15.9815C1.9578 15.653 1.9242 15.1888 2.1455 14.8252C2.3668 14.4617 2.7948 14.2786 3.2109 14.3682C6.2802 15.029 9.4091 13.7321 10.7988 12.8702C11.1007 12.1716 11.6343 11.3106 12.4209 10.6875Z");
+  stroke: none;
 }
 
 .uc_pegbex {

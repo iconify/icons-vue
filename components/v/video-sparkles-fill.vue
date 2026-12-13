@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="qrpp1x5rl"/><path class="xeflu-frc"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="qmhzarbes"/><path class="qrpp1x5rl"/><path class="xeflu-frc"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:video-sparkles-fill" /></template>
 <style>
@@ -14,6 +14,12 @@ const content = `<g class="nrj6p8qat"><path class="qrpp1x5rl"/><path class="xefl
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.qmhzarbes {
+  fill: currentColor;
+  d: path("M8 6.5C8 7.8807 6.8807 9 5.5 9C4.1193 9 3 7.8807 3 6.5C3 5.1193 4.1193 4 5.5 4C6.8807 4 8 5.1193 8 6.5ZM16 16L20.5528 13.7236C21.2177 13.3912 22 13.8747 22 14.618L22 20.382C22 21.1253 21.2177 21.6088 20.5528 21.2764L16 19Z");
+  stroke: none;
 }
 
 .qrpp1x5rl {

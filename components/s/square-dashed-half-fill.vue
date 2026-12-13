@@ -4,12 +4,14 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="smliiibgb"/><path class="a1s91ndvs"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="smliiibgb"/><path class="aaaqik-js"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:square-dashed-half-fill" /></template>
 <style>
-.a1s91ndvs {
-  d: path("M12 7H15.5C16.3284 7 17 7.67157 17 8.5V15.5C17 16.3284 16.3284 17 15.5 17H12V7Z");
+.aaaqik-js {
+  fill: currentColor;
+  d: path("M12 6L15.5 6C16.8807 6 18 7.1193 18 8.5L18 15.5C18 16.8807 16.8807 18 15.5 18L12 18C11.4477 18 11 17.5523 11 17L11 7C11 6.4477 11.4477 6 12 6Z");
+  stroke: none;
 }
 
 .nrj6p8qat {

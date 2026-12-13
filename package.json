@@ -1,10 +1,10 @@
 {
   "name": "@iconify-vue/cbi",
   "type": "module",
-  "version": "1.0.62",
+  "version": "1.0.63",
   "homepage": "https://icon-sets.iconify.design/cbi/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
-  "license": "CC-BY-NC-SA-4.0",
+  "license": "MIT",
   "exports": {
     "./02tv": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1934,6 +1934,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/echo-dot-gen-4-clock.vue"
     },
+    "./echo-dot-max": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/echo-dot-max.vue"
+    },
     "./echo-flex": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/echo-flex.vue"
@@ -1954,6 +1958,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/echo-show-10.vue"
     },
+    "./echo-show-11": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/echo-show-11.vue"
+    },
     "./echo-show-15": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/echo-show-15.vue"
@@ -1970,6 +1978,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/echo-show-8-gen-2.vue"
     },
+    "./echo-show-8-gen-4": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/echo-show-8-gen-4.vue"
+    },
     "./echo-show-8-group": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/echo-show-8-group.vue"
@@ -1981,6 +1993,10 @@
     "./echo-studio-2nd": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/echo-studio-2nd.vue"
+    },
+    "./echo-studio-gen-3": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/echo-studio-gen-3.vue"
     },
     "./econt": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2905,6 +2921,26 @@
     "./ikea-5-spot": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/ikea-5-spot.vue"
+    },
+    "./ikea-alpstuga-air-quality": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/ikea-alpstuga-air-quality.vue"
+    },
+    "./ikea-alpstuga-co2": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/ikea-alpstuga-co2.vue"
+    },
+    "./ikea-alpstuga-humidity": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/ikea-alpstuga-humidity.vue"
+    },
+    "./ikea-alpstuga-pm25": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/ikea-alpstuga-pm25.vue"
+    },
+    "./ikea-alpstuga-temperature": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/ikea-alpstuga-temperature.vue"
     },
     "./ikea-bilresa-dual-button": {
       "types": "./types/dd0bq22g.d.ts",

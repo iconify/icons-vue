@@ -4,15 +4,10 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":32,"height":32};
-const content = `<defs><path id="SVGkmD2pcDi" class="v0gg97qyp"/><path id="SVG9uE6kbuY" class="z7ndbjq6l"/><path id="SVGzDGqUdfB" class="ftky09bif"/><path id="SVGQeZtMdxO" class="pl4m74b7b"/><path id="SVGacQscbWK" class="ys1wvda4y"/></defs><g transform="translate(0 .21)scale(.98666)"><defs><linearGradient id="SVG7kWvFdZp"><stop offset="0" class="wdbnyqq0a"/><stop offset="1" class="gru9z3wbo"/></linearGradient><clipPath id="SVGqpIVPcCN"><path class="ang0-8bkx"/></clipPath></defs><g clip-path="url(#SVGqpIVPcCN)" transform="translate(2.76 1.99)scale(.11923)"><path fill="url(#SVG7kWvFdZp)" class="qvdjvbboh"/></g><use href="#SVGkmD2pcDi"/><use href="#SVG9uE6kbuY"/><use href="#SVGzDGqUdfB"/><use href="#SVGQeZtMdxO"/><use href="#SVGacQscbWK"/><use href="#SVGkmD2pcDi"/><use href="#SVG9uE6kbuY"/><use href="#SVGzDGqUdfB"/><use href="#SVGQeZtMdxO"/><use href="#SVGacQscbWK"/></g>`;
+const content = `<g transform="translate(0 .21)scale(.98666)"><defs><linearGradient id="SVGFTLIlehY"><stop class="wdbnyqq0a"/><stop offset="1" class="gru9z3wbo"/></linearGradient></defs><path fill="url(#SVGFTLIlehY)" transform="translate(2.76 1.99)scale(.11923)" class="qvdjvbboh"/><path class="v0gg97qyp"/><path class="z7ndbjq6l"/><path class="ftky09bif"/><path class="pl4m74b7b"/><path class="ys1wvda4y"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="vscode-icons:file-type-ng-pipe-dart" /></template>
 <style>
-.ang0-8bkx {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h223v236H0z");
-}
-
 .ftky09bif {
   fill: var(--svg-color--66c3fa, #66c3fa);
   d: path("M23.18 17.69a.6.6 0 0 0-.4.16l-3.7 2.13l3.7 3.68l4.42 4.42l.85-1.52L25 19.27l-1.42-1.41a.6.6 0 0 0-.4-.17");

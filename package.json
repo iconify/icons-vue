@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/thesvg",
   "type": "module",
-  "version": "1.0.23",
+  "version": "1.0.24",
   "homepage": "https://icon-sets.iconify.design/thesvg/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -3533,6 +3533,10 @@
     "./docker": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/docker.vue"
+    },
+    "./docker-new": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/docker-new.vue"
     },
     "./docsdotrs": {
       "types": "./types/dd0bq22g.d.ts",

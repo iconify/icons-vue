@@ -1,12 +1,10 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/h/hntgybcog.css';
-import '../../css/p/p9-zrkb4g.css';
-import '../../css/d/d8oe4y4nn.css';
+import '../../css/x/x_75g_6df.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="hntgybcog"><path class="p9-zrkb4g"/><path class="d8oe4y4nn"/></g>`;
+const content = `<path class="x_75g_6df"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="hugeicons:circle-gauge" /></template>

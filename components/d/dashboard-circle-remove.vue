@@ -1,12 +1,10 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/j/jx0p4fbya.css';
-import '../../css/c/cwobmmbvu.css';
-import '../../css/e/e90-k_qvj.css';
+import '../../css/m/ml1bmbb3h.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="jx0p4fbya"><path class="cwobmmbvu"/><path class="e90-k_qvj"/></g>`;
+const content = `<path class="ml1bmbb3h"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="hugeicons:dashboard-circle-remove" /></template>

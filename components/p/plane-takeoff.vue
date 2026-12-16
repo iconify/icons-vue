@@ -1,12 +1,10 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/h/hntgybcog.css';
-import '../../css/d/d-x-cbbtm.css';
-import '../../css/d/dv62wvbyi.css';
+import '../../css/o/oemgx0y9e.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="hntgybcog"><path class="d-x-cbbtm"/><path clip-rule="evenodd" class="dv62wvbyi"/></g>`;
+const content = `<path class="oemgx0y9e"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="hugeicons:plane-takeoff" /></template>

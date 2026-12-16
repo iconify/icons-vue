@@ -1,12 +1,12 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/d/ddvgu8bvv.css';
-import '../../css/r/rxrqbko2q.css';
-import '../../css/s/si8melbls.css';
+import '../../css/h/hntgybcog.css';
+import '../../css/d/dt-emlbjp.css';
+import '../../css/e/e5kqksb_y.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ddvgu8bvv"><path class="rxrqbko2q"/><path class="si8melbls"/></g>`;
+const content = `<g class="hntgybcog"><path class="dt-emlbjp"/><path class="e5kqksb_y"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="hugeicons:mail-01" /></template>

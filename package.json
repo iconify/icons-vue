@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/kubai-duotone",
   "type": "module",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "homepage": "https://icon-sets.iconify.design/kubai-duotone/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -349,6 +349,10 @@
     "./brick-phone": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/brick-phone.vue"
+    },
+    "./brick-wall": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/brick-wall.vue"
     },
     "./bridge": {
       "types": "./types/dd0bq22g.d.ts",
@@ -761,6 +765,10 @@
     "./comb": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/comb.vue"
+    },
+    "./combination-lock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/combination-lock.vue"
     },
     "./command": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1558,6 +1566,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/k/key-card.vue"
     },
+    "./key-round": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/key-round.vue"
+    },
     "./keyboard": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/k/keyboard.vue"
@@ -1681,6 +1693,10 @@
     "./lock-open": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/lock-open.vue"
+    },
+    "./locker": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/locker.vue"
     },
     "./log-in": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2426,6 +2442,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/search-sparkle.vue"
     },
+    "./security-key": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/security-key.vue"
+    },
     "./send": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/send.vue"
@@ -2585,6 +2605,10 @@
     "./smart-bulb": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/smart-bulb.vue"
+    },
+    "./smart-lock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/smart-lock.vue"
     },
     "./smartphone": {
       "types": "./types/dd0bq22g.d.ts",

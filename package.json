@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/devicon-plain",
   "type": "module",
-  "version": "1.0.45",
+  "version": "1.0.46",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -2218,6 +2218,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/o/objectivec.vue"
     },
+    "./obsidian": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/obsidian.vue"
+    },
     "./ocaml": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/o/ocaml.vue"
@@ -2273,6 +2277,14 @@
     "./opengl": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/o/opengl.vue"
+    },
+    "./openshift": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/openshift.vue"
+    },
+    "./openshift-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/openshift-wordmark.vue"
     },
     "./openstack-wordmark": {
       "types": "./types/dd0bq22g.d.ts",

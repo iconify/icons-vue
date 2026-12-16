@@ -1,15 +1,14 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/n/nzd01mb0l.css';
-import '../../css/w/wlhyncciu.css';
-import '../../css/d/dpfqr4jfd.css';
-import '../../css/t/to6oxfb5t.css';
-import '../../css/b/bqs4254cf.css';
+import '../../css/x/xnua-lujq.css';
+import '../../css/v/vye5r2uhf.css';
+import '../../css/c/cerp886bk.css';
+import '../../css/d/dw5j3db_c.css';
+import '../../css/t/tflaytkpi.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="d2kvgvbvc"><path class="nzd01mb0l wm-k"/><path class="wlhyncciu wm-a"/><path class="dpfqr4jfd wm-s"/><path class="to6oxfb5t"/><path class="bqs4254cf"/></g>`;
+const content = `<path class="wm-k xnua-lujq"/><path class="vye5r2uhf wm-k"/><path class="cerp886bk wm-k"/><path class="dw5j3db_c wm-s"/><path class="tflaytkpi wm-s"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-bauhaus:rakhi" /></template>

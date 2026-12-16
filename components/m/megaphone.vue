@@ -1,14 +1,14 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/v/vmlj--b4j.css';
-import '../../css/w/w53fznbzo.css';
-import '../../css/a/amhn4-8wy.css';
-import '../../css/t/tsvzyp4zs.css';
+import '../../css/m/mzck7hwnn.css';
+import '../../css/r/rnlxe_b0i.css';
+import '../../css/b/b9fflfb2p.css';
+import '../../css/o/ozfagnb9y.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="sv7ay2bxn"><path class="vmlj--b4j wm-shadow"/><path class="w53fznbzo wm-shadow"/><path class="amhn4-8wy"/><path class="tsvzyp4zs"/></g>`;
+const content = `<g class="sv7ay2bxn"><path class="mzck7hwnn wm-shadow"/><path class="rnlxe_b0i wm-shadow"/><path class="b9fflfb2p"/><path class="ozfagnb9y"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-brutal:megaphone" /></template>

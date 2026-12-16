@@ -1,16 +1,16 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/u/u2g18ubeq.css';
-import '../../css/k/kmw72r0-w.css';
-import '../../css/p/pmyvgs41w.css';
-import '../../css/r/rf8cmab4i.css';
-import '../../css/i/ifyzbpbsk.css';
-import '../../css/p/p8f9ftbey.css';
+import '../../css/m/mkiykccrt.css';
+import '../../css/g/gkep5w8rz.css';
+import '../../css/q/q6m1wxblf.css';
+import '../../css/f/f13foxbvw.css';
+import '../../css/s/stq8y9bih.css';
+import '../../css/v/vo-dl8ipu.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="sv7ay2bxn"><path class="u2g18ubeq wm-shadow"/><path class="kmw72r0-w wm-shadow"/><path class="pmyvgs41w"/><path class="rf8cmab4i"/><path class="ifyzbpbsk"/><path class="p8f9ftbey"/></g>`;
+const content = `<g class="sv7ay2bxn"><path class="mkiykccrt wm-shadow"/><path class="gkep5w8rz wm-shadow"/><path class="q6m1wxblf"/><path class="f13foxbvw"/><path class="stq8y9bih"/><path class="vo-dl8ipu"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-brutal:grape" /></template>

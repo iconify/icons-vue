@@ -1,15 +1,16 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/g/ggfpxfbjq.css';
-import '../../css/z/z9hbohb-l.css';
-import '../../css/l/l8h6qcbaz.css';
-import '../../css/j/j7wmfrb_j.css';
-import '../../css/f/fkt5p9b6g.css';
+import '../../css/t/t0e2pzb5n.css';
+import '../../css/b/bzm21z5nk.css';
+import '../../css/a/acmd680pi.css';
+import '../../css/j/jrx9hib3v.css';
+import '../../css/z/z6nwo8_jm.css';
+import '../../css/r/rghz0jxrc.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="sv7ay2bxn"><path class="ggfpxfbjq wm-shadow"/><path class="wm-shadow z9hbohb-l"/><path class="l8h6qcbaz"/><path class="j7wmfrb_j"/><path class="fkt5p9b6g"/></g>`;
+const content = `<g class="sv7ay2bxn"><path class="t0e2pzb5n wm-shadow"/><path class="bzm21z5nk wm-shadow"/><path class="acmd680pi"/><path class="jrx9hib3v"/><path class="z6nwo8_jm"/><path class="rghz0jxrc"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-brutal:snow-globe" /></template>

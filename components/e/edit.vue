@@ -1,20 +1,20 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/l/l5eak3k2p.css';
-import '../../css/b/beaistbdf.css';
-import '../../css/x/xiq-ylbvu.css';
-import '../../css/o/ofp21pb2p.css';
-import '../../css/b/bc5xbi_em.css';
-import '../../css/f/fpz_uo1yq.css';
-import '../../css/z/z_oofnbir.css';
-import '../../css/h/h0z6_7x5o.css';
-import '../../css/r/r9r36-bun.css';
-import '../../css/u/uxs7cfbgx.css';
-import '../../css/v/vdw0ltbde.css';
+import '../../css/e/exwrc0-ch.css';
+import '../../css/e/ewpuwjk5s.css';
+import '../../css/w/wzsvadbpl.css';
+import '../../css/t/t0bq92s7b.css';
+import '../../css/l/l8e-jgutd.css';
+import '../../css/c/ch08ltbry.css';
+import '../../css/w/wfk5ufybb.css';
+import '../../css/q/qrrrxfb4t.css';
+import '../../css/g/g6-di8bsw.css';
+import '../../css/s/snvpo47uo.css';
+import '../../css/u/u6ni80eft.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="l5eak3k2p"><path class="beaistbdf wm-shadow"/><path class="wm-shadow xiq-ylbvu"/><path class="ofp21pb2p wm-a"/><path class="bc5xbi_em wm-a"/><path class="fpz_uo1yq wm-shadow"/><path class="wm-k z_oofnbir"/><path class="h0z6_7x5o wm-k"/><path class="r9r36-bun wm-k"/><path class="uxs7cfbgx wm-k"/><path class="vdw0ltbde wm-k"/></g>`;
+const content = `<g class="exwrc0-ch"><path class="ewpuwjk5s wm-shadow"/><path class="wm-shadow wzsvadbpl"/><path class="t0bq92s7b wm-a"/><path class="l8e-jgutd wm-a"/><path class="ch08ltbry wm-a"/><path class="wfk5ufybb wm-shadow"/><path class="qrrrxfb4t wm-k"/><path class="g6-di8bsw wm-a"/><path class="snvpo47uo wm-a"/><path class="u6ni80eft wm-a"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-brutal:edit" /></template>

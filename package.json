@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/gcp",
   "type": "module",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "homepage": "https://icon-sets.iconify.design/gcp/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "Apache-2.0",
@@ -30,6 +30,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/ai-hub.vue"
     },
+    "./ai-hypercomputer": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/ai-hypercomputer.vue"
+    },
     "./ai-platform": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/ai-platform.vue"
@@ -37,6 +41,10 @@
     "./ai-platform-unified": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/ai-platform-unified.vue"
+    },
+    "./alloydb": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alloydb.vue"
     },
     "./analytics-hub": {
       "types": "./types/dd0bq22g.d.ts",
@@ -490,6 +498,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/dialogflow-insights.vue"
     },
+    "./distributed-cloud": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/distributed-cloud.vue"
+    },
     "./document-ai": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/document-ai.vue"
@@ -562,6 +574,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/home.vue"
     },
+    "./hyperdisk": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/hyperdisk.vue"
+    },
     "./identity-and-access-management": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/identity-and-access-management.vue"
@@ -605,6 +621,10 @@
     "./managed-service-for-microsoft-active-directory": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/managed-service-for-microsoft-active-directory.vue"
+    },
+    "./mandiant": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mandiant.vue"
     },
     "./media-translation-api": {
       "types": "./types/dd0bq22g.d.ts",
@@ -770,6 +790,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/security-key-enforcement.vue"
     },
+    "./security-operations": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/security-operations.vue"
+    },
     "./service-discovery": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/service-discovery.vue"
@@ -801,6 +825,10 @@
     "./text-to-speech": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/text-to-speech.vue"
+    },
+    "./threat-intelligence": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/threat-intelligence.vue"
     },
     "./tools-for-powershell": {
       "types": "./types/dd0bq22g.d.ts",

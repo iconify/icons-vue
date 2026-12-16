@@ -3,16 +3,15 @@ import { Icon } from '@iconify/css-vue';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/f/fqk8mibcy.css';
 import '../../css/y/yfymn2bvd.css';
-import '../../css/b/b6vzryvsq.css';
-import '../../css/o/oqtx7vx4e.css';
-import '../../css/p/p3ddu8_ez.css';
-import '../../css/b/bep1dcbjr.css';
-import '../../css/u/u17-ivwjl.css';
-import '../../css/j/jv8o85bde.css';
+import '../../css/y/yn4n6ybip.css';
+import '../../css/s/svmfumhwt.css';
+import '../../css/d/dpc96bc-b.css';
+import '../../css/j/jz5mb6b5p.css';
+import '../../css/n/nsj6-ssql.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><defs><linearGradient id="SVG67aN8Gry" x1="9" x2="15" y1="1.25" y2="22.5" gradientUnits="userSpaceOnUse"><stop offset="0" class="fqk8mibcy"/><stop offset="1" class="yfymn2bvd"/></linearGradient></defs><path class="b6vzryvsq wm-s"/><path fill="url(#SVG67aN8Gry)" class="oqtx7vx4e"/><path class="p3ddu8_ez wm-s"/><path class="bep1dcbjr wm-shine"/><path class="u17-ivwjl wm-shine"/><path class="jv8o85bde wm-shine"/></g>`;
+const content = `<g class="ft5dv1b6b"><defs><linearGradient id="SVGZKFl8qTw" x1="9" x2="15" y1="3" y2="21.5" gradientUnits="userSpaceOnUse"><stop offset="0" class="fqk8mibcy"/><stop offset="1" class="yfymn2bvd"/></linearGradient></defs><path fill="url(#SVGZKFl8qTw)" class="wm-k yn4n6ybip"/><path class="svmfumhwt wm-shine"/><path class="dpc96bc-b wm-shine"/><path class="jz5mb6b5p wm-s"/><path class="nsj6-ssql wm-s"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-utsav:worried" /></template>

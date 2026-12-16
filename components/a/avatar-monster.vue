@@ -1,17 +1,21 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/d/d2kvgvbvc.css';
-import '../../css/k/klh-up_ri.css';
-import '../../css/y/y5fyjsb_p.css';
-import '../../css/p/pfflpcbkb.css';
-import '../../css/l/lks9sub9w.css';
-import '../../css/u/ulmodiksv.css';
-import '../../css/e/ecs_t0pta.css';
-import '../../css/h/hoo95tb1o.css';
+import '../../css/r/rcmw4fb7n.css';
+import '../../css/b/b0klsibde.css';
+import '../../css/g/gzx03v7rb.css';
+import '../../css/c/cmnr4ibza.css';
+import '../../css/g/gyf0mybey.css';
+import '../../css/x/x1efjjbmz.css';
+import '../../css/z/zogn8ticg.css';
+import '../../css/p/pa3q9vb1b.css';
+import '../../css/l/lm2o5lblj.css';
+import '../../css/i/igi5k1_wj.css';
+import '../../css/y/y383ftdpf.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="d2kvgvbvc"><path class="klh-up_ri wm-shadow"/><path class="y5fyjsb_p"/><path class="pfflpcbkb"/><path class="lks9sub9w"/><path class="ulmodiksv"/><path class="ecs_t0pta"/><path class="hoo95tb1o wm-s"/></g>`;
+const content = `<g class="d2kvgvbvc"><path class="rcmw4fb7n wm-shadow"/><path class="b0klsibde"/><path class="gzx03v7rb"/><path class="cmnr4ibza wm-a"/><path class="gyf0mybey wm-a"/><path class="x1efjjbmz"/><path class="zogn8ticg"/><path class="pa3q9vb1b"/><path class="lm2o5lblj wm-shine"/><path class="igi5k1_wj"/><path class="wm-a y383ftdpf"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-retro:avatar-monster" /></template>

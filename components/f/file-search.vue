@@ -1,12 +1,12 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/s/sleag_yqb.css';
+import '../../css/j/jtiu0dbgo.css';
 import '../../css/i/i-420qk_u.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="sleag_yqb"/><circle class="i-420qk_u"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="jtiu0dbgo"/><circle class="i-420qk_u"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="meteor-icons:file-search" /></template>

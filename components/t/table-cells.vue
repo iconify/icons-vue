@@ -2,11 +2,11 @@
 import { Icon } from '@iconify/css-vue';
 import '../../css/n/nrj6p8qat.css';
 import '../../css/j/jhxi-trnl.css';
-import '../../css/e/e1hbs9wui.css';
+import '../../css/p/p6o6e3bta.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><rect class="jhxi-trnl"/><path class="e1hbs9wui"/></g>`;
+const content = `<g class="nrj6p8qat"><rect class="jhxi-trnl"/><path class="p6o6e3bta"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="meteor-icons:table-cells" /></template>

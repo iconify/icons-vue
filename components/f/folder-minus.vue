@@ -1,10 +1,10 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/v/v3q8ycbvs.css';
+import '../../css/u/uw-uzcc1y.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="v3q8ycbvs"/>`;
+const content = `<path class="uw-uzcc1y"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="meteor-icons:folder-minus" /></template>

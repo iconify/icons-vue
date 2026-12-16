@@ -1,10 +1,10 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/m/mgfwo7b5f.css';
+import '../../css/d/d0w0lccpo.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="mgfwo7b5f"/>`;
+const content = `<path class="d0w0lccpo"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="meteor-icons:tree-deciduous" /></template>

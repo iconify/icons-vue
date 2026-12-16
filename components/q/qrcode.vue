@@ -4,11 +4,11 @@ import '../../css/n/nrj6p8qat.css';
 import '../../css/j/jfr6wqbhu.css';
 import '../../css/l/l78icwe5e.css';
 import '../../css/y/yny8akbhl.css';
-import '../../css/v/v57gnebou.css';
+import '../../css/s/s4_-6yd2z.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><rect class="jfr6wqbhu"/><rect class="l78icwe5e"/><rect class="yny8akbhl"/><path class="v57gnebou"/></g>`;
+const content = `<g class="nrj6p8qat"><rect class="jfr6wqbhu"/><rect class="l78icwe5e"/><rect class="yny8akbhl"/><path class="s4_-6yd2z"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="meteor-icons:qrcode" /></template>

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/thesvg-color",
   "type": "module",
-  "version": "1.0.37",
+  "version": "1.0.38",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -421,6 +421,10 @@
     "./agent-qa": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/agent-qa.vue"
+    },
+    "./agent-skills": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/agent-skills.vue"
     },
     "./agentz": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1270,6 +1274,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/appwrite.vue"
     },
+    "./appwrite-legacy": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/appwrite-legacy.vue"
+    },
     "./aqua": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/aqua.vue"
@@ -1517,6 +1525,10 @@
     "./atom": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/atom.vue"
+    },
+    "./atomgit": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/atomgit.vue"
     },
     "./atproto": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2321,6 +2333,14 @@
     "./blockchaindotcom": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/blockchaindotcom.vue"
+    },
+    "./blockstream-dark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/blockstream-dark.vue"
+    },
+    "./blockstream-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/blockstream-light.vue"
     },
     "./blogent": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4922,9 +4942,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/doc2x.vue"
     },
-    "./docker": {
+    "./docker-dark": {
       "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/d/docker.vue"
+      "default": "./components/d/docker-dark.vue"
+    },
+    "./docker-legacy": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/docker-legacy.vue"
+    },
+    "./docker-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/docker-light.vue"
     },
     "./docker-new-dark": {
       "types": "./types/dd0bq22g.d.ts",
@@ -7581,6 +7609,10 @@
     "./google-translate": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/google-translate.vue"
+    },
+    "./google-translate-2026": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/google-translate-2026.vue"
     },
     "./google-tv": {
       "types": "./types/dd0bq22g.d.ts",
@@ -12578,9 +12610,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/n/netim.vue"
     },
-    "./netlify": {
+    "./netlify-dark": {
       "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/n/netlify.vue"
+      "default": "./components/n/netlify-dark.vue"
+    },
+    "./netlify-legacy": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/netlify-legacy.vue"
+    },
+    "./netlify-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/netlify-light.vue"
     },
     "./nette": {
       "types": "./types/dd0bq22g.d.ts",
@@ -13693,6 +13733,10 @@
     "./optimism": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/o/optimism.vue"
+    },
+    "./optimizely": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/optimizely.vue"
     },
     "./optionos": {
       "types": "./types/dd0bq22g.d.ts",
@@ -15010,13 +15054,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/printables.vue"
     },
-    "./prisma-dark": {
+    "./prisma": {
       "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/p/prisma-dark.vue"
+      "default": "./components/p/prisma.vue"
     },
-    "./prisma-light": {
+    "./prisma-legacy-dark": {
       "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/p/prisma-light.vue"
+      "default": "./components/p/prisma-legacy-dark.vue"
+    },
+    "./prisma-legacy-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/prisma-legacy-light.vue"
     },
     "./prismic": {
       "types": "./types/dd0bq22g.d.ts",
@@ -15285,6 +15333,10 @@
     "./pydantic": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/pydantic.vue"
+    },
+    "./pydantic-legacy": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pydantic-legacy.vue"
     },
     "./pydanticai": {
       "types": "./types/dd0bq22g.d.ts",
@@ -16450,6 +16502,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/rustfs.vue"
     },
+    "./rutube": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/rutube.vue"
+    },
     "./rwkv": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/rwkv.vue"
@@ -17521,6 +17577,14 @@
     "./spacex": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/spacex.vue"
+    },
+    "./spacexai-dark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/spacexai-dark.vue"
+    },
+    "./spacexai-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/spacexai-light.vue"
     },
     "./spack": {
       "types": "./types/dd0bq22g.d.ts",
@@ -19029,6 +19093,14 @@
     "./together-ai-dark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/together-ai-dark.vue"
+    },
+    "./together-ai-legacy-dark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/together-ai-legacy-dark.vue"
+    },
+    "./together-ai-legacy-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/together-ai-legacy-light.vue"
     },
     "./together-ai-light": {
       "types": "./types/dd0bq22g.d.ts",
@@ -20926,6 +20998,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/w/wix.vue"
     },
+    "./wizebot": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wizebot.vue"
+    },
     "./wizz-air": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/w/wizz-air.vue"
@@ -21194,6 +21270,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/y/yabai.vue"
     },
+    "./yadisk": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/y/yadisk.vue"
+    },
     "./yale": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/y/yale.vue"
@@ -21414,6 +21494,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/z/zebra-technologies.vue"
     },
+    "./zectrix": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/z/zectrix.vue"
+    },
     "./zed-dark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/z/zed-dark.vue"
@@ -21594,6 +21678,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/z/zulip.vue"
     },
+    "./zx": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/z/zx.vue"
+    },
     "./zyft": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/z/zyft.vue"
@@ -21609,6 +21697,10 @@
     "./customtkinter": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/customtkinter.vue"
+    },
+    "./docker": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/docker.vue"
     },
     "./fans": {
       "types": "./types/dd0bq22g.d.ts",
@@ -21629,6 +21721,18 @@
     "./n8n": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/n/n8n.vue"
+    },
+    "./netlify": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/netlify.vue"
+    },
+    "./prisma-dark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/prisma-dark.vue"
+    },
+    "./prisma-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/prisma-light.vue"
     },
     "./*": "./*"
   },

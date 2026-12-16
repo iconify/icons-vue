@@ -4,15 +4,10 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":32,"height":32};
-const content = `<path class="apf0facvy"/><g class="cau6jvb7b"><path class="g3hslzboo"/><path class="wf-k18j7a"/><path class="otmjdgkmg"/></g>`;
+const content = `<path class="sbsi-vq4l"/><g class="cau6jvb7b"><path class="g3hslzboo"/><path class="wf-k18j7a"/><path class="otmjdgkmg"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="vscode-icons:folder-type-light-electron" /></template>
 <style>
-.apf0facvy {
-  fill: var(--svg-color--7cbbbf, #7cbbbf);
-  d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 4.2h-8.2l1.1-2.1h7.1Z");
-}
-
 .cau6jvb7b {
   fill: var(--svg-color--2b2e3b, #2b2e3b);
 }
@@ -23,6 +18,11 @@ const content = `<path class="apf0facvy"/><g class="cau6jvb7b"><path class="g3hs
 
 .otmjdgkmg {
   d: path("M20.1 29.9c-1.74 0-3.3-1.55-4.28-4.25l.64-.23c.86 2.38 2.22 3.8 3.64 3.8a3.6 3.6 0 0 0 2.81-2.06l.58.35c-.93 1.54-2.14 2.39-3.4 2.39m4.45-4.77l-.64-.2a17 17 0 0 0 .72-5c0-4.14-1.37-7.8-3.3-8.94a1.4 1.4 0 1 1 .18-.7v.02c2.25 1.18 3.8 5.08 3.8 9.61a18 18 0 0 1-.76 5.21M20.1 9.58a.72.72 0 1 0 .73.72a.7.7 0 0 0-.73-.72m0 11.66a1.3 1.3 0 0 1-1.3-1.03a1.3 1.3 0 0 1 .19-.99a1.32 1.32 0 0 1 2.4.43a1.3 1.3 0 0 1-.18.98a1.3 1.3 0 0 1-.83.58z");
+}
+
+.sbsi-vq4l {
+  fill: var(--svg-color--2f8592, #2f8592);
+  d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 4.2h-8.2l1.1-2.1h7.1Z");
 }
 
 .wf-k18j7a {

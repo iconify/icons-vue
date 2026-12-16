@@ -4,17 +4,17 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":32,"height":32};
-const content = `<path class="x_vyizbli"/><path class="sxug-3biw"/><path class="zpc94sbyf"/>`;
+const content = `<path class="h1w36-bgw"/><path class="asiqywbww"/><path class="zpc94sbyf"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="vscode-icons:folder-type-light-drizzle-orm-opened" /></template>
 <style>
-.sxug-3biw {
-  fill: var(--svg-color--585858, #585858);
+.asiqywbww {
+  fill: var(--svg-color--738d38, #738d38);
   d: path("M25.7 13.7H.5l3.8 12.8h25.2z");
 }
 
-.x_vyizbli {
-  fill: var(--svg-color--585858, #585858);
+.h1w36-bgw {
+  fill: var(--svg-color--738d38, #738d38);
   d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 18.7H6.6V11.8h20.8Zm0-14.5h-8.2l1.1-2.1h7.1Z");
 }
 

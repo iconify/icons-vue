@@ -4,12 +4,12 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":32,"height":32};
-const content = `<path class="kkpu-wbbb"/><path clip-rule="evenodd" class="omugg8g-d"/>`;
+const content = `<path class="iv9vx7bir"/><path clip-rule="evenodd" class="omugg8g-d"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="vscode-icons:folder-type-light-zed" /></template>
 <style>
-.kkpu-wbbb {
-  fill: var(--svg-color--525252, #525252);
+.iv9vx7bir {
+  fill: var(--svg-color--6c6c6c, #6c6c6c);
   d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 4.2h-8.2l1.1-2.1h7.1Z");
 }
 

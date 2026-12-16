@@ -4,12 +4,12 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":32,"height":32};
-const content = `<path class="guphndeza"/><path class="zjo2t7b4s"/><path class="m-9tibbot"/>`;
+const content = `<path class="c3daswbfw"/><path class="zjo2t7b4s"/><path class="m-9tibbot"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="vscode-icons:folder-type-light-skill" /></template>
 <style>
-.guphndeza {
-  fill: var(--svg-color--3e3e3e, #3e3e3e);
+.c3daswbfw {
+  fill: var(--svg-color--757575, #757575);
   d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 4.2h-8.2l1.1-2.1h7.1Z");
 }
 

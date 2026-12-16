@@ -1,10 +1,10 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/j/j29l6eqzi.css';
+import '../../css/b/bz49aem_r.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":15,"height":15};
-const content = `<path class="j29l6eqzi"/>`;
+const content = `<path class="bz49aem_r"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="pinhead:life-ring" /></template>

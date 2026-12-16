@@ -1,10 +1,10 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/f/fcn09ub7j.css';
+import '../../css/e/eeyw70bnt.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":15,"height":15};
-const content = `<path class="fcn09ub7j"/>`;
+const content = `<path class="eeyw70bnt"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="pinhead:nervous-face-in-circle" /></template>

@@ -1,17 +1,26 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/o/o0p377wpb.css';
-import '../../css/f/f3cst6b1w.css';
-import '../../css/e/ej9pk_xvg.css';
-import '../../css/c/c0hbpgc9l.css';
-import '../../css/g/gd237klye.css';
-import '../../css/b/bl932bc8m.css';
-import '../../css/l/ljnfe5bpa.css';
-import '../../css/j/j0z6k879b.css';
+import '../../css/f/fywdhs7bh.css';
+import '../../css/v/vow02qalf.css';
+import '../../css/j/jlawsmwnk.css';
+import '../../css/i/idpdgi1wp.css';
+import '../../css/k/kv_0tdfnl.css';
+import '../../css/a/agr5m1lnf.css';
+import '../../css/k/kuqkq2m7u.css';
+import '../../css/a/a5tsrba1c.css';
+import '../../css/u/uew-icc8p.css';
+import '../../css/e/eiosilb3d.css';
+import '../../css/t/tuae9up-n.css';
+import '../../css/a/al7qqyzcx.css';
+import '../../css/p/p6czoebjw.css';
+import '../../css/u/uyl1xz8ic.css';
+import '../../css/z/zz2mcfbmk.css';
+import '../../css/t/tzmrqcblf.css';
+import '../../css/z/zq95ytm1o.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="o0p377wpb wm-shadow"/><path class="f3cst6b1w wm-k"/><path class="ej9pk_xvg wm-k"/><path class="c0hbpgc9l wm-k"/><path class="gd237klye wm-k"/><path class="bl932bc8m wm-k"/><path class="ljnfe5bpa wm-shine"/><path class="j0z6k879b wm-k"/>`;
+const content = `<path class="fywdhs7bh wm-shadow"/><path class="vow02qalf wm-k"/><path class="jlawsmwnk wm-k"/><path class="idpdgi1wp wm-k"/><path class="kv_0tdfnl wm-k"/><path class="agr5m1lnf wm-k"/><path class="kuqkq2m7u wm-k"/><path class="a5tsrba1c wm-k"/><path class="uew-icc8p wm-k"/><path class="eiosilb3d wm-k"/><path class="tuae9up-n wm-k"/><path class="al7qqyzcx wm-k"/><path class="p6czoebjw wm-k"/><path class="uyl1xz8ic wm-shine"/><path class="wm-k zz2mcfbmk"/><path class="tzmrqcblf wm-a"/><path class="wm-k zq95ytm1o"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-pastel:avatar-dino" /></template>

@@ -1,12 +1,12 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/n/n1lsf0bnc.css';
-import '../../css/t/th3if11oc.css';
-import '../../css/o/o-n-fog1d.css';
+import '../../css/y/y_1ryokgr.css';
+import '../../css/a/avt9vybgw.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="n1lsf0bnc"><path class="th3if11oc wm-k"/><path class="o-n-fog1d wm-a"/></g>`;
+const content = `<g class="n1lsf0bnc"><path class="wm-k y_1ryokgr"/><path class="avt9vybgw wm-a"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons:dhak-gloss" /></template>

@@ -1,13 +1,13 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/h/hjxvjzbmm.css';
-import '../../css/a/a-ykpnb1v.css';
-import '../../css/v/v5gb87bbj.css';
+import '../../css/d/d4b28p-zy.css';
+import '../../css/r/r-vpihwjv.css';
+import '../../css/b/b_y6u2zee.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="dt0cm9dhy"><path class="hjxvjzbmm"/><path class="a-ykpnb1v wm-s"/><path class="v5gb87bbj wm-a"/></g>`;
+const content = `<g class="dt0cm9dhy"><path class="d4b28p-zy wm-k"/><path class="r-vpihwjv"/><circle class="b_y6u2zee wm-s"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons:plum-blossom" /></template>

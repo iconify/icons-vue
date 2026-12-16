@@ -2,14 +2,14 @@
 import { Icon } from '@iconify/css-vue';
 import '../../css/d/dkv48acbf.css';
 import '../../css/t/tdz9v5bjp.css';
-import '../../css/p/psr97mb_s.css';
-import '../../css/p/pcg7sbb1l.css';
-import '../../css/w/wlb0b7siw.css';
-import '../../css/g/g8n191bla.css';
+import '../../css/d/dbl6ebcyi.css';
+import '../../css/k/kzhburmbu.css';
+import '../../css/p/ptl1b_wvq.css';
+import '../../css/o/o0b413gcn.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="dkv48acbf"><path class="tdz9v5bjp"/><path class="psr97mb_s wm-shine"/><path class="pcg7sbb1l wm-k"/><path class="wlb0b7siw wm-a"/><path class="g8n191bla wm-deco"/></g>`;
+const content = `<g class="dkv48acbf"><path class="tdz9v5bjp"/><path class="dbl6ebcyi wm-shine"/><path class="kzhburmbu wm-k"/><path class="ptl1b_wvq wm-a"/><path class="o0b413gcn wm-deco"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-kawaii:crayon" /></template>

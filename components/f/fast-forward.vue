@@ -2,14 +2,15 @@
 import { Icon } from '@iconify/css-vue';
 import '../../css/d/dkv48acbf.css';
 import '../../css/z/zey8rubqr.css';
-import '../../css/x/xjsuye19a.css';
-import '../../css/m/mf3_dkb4y.css';
-import '../../css/g/g052_gijf.css';
-import '../../css/r/rh9qoibkn.css';
+import '../../css/c/caf9-acnc.css';
+import '../../css/j/jol85ibef.css';
+import '../../css/j/jl8z2qbht.css';
+import '../../css/t/t-sa5acms.css';
+import '../../css/f/fig6ujb-p.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="dkv48acbf"><path class="zey8rubqr"/><path class="wm-shine xjsuye19a"/><path class="mf3_dkb4y wm-k"/><path class="g052_gijf wm-a"/><path class="rh9qoibkn wm-deco"/></g>`;
+const content = `<g class="dkv48acbf"><path class="zey8rubqr"/><path class="caf9-acnc wm-shine"/><path class="jol85ibef wm-k"/><path class="jl8z2qbht wm-a"/><path class="t-sa5acms"/><path class="fig6ujb-p"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-kawaii:fast-forward" /></template>

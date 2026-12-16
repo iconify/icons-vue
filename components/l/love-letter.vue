@@ -3,15 +3,15 @@ import { Icon } from '@iconify/css-vue';
 import '../../css/d/dkv48acbf.css';
 import '../../css/a/awz2ckbxc.css';
 import '../../css/w/wj6rrnm-u.css';
-import '../../css/p/paob__tuf.css';
-import '../../css/j/jffir3tnu.css';
-import '../../css/s/spyerhbkn.css';
-import '../../css/z/zr33d1b2c.css';
-import '../../css/k/kg6-vmgwc.css';
+import '../../css/b/bk1wqebin.css';
+import '../../css/w/w3w4ig0or.css';
+import '../../css/b/bkkzz0bvy.css';
+import '../../css/q/qguahoeoh.css';
+import '../../css/v/vjr8b9jwh.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="dkv48acbf"><path class="awz2ckbxc"/><path class="wj6rrnm-u"/><path class="paob__tuf wm-shine"/><path class="jffir3tnu wm-k"/><path class="spyerhbkn wm-a"/><path class="wm-s zr33d1b2c"/><path class="kg6-vmgwc wm-deco"/></g>`;
+const content = `<g class="dkv48acbf"><path class="awz2ckbxc"/><path class="wj6rrnm-u"/><path class="bk1wqebin wm-shine"/><path class="w3w4ig0or wm-k"/><path class="bkkzz0bvy wm-a"/><path class="qguahoeoh wm-s"/><path class="vjr8b9jwh wm-deco"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-kawaii:love-letter" /></template>

@@ -2,16 +2,16 @@
 import { Icon } from '@iconify/css-vue';
 import '../../css/d/dkv48acbf.css';
 import '../../css/d/dkdd3n86d.css';
-import '../../css/l/lz421kbzw.css';
-import '../../css/h/h71q4n6nr.css';
-import '../../css/f/fqpodu9zv.css';
-import '../../css/s/sy8psqbjp.css';
-import '../../css/q/q7n5evbgb.css';
-import '../../css/e/e475xk4sh.css';
+import '../../css/k/krp8nk1qk.css';
+import '../../css/f/f_c50jnav.css';
+import '../../css/m/m-6zr7brg.css';
+import '../../css/l/l4vfrb4mv.css';
+import '../../css/i/i9_2wjstg.css';
+import '../../css/h/h4969fbdp.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="dkv48acbf"><path class="dkdd3n86d"/><path class="lz421kbzw"/><path class="h71q4n6nr wm-k"/><path class="fqpodu9zv wm-a"/><path class="sy8psqbjp"/><path class="q7n5evbgb"/><path class="e475xk4sh wm-shine"/></g>`;
+const content = `<g class="dkv48acbf"><path class="dkdd3n86d"/><path class="krp8nk1qk"/><path class="f_c50jnav wm-k"/><path class="m-6zr7brg wm-a"/><path class="l4vfrb4mv"/><path class="i9_2wjstg"/><path class="h4969fbdp wm-shine"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-kawaii:paint-roller" /></template>

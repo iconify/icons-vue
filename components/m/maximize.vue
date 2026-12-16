@@ -1,13 +1,13 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/d/dkv48acbf.css';
-import '../../css/i/iaj7s3_yg.css';
-import '../../css/z/znvz1583k.css';
-import '../../css/i/ieozswbpg.css';
+import '../../css/u/uwmzfgnfv.css';
+import '../../css/o/ouruvjban.css';
+import '../../css/g/gr8x26bsr.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="dkv48acbf"><path class="iaj7s3_yg wm-k"/><path class="wm-a znvz1583k"/><path class="ieozswbpg wm-deco"/></g>`;
+const content = `<g class="dkv48acbf"><path class="uwmzfgnfv wm-k"/><path class="ouruvjban wm-a"/><path class="gr8x26bsr wm-deco"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-kawaii:maximize" /></template>

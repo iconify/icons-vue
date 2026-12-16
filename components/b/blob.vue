@@ -1,0 +1,20 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<path class="qs_zx4kex"/>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:blob" /></template>
+<style>
+.qs_zx4kex {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.1317 2C11.9979 2 14.9138 2.0127 17.5936 3.0443C20.4311 4.1366 22.6535 6.629 21.8245 9.31C21.2089 11.3013 18.8351 12.4089 18.6513 14.5315C18.4941 16.3474 20.1575 17.9524 19.7091 19.753C18.9508 22.7974 14.8218 22.3339 11.2472 20.7973C8.6033 19.6607 5.6965 18.839 3.8431 16.6201C1.6803 14.0308 1.5485 10.3957 2.7853 7.2215C3.8907 4.3845 6.1637 2 9.1317 2Z");
+}
+
+</style>

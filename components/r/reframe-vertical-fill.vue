@@ -1,0 +1,29 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="nrj6p8qat"><path class="yb-r88bvm"/><path class="igp9-zbpe"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:reframe-vertical-fill" /></template>
+<style>
+.igp9-zbpe {
+  d: path("M6 4L6 3C6 2.4477 6.4477 2 7 2L7.5 2M11.5 2L12.5 2M16.5 2L17 2C17.5523 2 18 2.4477 18 3L18 4M6 20L6 21C6 21.5523 6.4477 22 7 22L7.5 22M11.5 22L12.5 22M16.5 22L17 22C17.5523 22 18 21.5523 18 21L18 20");
+}
+
+.nrj6p8qat {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.yb-r88bvm {
+  fill: currentColor;
+  d: path("M5 7C3.3431 7 2 8.3431 2 10L2 14C2 15.6569 3.3431 17 5 17L19 17C20.6569 17 22 15.6569 22 14L22 10C22 8.3431 20.6569 7 19 7L5 7Z");
+  stroke: none;
+}
+
+</style>

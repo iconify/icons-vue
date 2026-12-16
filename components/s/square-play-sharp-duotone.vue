@@ -4,19 +4,19 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="v8hgvi38z"/><path class="dlmhq6b1l"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="v8hgvi38z"/><path class="gxyvmnhav"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:square-play-sharp-duotone" /></template>
 <style>
-.dlmhq6b1l {
-  d: path("M8.9627 8.1039L16.0373 12L8.9627 15.8961L8.9627 8.1039Z");
-}
-
 .gp_8x1bzb {
   fill: none;
   stroke: currentColor;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.gxyvmnhav {
+  d: path("M8.4627 8.1039L15.5373 12L8.4627 15.8961L8.4627 8.1039Z");
 }
 
 .v8hgvi38z {

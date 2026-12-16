@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/k8s",
   "type": "module",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "homepage": "https://icon-sets.iconify.design/k8s/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "Apache-2.0",
@@ -14,6 +14,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud-controller-manager.vue"
     },
+    "./cluster-autoscaler": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cluster-autoscaler.vue"
+    },
     "./clusterrole": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/clusterrole.vue"
@@ -25,6 +29,10 @@
     "./configmap": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/configmap.vue"
+    },
+    "./control-plane-node": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/control-plane-node.vue"
     },
     "./controller-manager": {
       "types": "./types/dd0bq22g.d.ts",
@@ -149,6 +157,10 @@
     "./user": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/user.vue"
+    },
+    "./vertical-pod-autoscaler": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/vertical-pod-autoscaler.vue"
     },
     "./volume": {
       "types": "./types/dd0bq22g.d.ts",

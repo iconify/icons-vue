@@ -1,0 +1,21 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/w/wh1kkob1l.css';
+import '../../css/o/o7mwsacit.css';
+import '../../css/m/m7b3m4blq.css';
+import '../../css/t/tpe61zbnm.css';
+import '../../css/i/i7jq6qbvv.css';
+import '../../css/b/bag_wr8_u.css';
+import '../../css/s/se7leybxh.css';
+import '../../css/m/m1ff85jfh.css';
+import '../../css/b/bfgljzahn.css';
+import '../../css/w/wyo24cbbl.css';
+import '../../css/a/aiuhbdc4k.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="ft5dv1b6b"><defs><linearGradient id="SVG4Y4w425E" x1="0" x2="0" y1="2.5" y2="21.5" gradientUnits="userSpaceOnUse"><stop offset="0" class="wh1kkob1l"/><stop offset=".45" class="wh1kkob1l"/><stop offset="1" class="o7mwsacit"/></linearGradient><linearGradient id="SVGUF4McbrR" x1="3" x2="21" y1="2.5" y2="21.5" gradientUnits="userSpaceOnUse"><stop offset="0" class="m7b3m4blq"/><stop offset=".28" class="tpe61zbnm"/><stop offset=".5" class="m7b3m4blq"/><stop offset=".78" class="i7jq6qbvv"/><stop offset="1" class="m7b3m4blq"/></linearGradient></defs><path stroke="url(#SVGUF4McbrR)" class="bag_wr8_u wm-k"/><path class="se7leybxh wm-k"/><path stroke="url(#SVGUF4McbrR)" class="m1ff85jfh wm-k"/><path fill="url(#SVG4Y4w425E)" stroke="url(#SVGUF4McbrR)" class="bfgljzahn wm-k"/><path class="wm-shine wyo24cbbl"/><path class="aiuhbdc4k wm-shine"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-lunar:flower-2" /></template>

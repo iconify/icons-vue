@@ -1,13 +1,18 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/e/e2nwjacxb.css';
-import '../../css/n/n2-vjlbye.css';
-import '../../css/k/kyuqe4bdp.css';
+import '../../css/i/i8efyjg2p.css';
+import '../../css/x/xmh86ebak.css';
+import '../../css/n/n9p34obup.css';
+import '../../css/r/rmp4ozmhk.css';
+import '../../css/e/e7l52eglm.css';
+import '../../css/s/skciagbnf.css';
+import '../../css/u/uohhe_bgq.css';
+import '../../css/y/yn_ud4b_a.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="e2nwjacxb wm-k"/><path class="n2-vjlbye wm-shine"/><path class="kyuqe4bdp wm-shine"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="i8efyjg2p wm-k"/><path class="wm-k xmh86ebak"/><path class="n9p34obup wm-k"/><path class="rmp4ozmhk wm-k"/><path class="e7l52eglm wm-k"/><path class="skciagbnf wm-k"/><path class="uohhe_bgq wm-a"/><path class="wm-shine yn_ud4b_a"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-lunar:avatar-dog" /></template>

@@ -1,0 +1,22 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/p/pp783-bfu.css';
+import '../../css/l/lq81icb7y.css';
+import '../../css/u/urdsoyirw.css';
+import '../../css/k/klalqjb5s.css';
+import '../../css/j/j10y_sbul.css';
+import '../../css/k/k_sq1bc2u.css';
+import '../../css/v/vicc33bvr.css';
+import '../../css/a/azx2d2tww.css';
+import '../../css/p/p7ak-zo-v.css';
+import '../../css/j/j4cz3zbsc.css';
+import '../../css/n/n9fxpx4bv.css';
+import '../../css/s/squngeb8l.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="ft5dv1b6b"><defs><radialGradient id="SVGwjHaweOn" cx="11.25" cy="12.93" r="14.19" fx="7.81" fy="7.78" gradientUnits="userSpaceOnUse"><stop offset="0" class="pp783-bfu"/><stop offset=".45" class="pp783-bfu"/><stop offset="1" class="lq81icb7y"/></radialGradient><radialGradient id="SVGrgizud6G" cx="11.25" cy="13.33" r="13.33" gradientUnits="userSpaceOnUse"><stop offset="0" class="urdsoyirw"/><stop offset=".5" class="klalqjb5s"/><stop offset="1" class="pp783-bfu"/></radialGradient><radialGradient id="SVGcNKT8bCz" cx="11.25" cy="12.34" r="12" gradientUnits="userSpaceOnUse"><stop offset="0" class="j10y_sbul"/><stop offset=".55" class="k_sq1bc2u"/><stop offset="1" class="vicc33bvr"/></radialGradient></defs><path fill="url(#SVGcNKT8bCz)" class="azx2d2tww wm-deco"/><path class="p7ak-zo-v wm-shadow"/><path fill="url(#SVGrgizud6G)" class="j4cz3zbsc wm-shine"/><path fill="url(#SVGwjHaweOn)" class="n9fxpx4bv wm-k"/><path class="squngeb8l wm-shine"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-halloween:snake" /></template>

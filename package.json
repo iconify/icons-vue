@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/thesvg",
   "type": "module",
-  "version": "1.0.24",
+  "version": "1.0.25",
   "homepage": "https://icon-sets.iconify.design/thesvg/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -942,9 +942,9 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/appveyor.vue"
     },
-    "./appwrite": {
+    "./appwrite-legacy": {
       "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/a/appwrite.vue"
+      "default": "./components/a/appwrite-legacy.vue"
     },
     "./aqua": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2998,6 +2998,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/csdn.vue"
     },
+    "./csharp": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/csharp.vue"
+    },
     "./css": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/css.vue"
@@ -3533,6 +3537,10 @@
     "./docker": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/docker.vue"
+    },
+    "./docker-legacy": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/docker-legacy.vue"
     },
     "./docker-new": {
       "types": "./types/dd0bq22g.d.ts",
@@ -8878,9 +8886,9 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/n/netim.vue"
     },
-    "./netlify": {
+    "./netlify-legacy": {
       "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/n/netlify.vue"
+      "default": "./components/n/netlify-legacy.vue"
     },
     "./nette": {
       "types": "./types/dd0bq22g.d.ts",
@@ -10574,9 +10582,9 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/printables.vue"
     },
-    "./prisma": {
+    "./prisma-legacy": {
       "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/p/prisma.vue"
+      "default": "./components/p/prisma-legacy.vue"
     },
     "./prismic": {
       "types": "./types/dd0bq22g.d.ts",
@@ -10766,9 +10774,9 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/pycqa.vue"
     },
-    "./pydantic": {
+    "./pydantic-legacy": {
       "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/p/pydantic.vue"
+      "default": "./components/p/pydantic-legacy.vue"
     },
     "./pydanticai": {
       "types": "./types/dd0bq22g.d.ts",
@@ -15090,6 +15098,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/y/yabai.vue"
     },
+    "./yadisk": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/y/yadisk.vue"
+    },
     "./yale": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/y/yale.vue"
@@ -15410,6 +15422,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/z/zyte.vue"
     },
+    "./appwrite": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/appwrite.vue"
+    },
     "./confluence": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/confluence.vue"
@@ -15417,6 +15433,18 @@
     "./glincker": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/glincker.vue"
+    },
+    "./netlify": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/netlify.vue"
+    },
+    "./prisma": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/prisma.vue"
+    },
+    "./pydantic": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pydantic.vue"
     },
     "./*": "./*"
   },

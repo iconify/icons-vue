@@ -1,10 +1,10 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/y/yzbtfs3un.css';
+import '../../css/g/gdq2i_--g.css';
 
 const props = defineProps(["width","height"]);
 
-const viewBox = {"width":24,"height":24};
-const content = `<path class="yzbtfs3un"/>`;
+const viewBox = {"width":1251.74,"height":754.67};
+const content = `<path class="gdq2i_--g"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="thesvg:docker" /></template>

@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":48,"height":48};
-const content = `<path class="i9clfwm2k"/><path class="ro2dm_b3e"/><circle class="y01gup4oe"/><path class="oh1gknb4d"/>`;
+const content = `<path class="i9clfwm2k"/><path class="ro2dm_b3e"/><circle class="xglmmubnq"/><path class="oh1gknb4d"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="arcticons:act-fibernet" /></template>
 <style>
@@ -32,10 +32,10 @@ const content = `<path class="i9clfwm2k"/><path class="ro2dm_b3e"/><circle class
   d: path("m19.098 23.744l-3.727-11.469L11.5 23.744m1.29-3.871h5.018m10.248 0zc0 2.15-1.72 3.87-3.87 3.87s-3.87-1.72-3.87-3.87v-3.87c0-2.15 1.72-3.87 3.87-3.87s3.727 1.72 3.727 3.87m.989-3.728H36.5m-3.727 11.469V12.275M8 26.325h3.919M8 30.245h2.548M8 26.325v7.839");
 }
 
-.y01gup4oe {
+.xglmmubnq {
   cx: 13.327px;
   cy: 26.619px;
-  r: 0.774px;
+  r: 0.75px;
   fill: currentColor;
 }
 

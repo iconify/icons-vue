@@ -4,23 +4,23 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":48,"height":48};
-const content = `<path class="dgvdgfb-i"/><circle class="a9jvzed-r"/><path class="ny2rtr64p"/>`;
+const content = `<path class="dgvdgfb-i"/><circle class="gnutr4bvm"/><path class="ny2rtr64p"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="arcticons:a1xbit" /></template>
 <style>
-.a9jvzed-r {
-  cx: 33.343px;
-  cy: 19.058px;
-  r: 0.851px;
-  fill: currentColor;
-}
-
 .dgvdgfb-i {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   d: path("M5.5 19.6v18.9a4 4 0 0 0 4 4h29a4 4 0 0 0 4-4v-29a4 4 0 0 0-4-4h-29a4 4 0 0 0-4 4zm10.76 2.091l4.618 4.618m0-4.618l-4.618 4.618");
+}
+
+.gnutr4bvm {
+  cx: 33.343px;
+  cy: 19.058px;
+  r: 0.75px;
+  fill: currentColor;
 }
 
 .ny2rtr64p {

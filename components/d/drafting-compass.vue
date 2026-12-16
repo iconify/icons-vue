@@ -1,0 +1,19 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/p/p5_fqnb0s.css';
+import '../../css/s/stui2mbih.css';
+import '../../css/z/z4y60jbap.css';
+import '../../css/k/k4z5qfbck.css';
+import '../../css/u/uo2melbvw.css';
+import '../../css/c/c4vpp-d8z.css';
+import '../../css/x/xv2o21b5f.css';
+import '../../css/d/dqq-kccsi.css';
+import '../../css/m/mp3vtlqfi.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="ft5dv1b6b"><defs><linearGradient id="SVGMm5m6bRv" x1="4.5" x2="12.75" y1="1.51" y2="21.5" gradientUnits="userSpaceOnUse"><stop offset="0" class="p5_fqnb0s"/><stop offset=".42" class="stui2mbih"/><stop offset=".58" class="z4y60jbap"/><stop offset="1" class="k4z5qfbck"/></linearGradient></defs><path class="uo2melbvw"/><path class="c4vpp-d8z wm-a"/><path class="wm-a xv2o21b5f"/><path fill="url(#SVGMm5m6bRv)" class="dqq-kccsi wm-shine"/><path class="mp3vtlqfi wm-deco"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="withicons-christmas:drafting-compass" /></template>

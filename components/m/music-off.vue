@@ -2,15 +2,15 @@
 import { Icon } from '@iconify/css-vue';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/q/qsc5b6jii.css';
-import '../../css/o/o2fmq3-ao.css';
-import '../../css/m/mkbciztxg.css';
-import '../../css/q/qz856cc4l.css';
-import '../../css/v/v0udphddd.css';
-import '../../css/j/j5tjbj7qv.css';
+import '../../css/q/qovquachp.css';
+import '../../css/c/cb5gtrbmi.css';
+import '../../css/x/xqzwmjbfg.css';
+import '../../css/f/femse7bit.css';
+import '../../css/q/qem-ynb0b.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><defs><mask id="SVGNpD6cblW" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="o2fmq3-ao"/></mask></defs><g mask="url(#SVGNpD6cblW)"><path class="mkbciztxg"/></g><g mask="url(#SVGNpD6cblW)"><path class="qz856cc4l"/></g><g mask="url(#SVGNpD6cblW)"><path class="v0udphddd"/></g><path class="j5tjbj7qv"/></g>`;
+const content = `<g class="ft5dv1b6b"><defs><mask id="SVGXyQ7ccma" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="qovquachp"/></mask></defs><g mask="url(#SVGXyQ7ccma)"><path class="cb5gtrbmi"/></g><g mask="url(#SVGXyQ7ccma)"><path class="xqzwmjbfg"/></g><g mask="url(#SVGXyQ7ccma)"><path class="femse7bit"/></g><path class="qem-ynb0b"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kubai-line:music-off" /></template>

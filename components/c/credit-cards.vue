@@ -1,13 +1,15 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/n/nrj6p8qat.css';
-import '../../css/g/gvkrzeb2o.css';
-import '../../css/k/kvtstb_yw.css';
-import '../../css/d/dv-rcfbtc.css';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/q/qsc5b6jii.css';
+import '../../css/d/dom-bh7ij.css';
+import '../../css/o/osyz-15wz.css';
+import '../../css/d/de00g9bbv.css';
+import '../../css/j/jbmtmgb9g.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="gvkrzeb2o"/><path class="kvtstb_yw"/><path class="dv-rcfbtc"/></g>`;
+const content = `<g class="ft5dv1b6b"><defs><mask id="SVGoUfCYdTF" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="dom-bh7ij"/></mask></defs><g mask="url(#SVGoUfCYdTF)"><path class="osyz-15wz"/></g><path class="de00g9bbv"/><path class="jbmtmgb9g"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kubai-line:credit-cards" /></template>

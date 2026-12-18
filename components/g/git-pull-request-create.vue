@@ -1,15 +1,15 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/k/k-mte-bfx.css';
-import '../../css/d/dybkyubrq.css';
-import '../../css/u/umq1zubnb.css';
-import '../../css/e/eoij-duni.css';
-import '../../css/z/zurgilb8h.css';
+import '../../css/x/xmrm89bmm.css';
+import '../../css/k/kseedsohe.css';
+import '../../css/y/yoaru1vnr.css';
+import '../../css/m/m01dq3bch.css';
+import '../../css/y/yvs4kvb7x.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="k-mte-bfx"/><path class="dybkyubrq"/><path class="umq1zubnb"/><path class="eoij-duni"/><path class="zurgilb8h"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="xmrm89bmm"/><path class="kseedsohe"/><path class="yoaru1vnr"/><path class="m01dq3bch"/><path class="yvs4kvb7x"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kubai-line:git-pull-request-create" /></template>

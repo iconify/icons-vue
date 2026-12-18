@@ -1,16 +1,16 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/p/pxgijf-4n.css';
-import '../../css/w/wy_vpedxn.css';
-import '../../css/d/dy5rzeb6i.css';
-import '../../css/s/s5u3hnupm.css';
-import '../../css/b/bzz34hdxj.css';
-import '../../css/o/oehmtka8z.css';
+import '../../css/t/tkcnt5b4w.css';
+import '../../css/l/lywhrp4mm.css';
+import '../../css/s/sdfjzjc5l.css';
+import '../../css/z/z2-944b9i.css';
+import '../../css/r/r22fadzjb.css';
+import '../../css/v/vvden3jvl.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="pxgijf-4n"/><path class="wy_vpedxn"/><path class="dy5rzeb6i"/><path class="s5u3hnupm"/><path class="bzz34hdxj"/><path class="oehmtka8z"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="tkcnt5b4w"/><path class="lywhrp4mm"/><path class="sdfjzjc5l"/><path class="z2-944b9i"/><path class="r22fadzjb"/><path class="vvden3jvl"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kubai-line:calendar-plus" /></template>

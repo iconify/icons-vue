@@ -1,12 +1,12 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/f/f8dfejiid.css';
-import '../../css/m/m82ki7bke.css';
+import '../../css/h/htm9gf6af.css';
+import '../../css/a/ads28czoe.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="f8dfejiid"/><path class="m82ki7bke"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="htm9gf6af"/><path class="ads28czoe"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kubai-line:shortcut" /></template>

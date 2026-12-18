@@ -2,16 +2,16 @@
 import { Icon } from '@iconify/css-vue';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/q/qsc5b6jii.css';
-import '../../css/d/d0i1scc5s.css';
-import '../../css/q/q1fycdcrp.css';
-import '../../css/f/f2oz1tbkh.css';
-import '../../css/c/c3csv_bmt.css';
-import '../../css/v/vl637vxnl.css';
-import '../../css/p/p-5n2i62m.css';
+import '../../css/o/ojoqbccaz.css';
+import '../../css/x/xkg02ux2f.css';
+import '../../css/z/zei7826st.css';
+import '../../css/z/zns-pjw2n.css';
+import '../../css/c/cpx6lvbwe.css';
+import '../../css/v/v3see5b9d.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><defs><mask id="SVGXElQlcOL" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="d0i1scc5s"/></mask></defs><g mask="url(#SVGXElQlcOL)"><path class="q1fycdcrp"/></g><g mask="url(#SVGXElQlcOL)"><path class="f2oz1tbkh"/></g><g mask="url(#SVGXElQlcOL)"><path class="c3csv_bmt"/></g><g mask="url(#SVGXElQlcOL)"><path class="vl637vxnl"/></g><path class="p-5n2i62m"/></g>`;
+const content = `<g class="ft5dv1b6b"><defs><mask id="SVGXwLMVd6C" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="ojoqbccaz"/></mask></defs><g mask="url(#SVGXwLMVd6C)"><path class="xkg02ux2f"/></g><g mask="url(#SVGXwLMVd6C)"><path class="zei7826st"/></g><g mask="url(#SVGXwLMVd6C)"><path class="zns-pjw2n"/></g><g mask="url(#SVGXwLMVd6C)"><path class="cpx6lvbwe"/></g><path class="v3see5b9d"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kubai-line:projector" /></template>

@@ -1,14 +1,14 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/g/gp_8x1bzb.css';
-import '../../css/z/z0b6c2ukf.css';
-import '../../css/s/sfcw02sow.css';
-import '../../css/e/ezf1a9bqf.css';
-import '../../css/v/vf33k6wbx.css';
+import '../../css/c/com_qxfmn.css';
+import '../../css/h/h4pi03bmp.css';
+import '../../css/w/wbxziabcm.css';
+import '../../css/d/d40skx0ji.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="z0b6c2ukf"/><path class="sfcw02sow"/><path class="ezf1a9bqf"/><path class="vf33k6wbx"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="com_qxfmn"/><path class="h4pi03bmp"/><path class="wbxziabcm"/><path class="d40skx0ji"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kubai-line:chart-column-increasing" /></template>

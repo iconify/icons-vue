@@ -1,17 +1,17 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/g/gp_8x1bzb.css';
-import '../../css/z/z0b6c2ukf.css';
-import '../../css/s/sfcw02sow.css';
-import '../../css/v/vt7yeckla.css';
-import '../../css/s/sz1x06iiu.css';
-import '../../css/n/nd7ybxbhl.css';
-import '../../css/j/jaqkp4icj.css';
-import '../../css/l/lckakmbbg.css';
+import '../../css/c/com_qxfmn.css';
+import '../../css/h/h4pi03bmp.css';
+import '../../css/m/m8hyyfbac.css';
+import '../../css/n/n-gu3ybuv.css';
+import '../../css/l/lt78tklho.css';
+import '../../css/c/c9fm3tbcq.css';
+import '../../css/o/onr0z3bwo.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="z0b6c2ukf"/><path class="sfcw02sow"/><path class="vt7yeckla"/><path class="sz1x06iiu"/><path class="nd7ybxbhl"/><path class="jaqkp4icj"/><path class="lckakmbbg"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="com_qxfmn"/><path class="h4pi03bmp"/><path class="m8hyyfbac"/><path class="n-gu3ybuv"/><path class="lt78tklho"/><path class="c9fm3tbcq"/><path class="onr0z3bwo"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kubai-line:chart-column-stacked" /></template>

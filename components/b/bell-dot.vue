@@ -1,14 +1,14 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/d/d5wmjr5ly.css';
-import '../../css/x/x1cb4sb8r.css';
-import '../../css/z/z7f10hs4z.css';
-import '../../css/g/gfsbiacee.css';
+import '../../css/f/f174ew0ka.css';
+import '../../css/o/oqrcvpbly.css';
+import '../../css/z/ziux8lrgt.css';
+import '../../css/o/oih55qsxz.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="d5wmjr5ly"/><path class="x1cb4sb8r"/><path class="z7f10hs4z"/><path class="gfsbiacee"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="f174ew0ka"/><path class="oqrcvpbly"/><path class="ziux8lrgt"/><path class="oih55qsxz"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kubai-line:bell-dot" /></template>

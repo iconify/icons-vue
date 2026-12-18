@@ -1,10 +1,10 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/w/wmmqhqbsl.css';
+import '../../css/i/iggmgdlbn.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="wmmqhqbsl"/>`;
+const content = `<path class="iggmgdlbn"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kubai-line:rectangle-horizontal" /></template>

@@ -1,12 +1,12 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/i/ini1e3n_r.css';
-import '../../css/q/qzly47jdk.css';
+import '../../css/b/bnjkqmb3z.css';
+import '../../css/u/urwzq7pqg.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="ini1e3n_r"/><path class="qzly47jdk"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="bnjkqmb3z"/><path class="urwzq7pqg"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kubai-line:heart-pulse" /></template>

@@ -2,13 +2,13 @@
 import { Icon } from '@iconify/css-vue';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/q/qsc5b6jii.css';
-import '../../css/x/x_tdjsb8g.css';
-import '../../css/s/sy1mlkb_z.css';
-import '../../css/b/bgtzokmwo.css';
+import '../../css/u/uaqagbtnp.css';
+import '../../css/d/d6i51nbxa.css';
+import '../../css/u/um9glumsc.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><defs><mask id="SVGig6cibvM" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="x_tdjsb8g"/></mask></defs><g mask="url(#SVGig6cibvM)"><path class="sy1mlkb_z"/></g><path class="bgtzokmwo"/></g>`;
+const content = `<g class="ft5dv1b6b"><defs><mask id="SVGKDqFse4l" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="uaqagbtnp"/></mask></defs><g mask="url(#SVGKDqFse4l)"><path class="d6i51nbxa"/></g><path class="um9glumsc"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kubai-line:cloud-lightning" /></template>

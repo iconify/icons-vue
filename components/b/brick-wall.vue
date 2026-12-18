@@ -1,17 +1,17 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/o/oeeo09b1v.css';
-import '../../css/k/k6aaedqcg.css';
-import '../../css/z/zvwj1nbbq.css';
-import '../../css/q/q9l0h3azb.css';
-import '../../css/o/owedyv99b.css';
-import '../../css/d/d_x61acuo.css';
-import '../../css/p/p35c3m81b.css';
+import '../../css/g/gbtvobb7b.css';
+import '../../css/i/is6_vcctw.css';
+import '../../css/n/n9h5_9byn.css';
+import '../../css/k/kagz1gbij.css';
+import '../../css/d/dvt7o1bcw.css';
+import '../../css/v/vpvqwixzg.css';
+import '../../css/b/b3la0o58o.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="oeeo09b1v"/><path class="k6aaedqcg"/><path class="zvwj1nbbq"/><path class="q9l0h3azb"/><path class="owedyv99b"/><path class="d_x61acuo"/><path class="p35c3m81b"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="gbtvobb7b"/><path class="is6_vcctw"/><path class="n9h5_9byn"/><path class="kagz1gbij"/><path class="dvt7o1bcw"/><path class="vpvqwixzg"/><path class="b3la0o58o"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kubai-line:brick-wall" /></template>

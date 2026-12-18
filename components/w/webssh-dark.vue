@@ -1,10 +1,11 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/b/b_ojns0rm.css';
+import '../../css/w/wqdgeacvo.css';
+import '../../css/l/lr-fv993b.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":512,"height":512};
-const content = `<path class="b_ojns0rm"/>`;
+const content = `<path class="wqdgeacvo"/><path class="lr-fv993b"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="selfhst:webssh-dark" /></template>

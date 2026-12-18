@@ -1,0 +1,15 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/j/jx0p4fbya.css';
+import '../../css/g/gofy04-hp.css';
+import '../../css/d/dh9pp7bpz.css';
+import '../../css/n/nn_blf4fg.css';
+import '../../css/x/xp8_f49ct.css';
+import '../../css/q/qjc4kubqp.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="jx0p4fbya"><path class="gofy04-hp"/><path class="dh9pp7bpz"/><path class="nn_blf4fg"/><path class="xp8_f49ct"/><path class="qjc4kubqp"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="biskit:tx-hash" /></template>

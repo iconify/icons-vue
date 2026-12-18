@@ -1,10 +1,10 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/k/ktlatobbd.css';
+import '../../css/c/cmypgqbcq.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":128,"height":128};
-const content = `<path class="ktlatobbd"/>`;
+const content = `<path class="cmypgqbcq"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="devicon-plain:c" /></template>

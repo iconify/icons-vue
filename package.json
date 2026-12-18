@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/devicon-plain",
   "type": "module",
-  "version": "1.0.46",
+  "version": "1.0.47",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -449,6 +449,14 @@
     "./chrome-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chrome-wordmark.vue"
+    },
+    "./circle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/circle.vue"
+    },
+    "./circle-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/circle-wordmark.vue"
     },
     "./circleci": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1206,6 +1214,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/goravel-wordmark.vue"
     },
+    "./gorm": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gorm.vue"
+    },
     "./gradle": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/gradle.vue"
@@ -1650,6 +1662,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/k/kate.vue"
     },
+    "./kcl": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/kcl.vue"
+    },
+    "./kcl-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/kcl-wordmark.vue"
+    },
     "./kdeneon": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/k/kdeneon.vue"
@@ -1917,6 +1937,10 @@
     "./metabase": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/metabase.vue"
+    },
+    "./metasploit": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/metasploit.vue"
     },
     "./meteor": {
       "types": "./types/dd0bq22g.d.ts",

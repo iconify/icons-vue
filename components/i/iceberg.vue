@@ -1,0 +1,12 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/h/hntgybcog.css';
+import '../../css/x/x-oz-tbsq.css';
+import '../../css/r/rkew9t2kq.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="x-oz-tbsq"/><line x1="2.75" x2="21.25" y1="12" y2="12"/><path class="rkew9t2kq"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="nodo:iceberg" /></template>

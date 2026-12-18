@@ -1,0 +1,13 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/h/hntgybcog.css';
+import '../../css/x/xb0giubxc.css';
+import '../../css/n/njjxklfjm.css';
+import '../../css/x/xe4wxcctq.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="xb0giubxc"/><line x1="9" x2="20" y1="9.5" y2="7.5"/><circle class="njjxklfjm"/><circle class="xe4wxcctq"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="nodo:music" /></template>

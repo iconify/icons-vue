@@ -1,0 +1,29 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="gp_8x1bzb"><path class="rke0e4zph"/><path clip-rule="evenodd" class="y9dwfsb7w"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:wheelchair-off-sharp" /></template>
+<style>
+.gp_8x1bzb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.rke0e4zph {
+  d: path("M15.079 19.43L14.694 19.73C13.639 20.55 12.339 21 11 21C8.8309 21 6.9308 19.8476 5.8768 18.1232M11 13L11 15L17.101 15L19.054 20.67M13 11L16 11M5.0896 13.9606C5.3262 12.6056 6.0176 11.4107 7 10.53L7.333 10.23M22.2929 1.7071L1.7071 22.2929");
+}
+
+.y9dwfsb7w {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M13 4C13 2.9 12.105 2 11 2C9.895 2 9 2.9 9 4C9 5.1 9.895 6 11 6C12.105 6 13 5.1 13 4Z");
+  stroke: none;
+}
+
+</style>

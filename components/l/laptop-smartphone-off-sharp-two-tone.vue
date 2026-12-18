@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="r497xz1cb"/><path class="rvx1t9w9i"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="r497xz1cb"/><path class="uhnj6kogr"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:laptop-smartphone-off-sharp-two-tone" /></template>
 <style>
@@ -22,8 +22,8 @@ const content = `<g class="gp_8x1bzb"><path class="r497xz1cb"/><path class="rvx1
   stroke: none;
 }
 
-.rvx1t9w9i {
-  d: path("M4 14V4M10 18H2V14H10M13 13V22H22M1.707 1.707L22.293 22.293");
+.uhnj6kogr {
+  d: path("M4 14L4 4M10 18L2 18L2 14L10 14M13 13L13 22L21.586 22M1.707 1.707L22.293 22.293");
 }
 
 </style>

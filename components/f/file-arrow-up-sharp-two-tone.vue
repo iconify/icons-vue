@@ -4,19 +4,19 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="w5c8y-14a"/><path class="aw2hrrbxc"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="w5c8y-14a"/><path class="ioxfulboj"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:file-arrow-up-sharp-two-tone" /></template>
 <style>
-.aw2hrrbxc {
-  d: path("M14 2L4 2L4 22L11 22M14 2L20 8L20 13M14 2L14 8L20 8M17 23L17 16M13.7071 19.2929L17 16L20.2929 19.2929");
-}
-
 .gp_8x1bzb {
   fill: none;
   stroke: currentColor;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.ioxfulboj {
+  d: path("M11 22L4 22L4 2L14 2L20 8L20 13M14 2L14 8L20 8M17 23L17 16M13.7071 19.2929L17 16L20.2929 19.2929");
 }
 
 .w5c8y-14a {

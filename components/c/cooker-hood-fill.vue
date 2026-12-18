@@ -1,0 +1,17 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<path clip-rule="evenodd" class="h1vkhiq_a"/>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:cooker-hood-fill" /></template>
+<style>
+.h1vkhiq_a {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M3.5193 14L7 9.6492L7 5C7 3.8954 7.8954 3 9 3L15 3C16.1046 3 17 3.8954 17 5L17.0001 9.6493L20.4807 14L20.5 14C21.8807 14 23 15.1193 23 16.5L23 18.5C23 19.8807 21.8807 21 20.5 21L3.5 21C2.1193 21 1 19.8807 1 18.5L1 16.5C1 15.1193 2.1193 14 3.5 14ZM3.5 16C3.2239 16 3 16.2239 3 16.5L3 18.5C3 18.7761 3.2239 19 3.5 19L20.5 19C20.7761 19 21 18.7761 21 18.5L21 16.5C21 16.2239 20.7761 16 20.5 16Z");
+}
+
+</style>

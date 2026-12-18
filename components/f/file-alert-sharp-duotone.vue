@@ -4,17 +4,10 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="w5c8y-14a"/><path clip-rule="evenodd" class="g6hnddcux"/><path class="r8p08nb8h"/><path class="nx_se2bof"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="w5c8y-14a"/><path clip-rule="evenodd" class="qo3g9rbnz"/><path class="r8p08nb8h"/><path class="nx_se2bof"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:file-alert-sharp-duotone" /></template>
 <style>
-.g6hnddcux {
-  fill: currentColor;
-  fill-rule: evenodd;
-  d: path("M13 1L14.4142 1L21 7.5858L21 9L13 9ZM15 4.4142L15 7L17.5858 7Z");
-  stroke: none;
-}
-
 .gp_8x1bzb {
   fill: none;
   stroke: currentColor;
@@ -25,6 +18,13 @@ const content = `<g class="gp_8x1bzb"><path class="w5c8y-14a"/><path clip-rule="
 .nx_se2bof {
   fill: currentColor;
   d: path("M18 22C18 22.5523 17.5523 23 17 23C16.4477 23 16 22.5523 16 22C16 21.4477 16.4477 21 17 21C17.5523 21 18 21.4477 18 22Z");
+  stroke: none;
+}
+
+.qo3g9rbnz {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M13 1L14 1C14.2652 1 14.5196 1.1054 14.7071 1.2929L20.7071 7.2929C20.8946 7.4804 21 7.7348 21 8L21 9L13 9ZM15 4.4142L15 7L17.5858 7Z");
   stroke: none;
 }
 

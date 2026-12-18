@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="w5c8y-14a"/><path clip-rule="evenodd" class="g6hnddcux"/><path class="bm47dw5bl"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="w5c8y-14a"/><path clip-rule="evenodd" class="qo3g9rbnz"/><path class="bm47dw5bl"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:file-zap-sharp-duotone" /></template>
 <style>
@@ -12,18 +12,18 @@ const content = `<g class="gp_8x1bzb"><path class="w5c8y-14a"/><path clip-rule="
   d: path("M18.2929 15.7071L15 19L19 19L15.7071 22.2929");
 }
 
-.g6hnddcux {
-  fill: currentColor;
-  fill-rule: evenodd;
-  d: path("M13 1L14.4142 1L21 7.5858L21 9L13 9ZM15 4.4142L15 7L17.5858 7Z");
-  stroke: none;
-}
-
 .gp_8x1bzb {
   fill: none;
   stroke: currentColor;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.qo3g9rbnz {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M13 1L14 1C14.2652 1 14.5196 1.1054 14.7071 1.2929L20.7071 7.2929C20.8946 7.4804 21 7.7348 21 8L21 9L13 9ZM15 4.4142L15 7L17.5858 7Z");
+  stroke: none;
 }
 
 .w5c8y-14a {

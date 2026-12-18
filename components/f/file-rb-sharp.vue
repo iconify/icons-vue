@@ -4,13 +4,13 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path class="zn02t1n3o"/><path class="f_9nt5b9p"/></g>`;
+const content = `<g class="gp_8x1bzb"><path class="zn02t1n3o"/><path class="c7t206bnw"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:file-rb-sharp" /></template>
 <style>
-.f_9nt5b9p {
+.c7t206bnw {
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
-  d: path("M5.75 23L5.75 15.25L8.22 15.25C9.3411 15.25 10.25 16.1589 10.25 17.28C10.25 18.4011 9.3411 19.31 8.22 19.31L5.75 19.31M8.225 19.31L10.3873 22.4494M13.75 22.25L13.75 15.25L16.1 15.25C17.0665 15.25 17.85 16.0335 17.85 17C17.85 17.9665 17.0665 18.75 16.1 18.75L13.75 18.75M16.1 18.75L16.5 18.75C17.4665 18.75 18.25 19.5335 18.25 20.5C18.25 21.4665 17.4665 22.25 16.5 22.25L13.75 22.25");
+  d: path("M5.75 23L5.75 15.25L8.22 15.25C9.3411 15.25 10.25 16.1589 10.25 17.28C10.25 18.4011 9.3411 19.31 8.22 19.31L5.75 19.31M8.225 19.31L10.3873 22.4494M13.75 18.75L16.1 18.75C17.0665 18.75 17.85 17.9665 17.85 17C17.85 16.0335 17.0665 15.25 16.1 15.25L13.75 15.25L13.75 22.25L16.5 22.25C17.4665 22.25 18.25 21.4665 18.25 20.5C18.25 19.5335 17.4665 18.75 16.5 18.75L16.1 18.75");
 }
 
 .gp_8x1bzb {

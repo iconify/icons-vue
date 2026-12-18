@@ -4,12 +4,12 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="gp_8x1bzb"><path clip-rule="evenodd" class="h4d09s5yp"/><path class="emzrihzxn"/></g>`;
+const content = `<g class="gp_8x1bzb"><path clip-rule="evenodd" class="h4d09s5yp"/><path class="dpn-wbagc"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:bike-2-off-sharp-fill" /></template>
 <style>
-.emzrihzxn {
-  d: path("M7.2914 7.2914C7.5872 7.9108 8.0892 8.4128 8.7086 8.7086M5.7403 16.6061L6 16L9 9M13.6569 9L15.8462 9M15.7071 3.7071L16 4L18 6L15 7L15.8462 9M1.7071 1.7071L22.2929 22.2929");
+.dpn-wbagc {
+  d: path("M7.2914 7.2914C7.5872 7.9108 8.0892 8.4128 8.7086 8.7086M5.7403 16.6061L6 16L9 9M13.6569 9L15.8462 9L15 7L18 6L16 4L15.7071 3.7071M1.7071 1.7071L22.2929 22.2929");
 }
 
 .gp_8x1bzb {

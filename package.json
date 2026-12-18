@@ -1,0 +1,4003 @@
+{
+  "name": "@iconify-vue/pikaicons",
+  "type": "module",
+  "version": "1.0.0",
+  "homepage": "https://icon-sets.iconify.design/pikaicons/",
+  "bugs": "https://github.com/iconify/icons-vue/issues",
+  "license": "MIT",
+  "exports": {
+    "./3d-object-cube": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/3/3d-object-cube.vue"
+    },
+    "./3d-object-cube-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/3/3d-object-cube-duo-stroke.vue"
+    },
+    "./ai-01": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/ai-01.vue"
+    },
+    "./ai-01-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/ai-01-contrast.vue"
+    },
+    "./ai-01-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/ai-01-duo-solid.vue"
+    },
+    "./ai-01-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/ai-01-duo-stroke.vue"
+    },
+    "./ai-01-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/ai-01-solid.vue"
+    },
+    "./airplane": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/airplane.vue"
+    },
+    "./airplane-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/airplane-contrast.vue"
+    },
+    "./airplane-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/airplane-duo-solid.vue"
+    },
+    "./airplane-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/airplane-duo-stroke.vue"
+    },
+    "./airplane-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/airplane-solid.vue"
+    },
+    "./alarm": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alarm.vue"
+    },
+    "./alarm-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alarm-contrast.vue"
+    },
+    "./alarm-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alarm-duo-solid.vue"
+    },
+    "./alarm-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alarm-duo-stroke.vue"
+    },
+    "./alarm-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alarm-solid.vue"
+    },
+    "./alert-circle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alert-circle.vue"
+    },
+    "./alert-circle-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alert-circle-contrast.vue"
+    },
+    "./alert-circle-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alert-circle-duo-solid.vue"
+    },
+    "./alert-circle-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alert-circle-duo-stroke.vue"
+    },
+    "./alert-circle-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alert-circle-solid.vue"
+    },
+    "./alert-triangle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alert-triangle.vue"
+    },
+    "./alert-triangle-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alert-triangle-contrast.vue"
+    },
+    "./alert-triangle-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alert-triangle-duo-solid.vue"
+    },
+    "./alert-triangle-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alert-triangle-duo-stroke.vue"
+    },
+    "./alert-triangle-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/alert-triangle-solid.vue"
+    },
+    "./android": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/android.vue"
+    },
+    "./android-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/android-contrast.vue"
+    },
+    "./android-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/android-duo-solid.vue"
+    },
+    "./android-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/android-duo-stroke.vue"
+    },
+    "./android-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/android-solid.vue"
+    },
+    "./apple-logo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/apple-logo.vue"
+    },
+    "./apple-logo-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/apple-logo-contrast.vue"
+    },
+    "./apple-logo-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/apple-logo-duo-solid.vue"
+    },
+    "./apple-logo-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/apple-logo-duo-stroke.vue"
+    },
+    "./apple-logo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/apple-logo-solid.vue"
+    },
+    "./arrow-down": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-down.vue"
+    },
+    "./arrow-down-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-down-contrast.vue"
+    },
+    "./arrow-down-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-down-duo-solid.vue"
+    },
+    "./arrow-down-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-down-duo-stroke.vue"
+    },
+    "./arrow-down-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-down-solid.vue"
+    },
+    "./arrow-left": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-left.vue"
+    },
+    "./arrow-left-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-left-contrast.vue"
+    },
+    "./arrow-left-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-left-duo-solid.vue"
+    },
+    "./arrow-left-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-left-duo-stroke.vue"
+    },
+    "./arrow-left-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-left-solid.vue"
+    },
+    "./arrow-right": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-right.vue"
+    },
+    "./arrow-right-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-right-contrast.vue"
+    },
+    "./arrow-right-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-right-duo-solid.vue"
+    },
+    "./arrow-right-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-right-duo-stroke.vue"
+    },
+    "./arrow-right-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-right-solid.vue"
+    },
+    "./arrow-up": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-up.vue"
+    },
+    "./arrow-up-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-up-contrast.vue"
+    },
+    "./arrow-up-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-up-duo-solid.vue"
+    },
+    "./arrow-up-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-up-duo-stroke.vue"
+    },
+    "./arrow-up-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrow-up-solid.vue"
+    },
+    "./at-mark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/at-mark.vue"
+    },
+    "./at-mark-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/at-mark-duo-stroke.vue"
+    },
+    "./award-medal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/award-medal.vue"
+    },
+    "./award-medal-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/award-medal-contrast.vue"
+    },
+    "./award-medal-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/award-medal-duo-solid.vue"
+    },
+    "./award-medal-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/award-medal-duo-stroke.vue"
+    },
+    "./award-medal-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/award-medal-solid.vue"
+    },
+    "./ball-football": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/ball-football.vue"
+    },
+    "./ball-football-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/ball-football-contrast.vue"
+    },
+    "./ball-football-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/ball-football-duo-solid.vue"
+    },
+    "./ball-football-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/ball-football-duo-stroke.vue"
+    },
+    "./ball-football-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/ball-football-solid.vue"
+    },
+    "./battery-three-cell": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/battery-three-cell.vue"
+    },
+    "./battery-three-cell-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/battery-three-cell-contrast.vue"
+    },
+    "./battery-three-cell-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/battery-three-cell-duo-solid.vue"
+    },
+    "./battery-three-cell-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/battery-three-cell-duo-stroke.vue"
+    },
+    "./battery-three-cell-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/battery-three-cell-solid.vue"
+    },
+    "./behance": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/behance.vue"
+    },
+    "./behance-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/behance-duo-stroke.vue"
+    },
+    "./bluetooth-on": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bluetooth-on.vue"
+    },
+    "./bluetooth-on-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bluetooth-on-duo-stroke.vue"
+    },
+    "./bookmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bookmark.vue"
+    },
+    "./bookmark-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bookmark-contrast.vue"
+    },
+    "./bookmark-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bookmark-duo-solid.vue"
+    },
+    "./bookmark-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bookmark-duo-stroke.vue"
+    },
+    "./bookmark-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bookmark-solid.vue"
+    },
+    "./bot": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bot.vue"
+    },
+    "./bot-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bot-contrast.vue"
+    },
+    "./bot-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bot-duo-solid.vue"
+    },
+    "./bot-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bot-duo-stroke.vue"
+    },
+    "./bot-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bot-solid.vue"
+    },
+    "./briefcase-job": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/briefcase-job.vue"
+    },
+    "./briefcase-job-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/briefcase-job-contrast.vue"
+    },
+    "./briefcase-job-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/briefcase-job-duo-solid.vue"
+    },
+    "./briefcase-job-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/briefcase-job-duo-stroke.vue"
+    },
+    "./briefcase-job-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/briefcase-job-solid.vue"
+    },
+    "./building-apartment-two": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/building-apartment-two.vue"
+    },
+    "./building-apartment-two-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/building-apartment-two-contrast.vue"
+    },
+    "./building-apartment-two-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/building-apartment-two-duo-solid.vue"
+    },
+    "./building-apartment-two-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/building-apartment-two-duo-stroke.vue"
+    },
+    "./building-apartment-two-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/building-apartment-two-solid.vue"
+    },
+    "./bulb-on": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bulb-on.vue"
+    },
+    "./bulb-on-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bulb-on-contrast.vue"
+    },
+    "./bulb-on-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bulb-on-duo-solid.vue"
+    },
+    "./bulb-on-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bulb-on-duo-stroke.vue"
+    },
+    "./bulb-on-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bulb-on-solid.vue"
+    },
+    "./burger-menu-three": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/burger-menu-three.vue"
+    },
+    "./burger-menu-three-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/burger-menu-three-duo-stroke.vue"
+    },
+    "./calendar": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar.vue"
+    },
+    "./calendar-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-check.vue"
+    },
+    "./calendar-check-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-check-contrast.vue"
+    },
+    "./calendar-check-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-check-duo-solid.vue"
+    },
+    "./calendar-check-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-check-duo-stroke.vue"
+    },
+    "./calendar-check-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-check-solid.vue"
+    },
+    "./calendar-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-contrast.vue"
+    },
+    "./calendar-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-duo-solid.vue"
+    },
+    "./calendar-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-duo-stroke.vue"
+    },
+    "./calendar-filled": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-filled.vue"
+    },
+    "./calendar-filled-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-filled-contrast.vue"
+    },
+    "./calendar-filled-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-filled-duo-solid.vue"
+    },
+    "./calendar-filled-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-filled-duo-stroke.vue"
+    },
+    "./calendar-filled-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-filled-solid.vue"
+    },
+    "./calendar-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-solid.vue"
+    },
+    "./camera": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/camera.vue"
+    },
+    "./camera-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/camera-contrast.vue"
+    },
+    "./camera-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/camera-duo-solid.vue"
+    },
+    "./camera-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/camera-duo-stroke.vue"
+    },
+    "./camera-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/camera-solid.vue"
+    },
+    "./car-front-view": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/car-front-view.vue"
+    },
+    "./car-front-view-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/car-front-view-contrast.vue"
+    },
+    "./car-front-view-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/car-front-view-duo-solid.vue"
+    },
+    "./car-front-view-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/car-front-view-duo-stroke.vue"
+    },
+    "./car-front-view-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/car-front-view-solid.vue"
+    },
+    "./cctv": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cctv.vue"
+    },
+    "./cctv-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cctv-contrast.vue"
+    },
+    "./cctv-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cctv-duo-solid.vue"
+    },
+    "./cctv-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cctv-duo-stroke.vue"
+    },
+    "./cctv-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cctv-solid.vue"
+    },
+    "./chat": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chat.vue"
+    },
+    "./chat-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chat-contrast.vue"
+    },
+    "./chat-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chat-duo-solid.vue"
+    },
+    "./chat-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chat-duo-stroke.vue"
+    },
+    "./chat-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chat-solid.vue"
+    },
+    "./check-tick-circle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-circle.vue"
+    },
+    "./check-tick-circle-broken": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-circle-broken.vue"
+    },
+    "./check-tick-circle-broken-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-circle-broken-contrast.vue"
+    },
+    "./check-tick-circle-broken-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-circle-broken-duo-solid.vue"
+    },
+    "./check-tick-circle-broken-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-circle-broken-duo-stroke.vue"
+    },
+    "./check-tick-circle-broken-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-circle-broken-solid.vue"
+    },
+    "./check-tick-circle-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-circle-contrast.vue"
+    },
+    "./check-tick-circle-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-circle-duo-solid.vue"
+    },
+    "./check-tick-circle-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-circle-duo-stroke.vue"
+    },
+    "./check-tick-circle-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-circle-solid.vue"
+    },
+    "./check-tick-square": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-square.vue"
+    },
+    "./check-tick-square-broken": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-square-broken.vue"
+    },
+    "./check-tick-square-broken-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-square-broken-contrast.vue"
+    },
+    "./check-tick-square-broken-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-square-broken-duo-solid.vue"
+    },
+    "./check-tick-square-broken-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-square-broken-duo-stroke.vue"
+    },
+    "./check-tick-square-broken-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-square-broken-solid.vue"
+    },
+    "./check-tick-square-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-square-contrast.vue"
+    },
+    "./check-tick-square-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-square-duo-solid.vue"
+    },
+    "./check-tick-square-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-square-duo-stroke.vue"
+    },
+    "./check-tick-square-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/check-tick-square-solid.vue"
+    },
+    "./chevron-big-down": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-big-down.vue"
+    },
+    "./chevron-big-down-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-big-down-contrast.vue"
+    },
+    "./chevron-big-down-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-big-down-solid.vue"
+    },
+    "./chevron-big-left": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-big-left.vue"
+    },
+    "./chevron-big-left-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-big-left-contrast.vue"
+    },
+    "./chevron-big-left-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-big-left-solid.vue"
+    },
+    "./chevron-big-right": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-big-right.vue"
+    },
+    "./chevron-big-right-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-big-right-contrast.vue"
+    },
+    "./chevron-big-right-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-big-right-solid.vue"
+    },
+    "./chevron-big-up": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-big-up.vue"
+    },
+    "./chevron-big-up-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-big-up-contrast.vue"
+    },
+    "./chevron-big-up-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-big-up-solid.vue"
+    },
+    "./chevron-down": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-down.vue"
+    },
+    "./chevron-down-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-down-contrast.vue"
+    },
+    "./chevron-down-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-down-solid.vue"
+    },
+    "./chevron-left": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-left.vue"
+    },
+    "./chevron-left-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-left-contrast.vue"
+    },
+    "./chevron-left-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-left-solid.vue"
+    },
+    "./chevron-right": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-right.vue"
+    },
+    "./chevron-right-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-right-contrast.vue"
+    },
+    "./chevron-right-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-right-solid.vue"
+    },
+    "./chevron-up": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-up.vue"
+    },
+    "./chevron-up-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-up-contrast.vue"
+    },
+    "./chevron-up-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevron-up-solid.vue"
+    },
+    "./clipboard-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clipboard-check.vue"
+    },
+    "./clipboard-check-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clipboard-check-contrast.vue"
+    },
+    "./clipboard-check-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clipboard-check-duo-solid.vue"
+    },
+    "./clipboard-check-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clipboard-check-duo-stroke.vue"
+    },
+    "./clipboard-check-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clipboard-check-solid.vue"
+    },
+    "./clock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clock.vue"
+    },
+    "./clock-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clock-contrast.vue"
+    },
+    "./clock-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clock-duo-solid.vue"
+    },
+    "./clock-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clock-duo-stroke.vue"
+    },
+    "./clock-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clock-solid.vue"
+    },
+    "./cloud": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud.vue"
+    },
+    "./cloud-arrow-download": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-arrow-download.vue"
+    },
+    "./cloud-arrow-download-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-arrow-download-contrast.vue"
+    },
+    "./cloud-arrow-download-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-arrow-download-duo-solid.vue"
+    },
+    "./cloud-arrow-download-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-arrow-download-duo-stroke.vue"
+    },
+    "./cloud-arrow-download-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-arrow-download-solid.vue"
+    },
+    "./cloud-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-contrast.vue"
+    },
+    "./cloud-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-duo-solid.vue"
+    },
+    "./cloud-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-duo-stroke.vue"
+    },
+    "./cloud-rain": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-rain.vue"
+    },
+    "./cloud-rain-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-rain-contrast.vue"
+    },
+    "./cloud-rain-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-rain-duo-solid.vue"
+    },
+    "./cloud-rain-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-rain-duo-stroke.vue"
+    },
+    "./cloud-rain-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-rain-solid.vue"
+    },
+    "./cloud-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-solid.vue"
+    },
+    "./cloud-sun": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-sun.vue"
+    },
+    "./cloud-sun-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-sun-contrast.vue"
+    },
+    "./cloud-sun-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-sun-duo-solid.vue"
+    },
+    "./cloud-sun-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-sun-duo-stroke.vue"
+    },
+    "./cloud-sun-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-sun-solid.vue"
+    },
+    "./code": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/code.vue"
+    },
+    "./code-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/code-duo-stroke.vue"
+    },
+    "./coffee-cup-01": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/coffee-cup-01.vue"
+    },
+    "./coffee-cup-01-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/coffee-cup-01-contrast.vue"
+    },
+    "./coffee-cup-01-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/coffee-cup-01-duo-solid.vue"
+    },
+    "./coffee-cup-01-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/coffee-cup-01-duo-stroke.vue"
+    },
+    "./coffee-cup-01-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/coffee-cup-01-solid.vue"
+    },
+    "./copy": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/copy.vue"
+    },
+    "./copy-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/copy-contrast.vue"
+    },
+    "./copy-copied": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/copy-copied.vue"
+    },
+    "./copy-copied-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/copy-copied-contrast.vue"
+    },
+    "./copy-copied-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/copy-copied-duo-solid.vue"
+    },
+    "./copy-copied-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/copy-copied-duo-stroke.vue"
+    },
+    "./copy-copied-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/copy-copied-solid.vue"
+    },
+    "./copy-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/copy-duo-solid.vue"
+    },
+    "./copy-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/copy-duo-stroke.vue"
+    },
+    "./copy-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/copy-solid.vue"
+    },
+    "./credit-card": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/credit-card.vue"
+    },
+    "./credit-card-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/credit-card-contrast.vue"
+    },
+    "./credit-card-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/credit-card-duo-solid.vue"
+    },
+    "./credit-card-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/credit-card-duo-stroke.vue"
+    },
+    "./credit-card-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/credit-card-solid.vue"
+    },
+    "./crown-winner-king": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crown-winner-king.vue"
+    },
+    "./crown-winner-king-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crown-winner-king-contrast.vue"
+    },
+    "./crown-winner-king-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crown-winner-king-duo-solid.vue"
+    },
+    "./crown-winner-king-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crown-winner-king-duo-stroke.vue"
+    },
+    "./crown-winner-king-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crown-winner-king-solid.vue"
+    },
+    "./crypto-currency-bitcoin": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crypto-currency-bitcoin.vue"
+    },
+    "./crypto-currency-bitcoin-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crypto-currency-bitcoin-duo-stroke.vue"
+    },
+    "./crypto-currency-ethereum": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crypto-currency-ethereum.vue"
+    },
+    "./crypto-currency-ethereum-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crypto-currency-ethereum-contrast.vue"
+    },
+    "./crypto-currency-ethereum-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crypto-currency-ethereum-duo-solid.vue"
+    },
+    "./crypto-currency-ethereum-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crypto-currency-ethereum-duo-stroke.vue"
+    },
+    "./crypto-currency-ethereum-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crypto-currency-ethereum-solid.vue"
+    },
+    "./crypto-currency-solana": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crypto-currency-solana.vue"
+    },
+    "./crypto-currency-solana-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crypto-currency-solana-contrast.vue"
+    },
+    "./crypto-currency-solana-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crypto-currency-solana-duo-solid.vue"
+    },
+    "./crypto-currency-solana-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crypto-currency-solana-duo-stroke.vue"
+    },
+    "./crypto-currency-solana-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crypto-currency-solana-solid.vue"
+    },
+    "./crypto-currency-usdc": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crypto-currency-usdc.vue"
+    },
+    "./crypto-currency-usdc-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crypto-currency-usdc-duo-stroke.vue"
+    },
+    "./crypto-currency-usdt": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crypto-currency-usdt.vue"
+    },
+    "./crypto-currency-usdt-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crypto-currency-usdt-duo-stroke.vue"
+    },
+    "./currency-sign-dollar": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/currency-sign-dollar.vue"
+    },
+    "./currency-sign-dollar-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/currency-sign-dollar-duo-stroke.vue"
+    },
+    "./database": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/database.vue"
+    },
+    "./database-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/database-contrast.vue"
+    },
+    "./database-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/database-duo-solid.vue"
+    },
+    "./database-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/database-duo-stroke.vue"
+    },
+    "./database-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/database-solid.vue"
+    },
+    "./delete-dustbin-01": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/delete-dustbin-01.vue"
+    },
+    "./delete-dustbin-01-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/delete-dustbin-01-contrast.vue"
+    },
+    "./delete-dustbin-01-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/delete-dustbin-01-duo-solid.vue"
+    },
+    "./delete-dustbin-01-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/delete-dustbin-01-duo-stroke.vue"
+    },
+    "./delete-dustbin-01-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/delete-dustbin-01-solid.vue"
+    },
+    "./discord": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/discord.vue"
+    },
+    "./discord-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/discord-contrast.vue"
+    },
+    "./discord-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/discord-duo-solid.vue"
+    },
+    "./discord-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/discord-duo-stroke.vue"
+    },
+    "./discord-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/discord-solid.vue"
+    },
+    "./download-bar-down": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/download-bar-down.vue"
+    },
+    "./download-bar-down-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/download-bar-down-contrast.vue"
+    },
+    "./download-bar-down-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/download-bar-down-duo-solid.vue"
+    },
+    "./download-bar-down-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/download-bar-down-duo-stroke.vue"
+    },
+    "./download-bar-down-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/download-bar-down-solid.vue"
+    },
+    "./download-down": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/download-down.vue"
+    },
+    "./download-down-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/download-down-contrast.vue"
+    },
+    "./download-down-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/download-down-duo-solid.vue"
+    },
+    "./download-down-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/download-down-duo-stroke.vue"
+    },
+    "./download-down-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/download-down-solid.vue"
+    },
+    "./dribbble": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dribbble.vue"
+    },
+    "./dribbble-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dribbble-contrast.vue"
+    },
+    "./dribbble-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dribbble-duo-solid.vue"
+    },
+    "./dribbble-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dribbble-duo-stroke.vue"
+    },
+    "./dribbble-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dribbble-solid.vue"
+    },
+    "./dumbbell": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dumbbell.vue"
+    },
+    "./dumbbell-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dumbbell-contrast.vue"
+    },
+    "./dumbbell-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dumbbell-duo-solid.vue"
+    },
+    "./dumbbell-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dumbbell-duo-stroke.vue"
+    },
+    "./dumbbell-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dumbbell-solid.vue"
+    },
+    "./envelope": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/envelope.vue"
+    },
+    "./envelope-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/envelope-contrast.vue"
+    },
+    "./envelope-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/envelope-duo-solid.vue"
+    },
+    "./envelope-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/envelope-duo-stroke.vue"
+    },
+    "./envelope-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/envelope-solid.vue"
+    },
+    "./eraser-line": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eraser-line.vue"
+    },
+    "./eraser-line-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eraser-line-contrast.vue"
+    },
+    "./eraser-line-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eraser-line-duo-solid.vue"
+    },
+    "./eraser-line-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eraser-line-duo-stroke.vue"
+    },
+    "./eraser-line-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eraser-line-solid.vue"
+    },
+    "./external-link-square": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/external-link-square.vue"
+    },
+    "./external-link-square-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/external-link-square-contrast.vue"
+    },
+    "./external-link-square-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/external-link-square-duo-solid.vue"
+    },
+    "./external-link-square-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/external-link-square-duo-stroke.vue"
+    },
+    "./external-link-square-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/external-link-square-solid.vue"
+    },
+    "./eye-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eye-off.vue"
+    },
+    "./eye-off-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eye-off-contrast.vue"
+    },
+    "./eye-off-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eye-off-duo-solid.vue"
+    },
+    "./eye-off-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eye-off-duo-stroke.vue"
+    },
+    "./eye-off-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eye-off-solid.vue"
+    },
+    "./eye-on": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eye-on.vue"
+    },
+    "./eye-on-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eye-on-contrast.vue"
+    },
+    "./eye-on-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eye-on-duo-solid.vue"
+    },
+    "./eye-on-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eye-on-duo-stroke.vue"
+    },
+    "./eye-on-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eye-on-solid.vue"
+    },
+    "./facebook": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/facebook.vue"
+    },
+    "./facebook-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/facebook-contrast.vue"
+    },
+    "./facebook-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/facebook-duo-solid.vue"
+    },
+    "./facebook-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/facebook-duo-stroke.vue"
+    },
+    "./facebook-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/facebook-solid.vue"
+    },
+    "./figma": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/figma.vue"
+    },
+    "./figma-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/figma-contrast.vue"
+    },
+    "./figma-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/figma-duo-solid.vue"
+    },
+    "./figma-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/figma-duo-stroke.vue"
+    },
+    "./figma-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/figma-solid.vue"
+    },
+    "./file": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file.vue"
+    },
+    "./file-02": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-02.vue"
+    },
+    "./file-02-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-02-contrast.vue"
+    },
+    "./file-02-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-02-duo-solid.vue"
+    },
+    "./file-02-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-02-duo-stroke.vue"
+    },
+    "./file-02-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-02-solid.vue"
+    },
+    "./file-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-contrast.vue"
+    },
+    "./file-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-duo-solid.vue"
+    },
+    "./file-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-duo-stroke.vue"
+    },
+    "./file-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-solid.vue"
+    },
+    "./filter-funnel": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filter-funnel.vue"
+    },
+    "./filter-funnel-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filter-funnel-contrast.vue"
+    },
+    "./filter-funnel-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filter-funnel-duo-solid.vue"
+    },
+    "./filter-funnel-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filter-funnel-duo-stroke.vue"
+    },
+    "./filter-funnel-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filter-funnel-solid.vue"
+    },
+    "./filter-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filter-horizontal.vue"
+    },
+    "./filter-horizontal-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filter-horizontal-contrast.vue"
+    },
+    "./filter-horizontal-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filter-horizontal-duo-solid.vue"
+    },
+    "./filter-horizontal-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filter-horizontal-duo-stroke.vue"
+    },
+    "./filter-horizontal-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filter-horizontal-solid.vue"
+    },
+    "./filter-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filter-vertical.vue"
+    },
+    "./filter-vertical-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filter-vertical-contrast.vue"
+    },
+    "./filter-vertical-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filter-vertical-duo-solid.vue"
+    },
+    "./filter-vertical-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filter-vertical-duo-stroke.vue"
+    },
+    "./filter-vertical-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filter-vertical-solid.vue"
+    },
+    "./fire": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/fire.vue"
+    },
+    "./fire-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/fire-contrast.vue"
+    },
+    "./fire-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/fire-duo-solid.vue"
+    },
+    "./fire-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/fire-duo-stroke.vue"
+    },
+    "./fire-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/fire-solid.vue"
+    },
+    "./first-aid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/first-aid.vue"
+    },
+    "./first-aid-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/first-aid-contrast.vue"
+    },
+    "./first-aid-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/first-aid-duo-solid.vue"
+    },
+    "./first-aid-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/first-aid-duo-stroke.vue"
+    },
+    "./first-aid-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/first-aid-solid.vue"
+    },
+    "./fitness-run": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/fitness-run.vue"
+    },
+    "./fitness-run-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/fitness-run-duo-stroke.vue"
+    },
+    "./flag": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/flag.vue"
+    },
+    "./flag-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/flag-contrast.vue"
+    },
+    "./flag-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/flag-duo-solid.vue"
+    },
+    "./flag-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/flag-duo-stroke.vue"
+    },
+    "./flag-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/flag-solid.vue"
+    },
+    "./floppy": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/floppy.vue"
+    },
+    "./floppy-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/floppy-contrast.vue"
+    },
+    "./floppy-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/floppy-duo-solid.vue"
+    },
+    "./floppy-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/floppy-duo-stroke.vue"
+    },
+    "./floppy-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/floppy-solid.vue"
+    },
+    "./folder": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder.vue"
+    },
+    "./folder-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-contrast.vue"
+    },
+    "./folder-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-duo-solid.vue"
+    },
+    "./folder-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-duo-stroke.vue"
+    },
+    "./folder-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-solid.vue"
+    },
+    "./framer": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/framer.vue"
+    },
+    "./framer-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/framer-contrast.vue"
+    },
+    "./framer-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/framer-duo-solid.vue"
+    },
+    "./framer-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/framer-duo-stroke.vue"
+    },
+    "./framer-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/framer-solid.vue"
+    },
+    "./gift": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gift.vue"
+    },
+    "./gift-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gift-contrast.vue"
+    },
+    "./gift-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gift-duo-solid.vue"
+    },
+    "./gift-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gift-duo-stroke.vue"
+    },
+    "./gift-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gift-solid.vue"
+    },
+    "./git-branch": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/git-branch.vue"
+    },
+    "./git-branch-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/git-branch-contrast.vue"
+    },
+    "./git-branch-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/git-branch-duo-solid.vue"
+    },
+    "./git-branch-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/git-branch-duo-stroke.vue"
+    },
+    "./git-branch-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/git-branch-solid.vue"
+    },
+    "./github": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/github.vue"
+    },
+    "./github-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/github-contrast.vue"
+    },
+    "./github-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/github-duo-solid.vue"
+    },
+    "./github-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/github-duo-stroke.vue"
+    },
+    "./github-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/github-solid.vue"
+    },
+    "./globe": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/globe.vue"
+    },
+    "./globe-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/globe-contrast.vue"
+    },
+    "./globe-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/globe-duo-solid.vue"
+    },
+    "./globe-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/globe-duo-stroke.vue"
+    },
+    "./globe-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/globe-solid.vue"
+    },
+    "./google": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/google.vue"
+    },
+    "./google-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/google-duo-stroke.vue"
+    },
+    "./graph-bar-line": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/graph-bar-line.vue"
+    },
+    "./graph-bar-line-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/graph-bar-line-duo-stroke.vue"
+    },
+    "./graph-trend-line": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/graph-trend-line.vue"
+    },
+    "./graph-trend-line-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/graph-trend-line-duo-stroke.vue"
+    },
+    "./graph-trend-line-upward": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/graph-trend-line-upward.vue"
+    },
+    "./graph-trend-line-upward-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/graph-trend-line-upward-duo-stroke.vue"
+    },
+    "./grid-dashboard-02": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/grid-dashboard-02.vue"
+    },
+    "./grid-dashboard-02-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/grid-dashboard-02-contrast.vue"
+    },
+    "./grid-dashboard-02-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/grid-dashboard-02-duo-solid.vue"
+    },
+    "./grid-dashboard-02-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/grid-dashboard-02-duo-stroke.vue"
+    },
+    "./grid-dashboard-02-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/grid-dashboard-02-solid.vue"
+    },
+    "./grid-dashboard-circle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/grid-dashboard-circle.vue"
+    },
+    "./grid-dashboard-circle-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/grid-dashboard-circle-contrast.vue"
+    },
+    "./grid-dashboard-circle-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/grid-dashboard-circle-duo-solid.vue"
+    },
+    "./grid-dashboard-circle-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/grid-dashboard-circle-duo-stroke.vue"
+    },
+    "./grid-dashboard-circle-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/grid-dashboard-circle-solid.vue"
+    },
+    "./headphones": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/headphones.vue"
+    },
+    "./headphones-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/headphones-contrast.vue"
+    },
+    "./headphones-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/headphones-duo-solid.vue"
+    },
+    "./headphones-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/headphones-duo-stroke.vue"
+    },
+    "./headphones-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/headphones-solid.vue"
+    },
+    "./heart": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/heart.vue"
+    },
+    "./heart-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/heart-contrast.vue"
+    },
+    "./heart-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/heart-duo-solid.vue"
+    },
+    "./heart-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/heart-duo-stroke.vue"
+    },
+    "./heart-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/heart-solid.vue"
+    },
+    "./home": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/home.vue"
+    },
+    "./home-alt": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/home-alt.vue"
+    },
+    "./home-alt-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/home-alt-contrast.vue"
+    },
+    "./home-alt-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/home-alt-duo-solid.vue"
+    },
+    "./home-alt-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/home-alt-duo-stroke.vue"
+    },
+    "./home-alt-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/home-alt-solid.vue"
+    },
+    "./home-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/home-contrast.vue"
+    },
+    "./home-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/home-duo-solid.vue"
+    },
+    "./home-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/home-duo-stroke.vue"
+    },
+    "./home-simple": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/home-simple.vue"
+    },
+    "./home-simple-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/home-simple-contrast.vue"
+    },
+    "./home-simple-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/home-simple-duo-solid.vue"
+    },
+    "./home-simple-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/home-simple-duo-stroke.vue"
+    },
+    "./home-simple-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/home-simple-solid.vue"
+    },
+    "./home-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/home-solid.vue"
+    },
+    "./information-circle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/information-circle.vue"
+    },
+    "./information-circle-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/information-circle-contrast.vue"
+    },
+    "./information-circle-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/information-circle-duo-solid.vue"
+    },
+    "./information-circle-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/information-circle-duo-stroke.vue"
+    },
+    "./information-circle-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/information-circle-solid.vue"
+    },
+    "./instagram": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/instagram.vue"
+    },
+    "./instagram-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/instagram-contrast.vue"
+    },
+    "./instagram-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/instagram-duo-solid.vue"
+    },
+    "./instagram-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/instagram-duo-stroke.vue"
+    },
+    "./instagram-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/instagram-solid.vue"
+    },
+    "./key-left": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/key-left.vue"
+    },
+    "./key-left-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/key-left-contrast.vue"
+    },
+    "./key-left-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/key-left-duo-solid.vue"
+    },
+    "./key-left-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/key-left-duo-stroke.vue"
+    },
+    "./key-left-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/key-left-solid.vue"
+    },
+    "./keyboard-wireless": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/keyboard-wireless.vue"
+    },
+    "./keyboard-wireless-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/keyboard-wireless-contrast.vue"
+    },
+    "./keyboard-wireless-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/keyboard-wireless-duo-solid.vue"
+    },
+    "./keyboard-wireless-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/keyboard-wireless-duo-stroke.vue"
+    },
+    "./keyboard-wireless-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/keyboard-wireless-solid.vue"
+    },
+    "./laptop": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/laptop.vue"
+    },
+    "./laptop-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/laptop-contrast.vue"
+    },
+    "./laptop-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/laptop-duo-solid.vue"
+    },
+    "./laptop-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/laptop-duo-stroke.vue"
+    },
+    "./laptop-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/laptop-solid.vue"
+    },
+    "./layer-one": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layer-one.vue"
+    },
+    "./layer-one-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layer-one-contrast.vue"
+    },
+    "./layer-one-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layer-one-solid.vue"
+    },
+    "./layer-three": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layer-three.vue"
+    },
+    "./layer-three-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layer-three-contrast.vue"
+    },
+    "./layer-three-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layer-three-duo-solid.vue"
+    },
+    "./layer-three-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layer-three-duo-stroke.vue"
+    },
+    "./layer-three-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layer-three-solid.vue"
+    },
+    "./layer-two": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layer-two.vue"
+    },
+    "./layer-two-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layer-two-contrast.vue"
+    },
+    "./layer-two-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layer-two-duo-solid.vue"
+    },
+    "./layer-two-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layer-two-duo-stroke.vue"
+    },
+    "./layer-two-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layer-two-solid.vue"
+    },
+    "./layout-grid-stack-down": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-down.vue"
+    },
+    "./layout-grid-stack-down-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-down-contrast.vue"
+    },
+    "./layout-grid-stack-down-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-down-duo-solid.vue"
+    },
+    "./layout-grid-stack-down-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-down-duo-stroke.vue"
+    },
+    "./layout-grid-stack-down-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-down-solid.vue"
+    },
+    "./layout-grid-stack-left": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-left.vue"
+    },
+    "./layout-grid-stack-left-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-left-contrast.vue"
+    },
+    "./layout-grid-stack-left-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-left-duo-solid.vue"
+    },
+    "./layout-grid-stack-left-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-left-duo-stroke.vue"
+    },
+    "./layout-grid-stack-left-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-left-solid.vue"
+    },
+    "./layout-grid-stack-right": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-right.vue"
+    },
+    "./layout-grid-stack-right-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-right-contrast.vue"
+    },
+    "./layout-grid-stack-right-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-right-duo-solid.vue"
+    },
+    "./layout-grid-stack-right-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-right-duo-stroke.vue"
+    },
+    "./layout-grid-stack-right-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-right-solid.vue"
+    },
+    "./layout-grid-stack-up": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-up.vue"
+    },
+    "./layout-grid-stack-up-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-up-contrast.vue"
+    },
+    "./layout-grid-stack-up-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-up-duo-solid.vue"
+    },
+    "./layout-grid-stack-up-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-up-duo-stroke.vue"
+    },
+    "./layout-grid-stack-up-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-stack-up-solid.vue"
+    },
+    "./lightning-thunder-electric-on": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lightning-thunder-electric-on.vue"
+    },
+    "./lightning-thunder-electric-on-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lightning-thunder-electric-on-contrast.vue"
+    },
+    "./lightning-thunder-electric-on-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lightning-thunder-electric-on-duo-solid.vue"
+    },
+    "./lightning-thunder-electric-on-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lightning-thunder-electric-on-duo-stroke.vue"
+    },
+    "./lightning-thunder-electric-on-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lightning-thunder-electric-on-solid.vue"
+    },
+    "./link-chain-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/link-chain-horizontal.vue"
+    },
+    "./link-chain-horizontal-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/link-chain-horizontal-duo-stroke.vue"
+    },
+    "./link-slant": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/link-slant.vue"
+    },
+    "./link-slant-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/link-slant-duo-stroke.vue"
+    },
+    "./linkedin": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/linkedin.vue"
+    },
+    "./linkedin-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/linkedin-contrast.vue"
+    },
+    "./linkedin-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/linkedin-duo-solid.vue"
+    },
+    "./linkedin-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/linkedin-duo-stroke.vue"
+    },
+    "./linkedin-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/linkedin-solid.vue"
+    },
+    "./lock-close": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lock-close.vue"
+    },
+    "./lock-close-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lock-close-contrast.vue"
+    },
+    "./lock-close-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lock-close-duo-solid.vue"
+    },
+    "./lock-close-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lock-close-duo-stroke.vue"
+    },
+    "./lock-close-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lock-close-solid.vue"
+    },
+    "./lock-open": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lock-open.vue"
+    },
+    "./lock-open-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lock-open-contrast.vue"
+    },
+    "./lock-open-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lock-open-duo-solid.vue"
+    },
+    "./lock-open-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lock-open-duo-stroke.vue"
+    },
+    "./lock-open-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lock-open-solid.vue"
+    },
+    "./log-in-right": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/log-in-right.vue"
+    },
+    "./log-in-right-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/log-in-right-contrast.vue"
+    },
+    "./log-in-right-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/log-in-right-duo-solid.vue"
+    },
+    "./log-in-right-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/log-in-right-duo-stroke.vue"
+    },
+    "./log-in-right-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/log-in-right-solid.vue"
+    },
+    "./log-out-right": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/log-out-right.vue"
+    },
+    "./log-out-right-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/log-out-right-contrast.vue"
+    },
+    "./log-out-right-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/log-out-right-duo-solid.vue"
+    },
+    "./log-out-right-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/log-out-right-duo-stroke.vue"
+    },
+    "./log-out-right-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/log-out-right-solid.vue"
+    },
+    "./map": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/map.vue"
+    },
+    "./map-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/map-contrast.vue"
+    },
+    "./map-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/map-duo-solid.vue"
+    },
+    "./map-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/map-duo-stroke.vue"
+    },
+    "./map-pin": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/map-pin.vue"
+    },
+    "./map-pin-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/map-pin-contrast.vue"
+    },
+    "./map-pin-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/map-pin-duo-solid.vue"
+    },
+    "./map-pin-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/map-pin-duo-stroke.vue"
+    },
+    "./map-pin-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/map-pin-solid.vue"
+    },
+    "./map-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/map-solid.vue"
+    },
+    "./medical-cross": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medical-cross.vue"
+    },
+    "./medical-cross-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medical-cross-contrast.vue"
+    },
+    "./medical-cross-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medical-cross-duo-solid.vue"
+    },
+    "./medical-cross-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medical-cross-duo-stroke.vue"
+    },
+    "./medical-cross-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medical-cross-solid.vue"
+    },
+    "./medical-file": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medical-file.vue"
+    },
+    "./medical-file-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medical-file-contrast.vue"
+    },
+    "./medical-file-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medical-file-duo-solid.vue"
+    },
+    "./medical-file-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medical-file-duo-stroke.vue"
+    },
+    "./medical-file-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medical-file-solid.vue"
+    },
+    "./medical-thermometer": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medical-thermometer.vue"
+    },
+    "./medical-thermometer-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medical-thermometer-contrast.vue"
+    },
+    "./medical-thermometer-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medical-thermometer-duo-solid.vue"
+    },
+    "./medical-thermometer-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medical-thermometer-duo-stroke.vue"
+    },
+    "./medical-thermometer-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medical-thermometer-solid.vue"
+    },
+    "./medicine-pill-capsule": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medicine-pill-capsule.vue"
+    },
+    "./medicine-pill-capsule-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medicine-pill-capsule-contrast.vue"
+    },
+    "./medicine-pill-capsule-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medicine-pill-capsule-duo-solid.vue"
+    },
+    "./medicine-pill-capsule-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medicine-pill-capsule-duo-stroke.vue"
+    },
+    "./medicine-pill-capsule-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/medicine-pill-capsule-solid.vue"
+    },
+    "./mic-on": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mic-on.vue"
+    },
+    "./mic-on-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mic-on-contrast.vue"
+    },
+    "./mic-on-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mic-on-duo-solid.vue"
+    },
+    "./mic-on-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mic-on-duo-stroke.vue"
+    },
+    "./mic-on-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mic-on-solid.vue"
+    },
+    "./minus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/minus.vue"
+    },
+    "./minus-circle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/minus-circle.vue"
+    },
+    "./minus-circle-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/minus-circle-contrast.vue"
+    },
+    "./minus-circle-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/minus-circle-duo-solid.vue"
+    },
+    "./minus-circle-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/minus-circle-duo-stroke.vue"
+    },
+    "./minus-circle-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/minus-circle-solid.vue"
+    },
+    "./minus-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/minus-duo-stroke.vue"
+    },
+    "./minus-square": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/minus-square.vue"
+    },
+    "./minus-square-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/minus-square-contrast.vue"
+    },
+    "./minus-square-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/minus-square-duo-solid.vue"
+    },
+    "./minus-square-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/minus-square-duo-stroke.vue"
+    },
+    "./minus-square-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/minus-square-solid.vue"
+    },
+    "./moon": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/moon.vue"
+    },
+    "./moon-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/moon-contrast.vue"
+    },
+    "./moon-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/moon-duo-solid.vue"
+    },
+    "./moon-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/moon-duo-stroke.vue"
+    },
+    "./moon-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/moon-solid.vue"
+    },
+    "./multiple-cross-cancel": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/multiple-cross-cancel.vue"
+    },
+    "./multiple-cross-cancel-circle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/multiple-cross-cancel-circle.vue"
+    },
+    "./multiple-cross-cancel-circle-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/multiple-cross-cancel-circle-contrast.vue"
+    },
+    "./multiple-cross-cancel-circle-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/multiple-cross-cancel-circle-duo-solid.vue"
+    },
+    "./multiple-cross-cancel-circle-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/multiple-cross-cancel-circle-duo-stroke.vue"
+    },
+    "./multiple-cross-cancel-circle-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/multiple-cross-cancel-circle-solid.vue"
+    },
+    "./multiple-cross-cancel-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/multiple-cross-cancel-duo-stroke.vue"
+    },
+    "./multiple-cross-cancel-square": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/multiple-cross-cancel-square.vue"
+    },
+    "./multiple-cross-cancel-square-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/multiple-cross-cancel-square-contrast.vue"
+    },
+    "./multiple-cross-cancel-square-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/multiple-cross-cancel-square-duo-solid.vue"
+    },
+    "./multiple-cross-cancel-square-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/multiple-cross-cancel-square-duo-stroke.vue"
+    },
+    "./multiple-cross-cancel-square-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/multiple-cross-cancel-square-solid.vue"
+    },
+    "./music-beam-note": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/music-beam-note.vue"
+    },
+    "./music-beam-note-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/music-beam-note-contrast.vue"
+    },
+    "./music-beam-note-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/music-beam-note-duo-solid.vue"
+    },
+    "./music-beam-note-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/music-beam-note-duo-stroke.vue"
+    },
+    "./music-beam-note-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/music-beam-note-solid.vue"
+    },
+    "./nft": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/nft.vue"
+    },
+    "./nft-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/nft-contrast.vue"
+    },
+    "./nft-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/nft-duo-solid.vue"
+    },
+    "./nft-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/nft-duo-stroke.vue"
+    },
+    "./nft-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/nft-solid.vue"
+    },
+    "./notification-bell-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/notification-bell-off.vue"
+    },
+    "./notification-bell-off-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/notification-bell-off-contrast.vue"
+    },
+    "./notification-bell-off-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/notification-bell-off-duo-solid.vue"
+    },
+    "./notification-bell-off-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/notification-bell-off-duo-stroke.vue"
+    },
+    "./notification-bell-off-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/notification-bell-off-solid.vue"
+    },
+    "./notification-bell-on": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/notification-bell-on.vue"
+    },
+    "./notification-bell-on-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/notification-bell-on-contrast.vue"
+    },
+    "./notification-bell-on-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/notification-bell-on-duo-solid.vue"
+    },
+    "./notification-bell-on-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/notification-bell-on-duo-stroke.vue"
+    },
+    "./notification-bell-on-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/notification-bell-on-solid.vue"
+    },
+    "./notion": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/notion.vue"
+    },
+    "./notion-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/notion-contrast.vue"
+    },
+    "./notion-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/notion-duo-solid.vue"
+    },
+    "./notion-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/notion-duo-stroke.vue"
+    },
+    "./notion-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/notion-solid.vue"
+    },
+    "./openai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/openai.vue"
+    },
+    "./openai-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/openai-contrast.vue"
+    },
+    "./package-01": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-01.vue"
+    },
+    "./package-01-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-01-contrast.vue"
+    },
+    "./package-01-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-01-duo-solid.vue"
+    },
+    "./package-01-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-01-duo-stroke.vue"
+    },
+    "./package-01-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-01-solid.vue"
+    },
+    "./paint-brush": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/paint-brush.vue"
+    },
+    "./paint-brush-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/paint-brush-contrast.vue"
+    },
+    "./paint-brush-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/paint-brush-duo-solid.vue"
+    },
+    "./paint-brush-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/paint-brush-duo-stroke.vue"
+    },
+    "./paint-brush-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/paint-brush-solid.vue"
+    },
+    "./paperclip-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/paperclip-vertical.vue"
+    },
+    "./paperclip-vertical-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/paperclip-vertical-duo-stroke.vue"
+    },
+    "./pause-circle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pause-circle.vue"
+    },
+    "./pause-circle-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pause-circle-contrast.vue"
+    },
+    "./pause-circle-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pause-circle-duo-solid.vue"
+    },
+    "./pause-circle-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pause-circle-duo-stroke.vue"
+    },
+    "./pause-circle-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pause-circle-solid.vue"
+    },
+    "./pencil-edit": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pencil-edit.vue"
+    },
+    "./pencil-edit-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pencil-edit-contrast.vue"
+    },
+    "./pencil-edit-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pencil-edit-duo-solid.vue"
+    },
+    "./pencil-edit-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pencil-edit-duo-stroke.vue"
+    },
+    "./pencil-edit-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pencil-edit-solid.vue"
+    },
+    "./pencil-edit-swoosh": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pencil-edit-swoosh.vue"
+    },
+    "./pencil-edit-swoosh-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pencil-edit-swoosh-contrast.vue"
+    },
+    "./pencil-edit-swoosh-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pencil-edit-swoosh-duo-solid.vue"
+    },
+    "./pencil-edit-swoosh-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pencil-edit-swoosh-duo-stroke.vue"
+    },
+    "./pencil-edit-swoosh-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pencil-edit-swoosh-solid.vue"
+    },
+    "./pencil-scale": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pencil-scale.vue"
+    },
+    "./pencil-scale-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pencil-scale-contrast.vue"
+    },
+    "./pencil-scale-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pencil-scale-duo-solid.vue"
+    },
+    "./pencil-scale-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pencil-scale-duo-stroke.vue"
+    },
+    "./pencil-scale-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pencil-scale-solid.vue"
+    },
+    "./phone": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/phone.vue"
+    },
+    "./phone-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/phone-contrast.vue"
+    },
+    "./phone-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/phone-duo-solid.vue"
+    },
+    "./phone-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/phone-duo-stroke.vue"
+    },
+    "./phone-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/phone-solid.vue"
+    },
+    "./photo-image": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/photo-image.vue"
+    },
+    "./photo-image-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/photo-image-contrast.vue"
+    },
+    "./photo-image-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/photo-image-duo-solid.vue"
+    },
+    "./photo-image-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/photo-image-duo-stroke.vue"
+    },
+    "./photo-image-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/photo-image-plus.vue"
+    },
+    "./photo-image-plus-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/photo-image-plus-contrast.vue"
+    },
+    "./photo-image-plus-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/photo-image-plus-duo-solid.vue"
+    },
+    "./photo-image-plus-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/photo-image-plus-duo-stroke.vue"
+    },
+    "./photo-image-plus-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/photo-image-plus-solid.vue"
+    },
+    "./photo-image-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/photo-image-solid.vue"
+    },
+    "./piechart-01": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/piechart-01.vue"
+    },
+    "./piechart-01-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/piechart-01-contrast.vue"
+    },
+    "./piechart-01-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/piechart-01-duo-solid.vue"
+    },
+    "./piechart-01-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/piechart-01-duo-stroke.vue"
+    },
+    "./piechart-01-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/piechart-01-solid.vue"
+    },
+    "./pin": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pin.vue"
+    },
+    "./pin-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pin-contrast.vue"
+    },
+    "./pin-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pin-duo-solid.vue"
+    },
+    "./pin-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pin-duo-stroke.vue"
+    },
+    "./pin-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pin-solid.vue"
+    },
+    "./pinterest": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pinterest.vue"
+    },
+    "./pinterest-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pinterest-duo-stroke.vue"
+    },
+    "./play-circle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/play-circle.vue"
+    },
+    "./play-circle-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/play-circle-contrast.vue"
+    },
+    "./play-circle-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/play-circle-duo-solid.vue"
+    },
+    "./play-circle-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/play-circle-duo-stroke.vue"
+    },
+    "./play-circle-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/play-circle-solid.vue"
+    },
+    "./plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plus.vue"
+    },
+    "./plus-circle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plus-circle.vue"
+    },
+    "./plus-circle-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plus-circle-contrast.vue"
+    },
+    "./plus-circle-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plus-circle-duo-solid.vue"
+    },
+    "./plus-circle-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plus-circle-duo-stroke.vue"
+    },
+    "./plus-circle-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plus-circle-solid.vue"
+    },
+    "./plus-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plus-duo-stroke.vue"
+    },
+    "./plus-square": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plus-square.vue"
+    },
+    "./plus-square-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plus-square-contrast.vue"
+    },
+    "./plus-square-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plus-square-duo-solid.vue"
+    },
+    "./plus-square-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plus-square-duo-stroke.vue"
+    },
+    "./plus-square-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plus-square-solid.vue"
+    },
+    "./prescription-rx": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/prescription-rx.vue"
+    },
+    "./prescription-rx-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/prescription-rx-duo-stroke.vue"
+    },
+    "./printer": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/printer.vue"
+    },
+    "./printer-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/printer-contrast.vue"
+    },
+    "./printer-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/printer-duo-solid.vue"
+    },
+    "./printer-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/printer-duo-stroke.vue"
+    },
+    "./printer-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/printer-solid.vue"
+    },
+    "./purse-bag": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/purse-bag.vue"
+    },
+    "./purse-bag-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/purse-bag-contrast.vue"
+    },
+    "./purse-bag-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/purse-bag-duo-solid.vue"
+    },
+    "./purse-bag-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/purse-bag-duo-stroke.vue"
+    },
+    "./purse-bag-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/purse-bag-solid.vue"
+    },
+    "./qr": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/q/qr.vue"
+    },
+    "./qr-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/q/qr-contrast.vue"
+    },
+    "./qr-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/q/qr-duo-solid.vue"
+    },
+    "./qr-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/q/qr-duo-stroke.vue"
+    },
+    "./qr-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/q/qr-solid.vue"
+    },
+    "./question-mark-circle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/q/question-mark-circle.vue"
+    },
+    "./question-mark-circle-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/q/question-mark-circle-contrast.vue"
+    },
+    "./question-mark-circle-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/q/question-mark-circle-duo-solid.vue"
+    },
+    "./question-mark-circle-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/q/question-mark-circle-duo-stroke.vue"
+    },
+    "./question-mark-circle-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/q/question-mark-circle-solid.vue"
+    },
+    "./reddit-new": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/reddit-new.vue"
+    },
+    "./reddit-new-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/reddit-new-contrast.vue"
+    },
+    "./reddit-new-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/reddit-new-duo-solid.vue"
+    },
+    "./reddit-new-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/reddit-new-duo-stroke.vue"
+    },
+    "./reddit-new-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/reddit-new-solid.vue"
+    },
+    "./refresh": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/refresh.vue"
+    },
+    "./refresh-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/refresh-contrast.vue"
+    },
+    "./refresh-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/refresh-duo-solid.vue"
+    },
+    "./refresh-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/refresh-duo-stroke.vue"
+    },
+    "./refresh-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/refresh-solid.vue"
+    },
+    "./rocket-ship": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/rocket-ship.vue"
+    },
+    "./rocket-ship-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/rocket-ship-contrast.vue"
+    },
+    "./rocket-ship-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/rocket-ship-duo-solid.vue"
+    },
+    "./rocket-ship-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/rocket-ship-duo-stroke.vue"
+    },
+    "./rocket-ship-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/rocket-ship-solid.vue"
+    },
+    "./search": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/search.vue"
+    },
+    "./search-big": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/search-big.vue"
+    },
+    "./search-big-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/search-big-contrast.vue"
+    },
+    "./search-big-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/search-big-duo-solid.vue"
+    },
+    "./search-big-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/search-big-duo-stroke.vue"
+    },
+    "./search-big-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/search-big-solid.vue"
+    },
+    "./search-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/search-contrast.vue"
+    },
+    "./search-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/search-duo-solid.vue"
+    },
+    "./search-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/search-duo-stroke.vue"
+    },
+    "./search-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/search-solid.vue"
+    },
+    "./send-plane-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/send-plane-horizontal.vue"
+    },
+    "./send-plane-horizontal-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/send-plane-horizontal-contrast.vue"
+    },
+    "./send-plane-horizontal-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/send-plane-horizontal-duo-solid.vue"
+    },
+    "./send-plane-horizontal-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/send-plane-horizontal-duo-stroke.vue"
+    },
+    "./send-plane-horizontal-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/send-plane-horizontal-solid.vue"
+    },
+    "./server": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/server.vue"
+    },
+    "./server-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/server-contrast.vue"
+    },
+    "./server-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/server-duo-solid.vue"
+    },
+    "./server-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/server-duo-stroke.vue"
+    },
+    "./server-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/server-solid.vue"
+    },
+    "./settings-01": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/settings-01.vue"
+    },
+    "./settings-01-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/settings-01-contrast.vue"
+    },
+    "./settings-01-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/settings-01-duo-solid.vue"
+    },
+    "./settings-01-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/settings-01-duo-stroke.vue"
+    },
+    "./settings-01-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/settings-01-solid.vue"
+    },
+    "./share-01": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/share-01.vue"
+    },
+    "./share-01-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/share-01-contrast.vue"
+    },
+    "./share-01-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/share-01-duo-solid.vue"
+    },
+    "./share-01-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/share-01-duo-stroke.vue"
+    },
+    "./share-01-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/share-01-solid.vue"
+    },
+    "./shield": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shield.vue"
+    },
+    "./shield-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shield-check.vue"
+    },
+    "./shield-check-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shield-check-contrast.vue"
+    },
+    "./shield-check-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shield-check-duo-solid.vue"
+    },
+    "./shield-check-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shield-check-duo-stroke.vue"
+    },
+    "./shield-check-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shield-check-solid.vue"
+    },
+    "./shield-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shield-contrast.vue"
+    },
+    "./shield-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shield-duo-solid.vue"
+    },
+    "./shield-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shield-duo-stroke.vue"
+    },
+    "./shield-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shield-solid.vue"
+    },
+    "./shopping-cart": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shopping-cart.vue"
+    },
+    "./shopping-cart-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shopping-cart-contrast.vue"
+    },
+    "./shopping-cart-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shopping-cart-duo-solid.vue"
+    },
+    "./shopping-cart-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shopping-cart-duo-stroke.vue"
+    },
+    "./shopping-cart-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shopping-cart-solid.vue"
+    },
+    "./sidebar-menu": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sidebar-menu.vue"
+    },
+    "./sidebar-menu-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sidebar-menu-contrast.vue"
+    },
+    "./sidebar-menu-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sidebar-menu-duo-solid.vue"
+    },
+    "./sidebar-menu-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sidebar-menu-duo-stroke.vue"
+    },
+    "./sidebar-menu-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sidebar-menu-solid.vue"
+    },
+    "./slack": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/slack.vue"
+    },
+    "./slack-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/slack-contrast.vue"
+    },
+    "./slack-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/slack-duo-solid.vue"
+    },
+    "./slack-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/slack-duo-stroke.vue"
+    },
+    "./slack-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/slack-solid.vue"
+    },
+    "./smart-contract": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/smart-contract.vue"
+    },
+    "./smart-contract-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/smart-contract-contrast.vue"
+    },
+    "./smart-contract-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/smart-contract-duo-solid.vue"
+    },
+    "./smart-contract-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/smart-contract-duo-stroke.vue"
+    },
+    "./smart-contract-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/smart-contract-solid.vue"
+    },
+    "./snowflake": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/snowflake.vue"
+    },
+    "./snowflake-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/snowflake-duo-stroke.vue"
+    },
+    "./sparkle-ai-01": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sparkle-ai-01.vue"
+    },
+    "./sparkle-ai-01-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sparkle-ai-01-contrast.vue"
+    },
+    "./sparkle-ai-01-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sparkle-ai-01-duo-solid.vue"
+    },
+    "./sparkle-ai-01-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sparkle-ai-01-duo-stroke.vue"
+    },
+    "./sparkle-ai-01-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sparkle-ai-01-solid.vue"
+    },
+    "./speaker-on": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/speaker-on.vue"
+    },
+    "./speaker-on-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/speaker-on-contrast.vue"
+    },
+    "./speaker-on-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/speaker-on-duo-solid.vue"
+    },
+    "./speaker-on-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/speaker-on-duo-stroke.vue"
+    },
+    "./speaker-on-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/speaker-on-solid.vue"
+    },
+    "./spotify": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/spotify.vue"
+    },
+    "./spotify-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/spotify-contrast.vue"
+    },
+    "./spotify-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/spotify-duo-solid.vue"
+    },
+    "./spotify-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/spotify-duo-stroke.vue"
+    },
+    "./spotify-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/spotify-solid.vue"
+    },
+    "./star": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/star.vue"
+    },
+    "./star-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/star-contrast.vue"
+    },
+    "./star-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/star-duo-solid.vue"
+    },
+    "./star-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/star-duo-stroke.vue"
+    },
+    "./star-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/star-solid.vue"
+    },
+    "./stethoscope": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/stethoscope.vue"
+    },
+    "./stethoscope-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/stethoscope-contrast.vue"
+    },
+    "./stethoscope-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/stethoscope-duo-solid.vue"
+    },
+    "./stethoscope-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/stethoscope-duo-stroke.vue"
+    },
+    "./stethoscope-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/stethoscope-solid.vue"
+    },
+    "./sun": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sun.vue"
+    },
+    "./sun-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sun-contrast.vue"
+    },
+    "./sun-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sun-duo-solid.vue"
+    },
+    "./sun-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sun-duo-stroke.vue"
+    },
+    "./sun-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sun-solid.vue"
+    },
+    "./syringe-injection": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/syringe-injection.vue"
+    },
+    "./syringe-injection-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/syringe-injection-contrast.vue"
+    },
+    "./syringe-injection-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/syringe-injection-duo-solid.vue"
+    },
+    "./syringe-injection-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/syringe-injection-duo-stroke.vue"
+    },
+    "./syringe-injection-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/syringe-injection-solid.vue"
+    },
+    "./tag": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tag.vue"
+    },
+    "./tag-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tag-contrast.vue"
+    },
+    "./tag-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tag-duo-solid.vue"
+    },
+    "./tag-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tag-duo-stroke.vue"
+    },
+    "./tag-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tag-solid.vue"
+    },
+    "./telegram": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/telegram.vue"
+    },
+    "./telegram-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/telegram-contrast.vue"
+    },
+    "./telegram-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/telegram-duo-solid.vue"
+    },
+    "./telegram-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/telegram-duo-stroke.vue"
+    },
+    "./telegram-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/telegram-solid.vue"
+    },
+    "./threads": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/threads.vue"
+    },
+    "./threads-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/threads-contrast.vue"
+    },
+    "./threads-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/threads-duo-solid.vue"
+    },
+    "./threads-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/threads-duo-stroke.vue"
+    },
+    "./threads-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/threads-solid.vue"
+    },
+    "./three-dots-menu-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/three-dots-menu-horizontal.vue"
+    },
+    "./three-dots-menu-horizontal-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/three-dots-menu-horizontal-duo-stroke.vue"
+    },
+    "./three-dots-menu-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/three-dots-menu-vertical.vue"
+    },
+    "./three-dots-menu-vertical-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/three-dots-menu-vertical-duo-stroke.vue"
+    },
+    "./thumb-reaction-dislike": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/thumb-reaction-dislike.vue"
+    },
+    "./thumb-reaction-dislike-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/thumb-reaction-dislike-contrast.vue"
+    },
+    "./thumb-reaction-dislike-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/thumb-reaction-dislike-duo-solid.vue"
+    },
+    "./thumb-reaction-dislike-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/thumb-reaction-dislike-duo-stroke.vue"
+    },
+    "./thumb-reaction-dislike-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/thumb-reaction-dislike-solid.vue"
+    },
+    "./thumb-reaction-like": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/thumb-reaction-like.vue"
+    },
+    "./thumb-reaction-like-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/thumb-reaction-like-contrast.vue"
+    },
+    "./thumb-reaction-like-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/thumb-reaction-like-duo-solid.vue"
+    },
+    "./thumb-reaction-like-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/thumb-reaction-like-duo-stroke.vue"
+    },
+    "./thumb-reaction-like-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/thumb-reaction-like-solid.vue"
+    },
+    "./tiktok": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tiktok.vue"
+    },
+    "./tiktok-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tiktok-duo-stroke.vue"
+    },
+    "./toggle-on": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/toggle-on.vue"
+    },
+    "./toggle-on-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/toggle-on-contrast.vue"
+    },
+    "./toggle-on-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/toggle-on-duo-solid.vue"
+    },
+    "./toggle-on-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/toggle-on-duo-stroke.vue"
+    },
+    "./toggle-on-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/toggle-on-solid.vue"
+    },
+    "./token": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/token.vue"
+    },
+    "./token-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/token-contrast.vue"
+    },
+    "./token-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/token-duo-solid.vue"
+    },
+    "./token-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/token-duo-stroke.vue"
+    },
+    "./token-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/token-solid.vue"
+    },
+    "./train": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/train.vue"
+    },
+    "./train-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/train-contrast.vue"
+    },
+    "./train-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/train-duo-solid.vue"
+    },
+    "./train-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/train-duo-stroke.vue"
+    },
+    "./train-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/train-solid.vue"
+    },
+    "./trophy": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/trophy.vue"
+    },
+    "./trophy-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/trophy-contrast.vue"
+    },
+    "./trophy-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/trophy-duo-solid.vue"
+    },
+    "./trophy-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/trophy-duo-stroke.vue"
+    },
+    "./trophy-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/trophy-solid.vue"
+    },
+    "./troubleshoot": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/troubleshoot.vue"
+    },
+    "./troubleshoot-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/troubleshoot-contrast.vue"
+    },
+    "./troubleshoot-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/troubleshoot-duo-solid.vue"
+    },
+    "./troubleshoot-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/troubleshoot-duo-stroke.vue"
+    },
+    "./troubleshoot-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/troubleshoot-solid.vue"
+    },
+    "./truck": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/truck.vue"
+    },
+    "./truck-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/truck-contrast.vue"
+    },
+    "./truck-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/truck-duo-solid.vue"
+    },
+    "./truck-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/truck-duo-stroke.vue"
+    },
+    "./truck-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/truck-solid.vue"
+    },
+    "./tv": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tv.vue"
+    },
+    "./tv-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tv-contrast.vue"
+    },
+    "./tv-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tv-duo-solid.vue"
+    },
+    "./tv-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tv-duo-stroke.vue"
+    },
+    "./tv-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tv-solid.vue"
+    },
+    "./twitch": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/twitch.vue"
+    },
+    "./twitch-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/twitch-contrast.vue"
+    },
+    "./twitch-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/twitch-duo-solid.vue"
+    },
+    "./twitch-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/twitch-duo-stroke.vue"
+    },
+    "./twitch-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/twitch-solid.vue"
+    },
+    "./twitter": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/twitter.vue"
+    },
+    "./twitter-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/twitter-contrast.vue"
+    },
+    "./twitter-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/twitter-duo-solid.vue"
+    },
+    "./twitter-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/twitter-duo-stroke.vue"
+    },
+    "./twitter-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/twitter-solid.vue"
+    },
+    "./ufo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/ufo.vue"
+    },
+    "./ufo-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/ufo-contrast.vue"
+    },
+    "./ufo-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/ufo-duo-solid.vue"
+    },
+    "./ufo-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/ufo-duo-stroke.vue"
+    },
+    "./ufo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/ufo-solid.vue"
+    },
+    "./upload-bar-up": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/upload-bar-up.vue"
+    },
+    "./upload-bar-up-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/upload-bar-up-contrast.vue"
+    },
+    "./upload-bar-up-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/upload-bar-up-duo-solid.vue"
+    },
+    "./upload-bar-up-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/upload-bar-up-duo-stroke.vue"
+    },
+    "./upload-bar-up-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/upload-bar-up-solid.vue"
+    },
+    "./upload-up": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/upload-up.vue"
+    },
+    "./upload-up-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/upload-up-contrast.vue"
+    },
+    "./upload-up-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/upload-up-duo-solid.vue"
+    },
+    "./upload-up-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/upload-up-duo-stroke.vue"
+    },
+    "./upload-up-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/upload-up-solid.vue"
+    },
+    "./user": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user.vue"
+    },
+    "./user-circle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-circle.vue"
+    },
+    "./user-circle-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-circle-contrast.vue"
+    },
+    "./user-circle-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-circle-duo-solid.vue"
+    },
+    "./user-circle-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-circle-duo-stroke.vue"
+    },
+    "./user-circle-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-circle-solid.vue"
+    },
+    "./user-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-contrast.vue"
+    },
+    "./user-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-duo-solid.vue"
+    },
+    "./user-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-duo-stroke.vue"
+    },
+    "./user-love-heart": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-love-heart.vue"
+    },
+    "./user-love-heart-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-love-heart-contrast.vue"
+    },
+    "./user-love-heart-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-love-heart-duo-solid.vue"
+    },
+    "./user-love-heart-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-love-heart-duo-stroke.vue"
+    },
+    "./user-love-heart-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-love-heart-solid.vue"
+    },
+    "./user-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-plus.vue"
+    },
+    "./user-plus-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-plus-contrast.vue"
+    },
+    "./user-plus-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-plus-duo-solid.vue"
+    },
+    "./user-plus-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-plus-duo-stroke.vue"
+    },
+    "./user-plus-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-plus-solid.vue"
+    },
+    "./user-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-solid.vue"
+    },
+    "./video-call": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/video-call.vue"
+    },
+    "./video-call-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/video-call-contrast.vue"
+    },
+    "./video-call-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/video-call-duo-solid.vue"
+    },
+    "./video-call-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/video-call-duo-stroke.vue"
+    },
+    "./video-call-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/video-call-solid.vue"
+    },
+    "./vision-pro": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/vision-pro.vue"
+    },
+    "./vision-pro-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/vision-pro-contrast.vue"
+    },
+    "./vision-pro-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/vision-pro-duo-solid.vue"
+    },
+    "./vision-pro-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/vision-pro-duo-stroke.vue"
+    },
+    "./vision-pro-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/vision-pro-solid.vue"
+    },
+    "./volume-two": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/volume-two.vue"
+    },
+    "./volume-two-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/volume-two-contrast.vue"
+    },
+    "./volume-two-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/volume-two-duo-solid.vue"
+    },
+    "./volume-two-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/volume-two-duo-stroke.vue"
+    },
+    "./volume-two-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/volume-two-solid.vue"
+    },
+    "./wallet": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wallet.vue"
+    },
+    "./wallet-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wallet-contrast.vue"
+    },
+    "./wallet-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wallet-duo-solid.vue"
+    },
+    "./wallet-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wallet-duo-stroke.vue"
+    },
+    "./wallet-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wallet-solid.vue"
+    },
+    "./water-droplet": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/water-droplet.vue"
+    },
+    "./water-droplet-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/water-droplet-contrast.vue"
+    },
+    "./water-droplet-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/water-droplet-duo-solid.vue"
+    },
+    "./water-droplet-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/water-droplet-duo-stroke.vue"
+    },
+    "./water-droplet-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/water-droplet-solid.vue"
+    },
+    "./whatsapp": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/whatsapp.vue"
+    },
+    "./whatsapp-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/whatsapp-contrast.vue"
+    },
+    "./whatsapp-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/whatsapp-duo-solid.vue"
+    },
+    "./whatsapp-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/whatsapp-duo-stroke.vue"
+    },
+    "./whatsapp-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/whatsapp-solid.vue"
+    },
+    "./wheelchair": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wheelchair.vue"
+    },
+    "./wheelchair-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wheelchair-duo-stroke.vue"
+    },
+    "./wifi-on": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wifi-on.vue"
+    },
+    "./wifi-on-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wifi-on-duo-stroke.vue"
+    },
+    "./x-com": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/x/x-com.vue"
+    },
+    "./x-com-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/x/x-com-contrast.vue"
+    },
+    "./x-com-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/x/x-com-duo-solid.vue"
+    },
+    "./x-com-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/x/x-com-duo-stroke.vue"
+    },
+    "./x-com-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/x/x-com-solid.vue"
+    },
+    "./youtube": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/y/youtube.vue"
+    },
+    "./youtube-contrast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/y/youtube-contrast.vue"
+    },
+    "./youtube-duo-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/y/youtube-duo-solid.vue"
+    },
+    "./youtube-duo-stroke": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/y/youtube-duo-stroke.vue"
+    },
+    "./youtube-solid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/y/youtube-solid.vue"
+    },
+    "./*": "./*"
+  },
+  "dependencies": {
+    "@iconify/css-vue": "^1.0.0"
+  },
+  "repository": "github:iconify/icons-vue#pikaicons"
+}

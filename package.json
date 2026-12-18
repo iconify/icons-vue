@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/lucide",
   "type": "module",
-  "version": "1.0.101",
+  "version": "1.0.102",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "ISC",
@@ -2981,6 +2981,10 @@
     "./egg": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/egg.vue"
+    },
+    "./egg-crack": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/egg-crack.vue"
     },
     "./egg-fried": {
       "types": "./types/dd0bq22g.d.ts",

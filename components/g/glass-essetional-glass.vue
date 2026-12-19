@@ -1,0 +1,25 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/m/m9p_b59_x.css';
+import '../../css/d/d997z_bqy.css';
+import '../../css/b/bdbgw7gym.css';
+import '../../css/n/nijgzgbpt.css';
+import '../../css/e/eu28e5bma.css';
+import '../../css/s/so94j4e8f.css';
+import '../../css/i/ivjvz2eii.css';
+import '../../css/n/n1mjunbsu.css';
+import '../../css/a/agk3l_g6b.css';
+import '../../css/j/jbyz9qbvd.css';
+import '../../css/b/b9cwigqvq.css';
+import '../../css/n/npmmbhbnn.css';
+import '../../css/f/f-c80ro0i.css';
+import '../../css/s/stui2mbih.css';
+import '../../css/j/jxtjktpbg.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="ft5dv1b6b"><defs><path id="SVG0Qeb0dmX" class="m9p_b59_x"/><path id="SVG1tfidGiO" class="d997z_bqy"/><path id="SVGyF9ZCckU" class="bdbgw7gym"/><path id="SVGOQRXEdET" class="nijgzgbpt"/><path id="SVG3nwaEbTq" class="eu28e5bma"/><mask id="SVGd261nEnc" width="32" height="32" x="-4" y="-4" maskUnits="userSpaceOnUse"><rect class="so94j4e8f"/><use href="#SVGOQRXEdET" class="ivjvz2eii"/><use href="#SVG3nwaEbTq" class="ivjvz2eii"/></mask><mask id="SVGLduAHbNr" width="32" height="32" x="-4" y="-4" maskUnits="userSpaceOnUse"><use href="#SVGOQRXEdET" class="n1mjunbsu"/></mask><mask id="SVGCrUWHete" width="32" height="32" x="-4" y="-4" maskUnits="userSpaceOnUse"><use href="#SVG3nwaEbTq" class="n1mjunbsu"/></mask><linearGradient id="SVGuYzKAJST" x1="0" x2="0" y1="0" y2="1"><stop class="agk3l_g6b"/><stop offset="1" class="jbyz9qbvd"/></linearGradient><linearGradient id="SVGd5aRCbNH" x1="0" x2="0" y1="0" y2="1"><stop class="b9cwigqvq"/><stop offset="1" class="npmmbhbnn"/></linearGradient><linearGradient id="SVGyLy6vdEJ" x1="0" x2="0" y1="0" y2=".6"><stop class="f-c80ro0i"/><stop offset="1" class="stui2mbih"/></linearGradient><filter id="SVGkOMikdOx" width="32" height="32" x="-4" y="-4" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="1.6"/></filter></defs><g mask="url(#SVGd261nEnc)"><use fill="url(#SVGuYzKAJST)" href="#SVG0Qeb0dmX"/></g><g mask="url(#SVGd261nEnc)"><use fill="url(#SVGuYzKAJST)" href="#SVG1tfidGiO"/></g><g mask="url(#SVGd261nEnc)"><use fill="url(#SVGuYzKAJST)" href="#SVGyF9ZCckU"/></g><g fill="url(#SVGuYzKAJST)" filter="url(#SVGkOMikdOx)" mask="url(#SVGLduAHbNr)"><use href="#SVG0Qeb0dmX"/><use href="#SVG1tfidGiO"/><use href="#SVGyF9ZCckU"/></g><use fill="url(#SVGd5aRCbNH)" href="#SVGOQRXEdET"/><g mask="url(#SVGLduAHbNr)"><use stroke="url(#SVGyLy6vdEJ)" href="#SVGOQRXEdET" class="jxtjktpbg"/></g><g fill="url(#SVGuYzKAJST)" filter="url(#SVGkOMikdOx)" mask="url(#SVGCrUWHete)"><use href="#SVG0Qeb0dmX"/><use href="#SVG1tfidGiO"/><use href="#SVGyF9ZCckU"/></g><use fill="url(#SVGd5aRCbNH)" href="#SVG3nwaEbTq"/><g mask="url(#SVGCrUWHete)"><use stroke="url(#SVGyLy6vdEJ)" href="#SVG3nwaEbTq" class="jxtjktpbg"/></g></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="fmicon-color:glass-essetional-glass" /></template>

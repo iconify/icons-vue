@@ -1,0 +1,22 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/a/agk3l_g6b.css';
+import '../../css/j/jbyz9qbvd.css';
+import '../../css/b/b9cwigqvq.css';
+import '../../css/n/npmmbhbnn.css';
+import '../../css/f/f-c80ro0i.css';
+import '../../css/s/stui2mbih.css';
+import '../../css/l/lyzw7aczq.css';
+import '../../css/u/ubkgqvcuv.css';
+import '../../css/s/so94j4e8f.css';
+import '../../css/i/ivjvz2eii.css';
+import '../../css/n/n1mjunbsu.css';
+import '../../css/j/jxtjktpbg.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="ft5dv1b6b"><defs><linearGradient id="SVGuYzKAJST" x1="0" x2="0" y1="0" y2="1"><stop class="agk3l_g6b"/><stop offset="1" class="jbyz9qbvd"/></linearGradient><linearGradient id="SVGd5aRCbNH" x1="0" x2="0" y1="0" y2="1"><stop class="b9cwigqvq"/><stop offset="1" class="npmmbhbnn"/></linearGradient><linearGradient id="SVGyLy6vdEJ" x1="0" x2="0" y1="0" y2=".6"><stop class="f-c80ro0i"/><stop offset="1" class="stui2mbih"/></linearGradient><path id="SVGN2Kcbd5p" class="lyzw7aczq"/><path id="SVGkqnSKcaG" class="ubkgqvcuv"/><mask id="SVGpf3JZcGX" width="32" height="32" x="-4" y="-4" maskUnits="userSpaceOnUse"><rect class="so94j4e8f"/><use href="#SVGkqnSKcaG" class="ivjvz2eii"/></mask><mask id="SVGszcqb5qe" width="32" height="32" x="-4" y="-4" maskUnits="userSpaceOnUse"><use href="#SVGkqnSKcaG" class="n1mjunbsu"/></mask><filter id="SVGkOMikdOx" width="32" height="32" x="-4" y="-4" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="1.6"/></filter></defs><g mask="url(#SVGpf3JZcGX)"><use fill="url(#SVGuYzKAJST)" href="#SVGN2Kcbd5p"/></g><g filter="url(#SVGkOMikdOx)" mask="url(#SVGszcqb5qe)"><use fill="url(#SVGuYzKAJST)" href="#SVGN2Kcbd5p"/></g><use fill="url(#SVGd5aRCbNH)" href="#SVGkqnSKcaG"/><g mask="url(#SVGszcqb5qe)"><use stroke="url(#SVGyLy6vdEJ)" href="#SVGkqnSKcaG" class="jxtjktpbg"/></g></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="fmicon-color:cloud-plus-glass" /></template>

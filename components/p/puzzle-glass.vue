@@ -1,0 +1,17 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/b/b9cwigqvq.css';
+import '../../css/n/npmmbhbnn.css';
+import '../../css/f/f-c80ro0i.css';
+import '../../css/s/stui2mbih.css';
+import '../../css/m/msg4fhx8t.css';
+import '../../css/n/n1mjunbsu.css';
+import '../../css/j/jxtjktpbg.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="ft5dv1b6b"><defs><linearGradient id="SVGd5aRCbNH" x1="0" x2="0" y1="0" y2="1"><stop class="b9cwigqvq"/><stop offset="1" class="npmmbhbnn"/></linearGradient><linearGradient id="SVGyLy6vdEJ" x1="0" x2="0" y1="0" y2=".6"><stop class="f-c80ro0i"/><stop offset="1" class="stui2mbih"/></linearGradient><path id="SVGZr45OebZ" class="msg4fhx8t"/><mask id="SVG682XeGjz" width="32" height="32" x="-4" y="-4" maskUnits="userSpaceOnUse"><use href="#SVGZr45OebZ" class="n1mjunbsu"/></mask></defs><use fill="url(#SVGd5aRCbNH)" href="#SVGZr45OebZ"/><g mask="url(#SVG682XeGjz)"><use stroke="url(#SVGyLy6vdEJ)" href="#SVGZr45OebZ" class="jxtjktpbg"/></g></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="fmicon-color:puzzle-glass" /></template>

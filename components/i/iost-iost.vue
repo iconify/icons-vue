@@ -1,0 +1,20 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/h/h_qbdmboj.css';
+import '../../css/l/ly2tozxwq.css';
+import '../../css/v/vc--wpv5i.css';
+import '../../css/d/dqkpc7bft.css';
+import '../../css/f/f-c80ro0i.css';
+import '../../css/s/stui2mbih.css';
+import '../../css/b/b6f3pkkga.css';
+import '../../css/t/tg3r4msdq.css';
+import '../../css/x/xh27rvihv.css';
+import '../../css/r/r7j9bcbay.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="ft5dv1b6b"><defs><linearGradient id="SVGcUMj2YNN" x1="0" x2="0" y1="0" y2="1"><stop class="h_qbdmboj"/><stop offset="1" class="ly2tozxwq"/></linearGradient><linearGradient id="SVGWuW6Be1w" x1="0" x2="0" y1="0" y2="1"><stop class="vc--wpv5i"/><stop offset="1" class="dqkpc7bft"/></linearGradient><linearGradient id="SVGVEkIfdet" x1="0" x2="0" y1="0" y2=".55"><stop class="f-c80ro0i"/><stop offset="1" class="stui2mbih"/></linearGradient><path id="SVGBHyKZdqO" class="b6f3pkkga"/><path id="SVGl31RxbBS" class="tg3r4msdq"/><clipPath id="SVGz7DOUbOd"><use href="#SVGBHyKZdqO"/></clipPath></defs><g class="fmi-body"><use href="#SVGBHyKZdqO" transform="translate(0 .9)" class="xh27rvihv"/><use fill="url(#SVGcUMj2YNN)" href="#SVGBHyKZdqO"/><g clip-path="url(#SVGz7DOUbOd)"><use stroke="url(#SVGVEkIfdet)" href="#SVGBHyKZdqO" class="r7j9bcbay"/></g></g><use fill="url(#SVGWuW6Be1w)" class="fmi-detail" href="#SVGl31RxbBS"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="fmicon-color:iost-iost" /></template>

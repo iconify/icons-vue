@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/thesvg",
   "type": "module",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "homepage": "https://icon-sets.iconify.design/thesvg/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -6197,6 +6197,10 @@
     "./ideogram": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/ideogram.vue"
+    },
+    "./ideogram-legacy": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/ideogram-legacy.vue"
     },
     "./ieee": {
       "types": "./types/dd0bq22g.d.ts",

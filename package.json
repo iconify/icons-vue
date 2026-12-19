@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/devicon-plain",
   "type": "module",
-  "version": "1.0.47",
+  "version": "1.0.48",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -153,6 +153,14 @@
     "./apify-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/apify-wordmark.vue"
+    },
+    "./apiplatform": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/apiplatform.vue"
+    },
+    "./apiplatform-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/apiplatform-wordmark.vue"
     },
     "./apl": {
       "types": "./types/dd0bq22g.d.ts",
@@ -450,6 +458,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chrome-wordmark.vue"
     },
+    "./cilium": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cilium.vue"
+    },
+    "./cilium-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cilium-wordmark.vue"
+    },
     "./circle": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/circle.vue"
@@ -569,6 +585,10 @@
     "./consul-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/consul-wordmark.vue"
+    },
+    "./containerd-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/containerd-wordmark.vue"
     },
     "./cordova": {
       "types": "./types/dd0bq22g.d.ts",
@@ -905,6 +925,10 @@
     "./eslint-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/eslint-wordmark.vue"
+    },
+    "./etcd-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/etcd-wordmark.vue"
     },
     "./facebook": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1774,6 +1798,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/laraveljetstream-wordmark.vue"
     },
+    "./leaflet": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/leaflet.vue"
+    },
+    "./leaflet-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/leaflet-wordmark.vue"
+    },
     "./lean4-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/lean4-wordmark.vue"
@@ -1809,6 +1841,14 @@
     "./linkedin-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/linkedin-wordmark.vue"
+    },
+    "./linkerd": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/linkerd.vue"
+    },
+    "./linkerd-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/linkerd-wordmark.vue"
     },
     "./linux": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1881,6 +1921,14 @@
     "./magento-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/magento-wordmark.vue"
+    },
+    "./mastodon": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mastodon.vue"
+    },
+    "./mastodon-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mastodon-wordmark.vue"
     },
     "./materializecss": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2565,6 +2613,10 @@
     "./processwire-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/processwire-wordmark.vue"
+    },
+    "./projectidx": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/projectidx.vue"
     },
     "./prolog": {
       "types": "./types/dd0bq22g.d.ts",

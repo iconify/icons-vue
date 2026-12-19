@@ -1,0 +1,627 @@
+{
+  "name": "@iconify-vue/siunta",
+  "type": "module",
+  "version": "1.0.0",
+  "homepage": "https://icon-sets.iconify.design/siunta/",
+  "bugs": "https://github.com/iconify/icons-vue/issues",
+  "license": "MIT",
+  "exports": {
+    "./bag": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bag.vue"
+    },
+    "./bag-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bag-check.vue"
+    },
+    "./bag-clock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bag-clock.vue"
+    },
+    "./bag-euro": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bag-euro.vue"
+    },
+    "./bag-heart": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bag-heart.vue"
+    },
+    "./bag-minus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bag-minus.vue"
+    },
+    "./bag-percent": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bag-percent.vue"
+    },
+    "./bag-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bag-plus.vue"
+    },
+    "./bag-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bag-x.vue"
+    },
+    "./bank-transfer": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bank-transfer.vue"
+    },
+    "./box-open": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/box-open.vue"
+    },
+    "./boxes": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/boxes.vue"
+    },
+    "./buyer-protection": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/buyer-protection.vue"
+    },
+    "./card": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/card.vue"
+    },
+    "./card-alert": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/card-alert.vue"
+    },
+    "./card-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/card-check.vue"
+    },
+    "./card-clock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/card-clock.vue"
+    },
+    "./card-lock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/card-lock.vue"
+    },
+    "./card-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/card-plus.vue"
+    },
+    "./card-refresh": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/card-refresh.vue"
+    },
+    "./card-return": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/card-return.vue"
+    },
+    "./card-terminal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/card-terminal.vue"
+    },
+    "./card-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/card-x.vue"
+    },
+    "./cargo-bike": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cargo-bike.vue"
+    },
+    "./cart": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cart.vue"
+    },
+    "./cart-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cart-check.vue"
+    },
+    "./cart-heart": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cart-heart.vue"
+    },
+    "./cart-minus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cart-minus.vue"
+    },
+    "./cart-percent": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cart-percent.vue"
+    },
+    "./cart-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cart-plus.vue"
+    },
+    "./cart-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cart-x.vue"
+    },
+    "./cash-on-delivery": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cash-on-delivery.vue"
+    },
+    "./cold-chain": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cold-chain.vue"
+    },
+    "./compare": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/compare.vue"
+    },
+    "./compartment-l": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/compartment-l.vue"
+    },
+    "./compartment-m": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/compartment-m.vue"
+    },
+    "./compartment-s": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/compartment-s.vue"
+    },
+    "./contactless": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/contactless.vue"
+    },
+    "./coupon": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/coupon.vue"
+    },
+    "./coupon-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/coupon-check.vue"
+    },
+    "./coupon-euro": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/coupon-euro.vue"
+    },
+    "./coupon-heart": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/coupon-heart.vue"
+    },
+    "./coupon-percent": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/coupon-percent.vue"
+    },
+    "./courier": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/courier.vue"
+    },
+    "./delivery-24h": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/delivery-24h.vue"
+    },
+    "./delivery-date": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/delivery-date.vue"
+    },
+    "./delivery-home": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/delivery-home.vue"
+    },
+    "./delivery-office": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/delivery-office.vue"
+    },
+    "./dimensions": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dimensions.vue"
+    },
+    "./easy-returns": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/easy-returns.vue"
+    },
+    "./eco-packaging": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eco-packaging.vue"
+    },
+    "./filters": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/filters.vue"
+    },
+    "./fragile": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/fragile.vue"
+    },
+    "./gift-card": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gift-card.vue"
+    },
+    "./gift-wrap": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gift-wrap.vue"
+    },
+    "./installments": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/installments.vue"
+    },
+    "./keep-dry": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/keep-dry.vue"
+    },
+    "./loyalty": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/loyalty.vue"
+    },
+    "./mobile-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mobile-check.vue"
+    },
+    "./mobile-down": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mobile-down.vue"
+    },
+    "./mobile-euro": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mobile-euro.vue"
+    },
+    "./mobile-heart": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mobile-heart.vue"
+    },
+    "./mobile-lock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mobile-lock.vue"
+    },
+    "./mobile-store": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mobile-store.vue"
+    },
+    "./mobile-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mobile-x.vue"
+    },
+    "./money-back": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/money-back.vue"
+    },
+    "./online-store": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/online-store.vue"
+    },
+    "./order-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/order-check.vue"
+    },
+    "./order-list": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/order-list.vue"
+    },
+    "./package": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package.vue"
+    },
+    "./package-alert": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-alert.vue"
+    },
+    "./package-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-check.vue"
+    },
+    "./package-clock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-clock.vue"
+    },
+    "./package-euro": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-euro.vue"
+    },
+    "./package-heart": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-heart.vue"
+    },
+    "./package-lock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-lock.vue"
+    },
+    "./package-minus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-minus.vue"
+    },
+    "./package-pin": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-pin.vue"
+    },
+    "./package-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-plus.vue"
+    },
+    "./package-refresh": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-refresh.vue"
+    },
+    "./package-return": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-return.vue"
+    },
+    "./package-search": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-search.vue"
+    },
+    "./package-send": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-send.vue"
+    },
+    "./package-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/package-x.vue"
+    },
+    "./packing-tape": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/packing-tape.vue"
+    },
+    "./pallet": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pallet.vue"
+    },
+    "./parcel-locker": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/parcel-locker.vue"
+    },
+    "./parcel-locker-alert": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/parcel-locker-alert.vue"
+    },
+    "./parcel-locker-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/parcel-locker-check.vue"
+    },
+    "./parcel-locker-clock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/parcel-locker-clock.vue"
+    },
+    "./parcel-locker-down": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/parcel-locker-down.vue"
+    },
+    "./parcel-locker-euro": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/parcel-locker-euro.vue"
+    },
+    "./parcel-locker-lock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/parcel-locker-lock.vue"
+    },
+    "./parcel-locker-open": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/parcel-locker-open.vue"
+    },
+    "./parcel-locker-pin": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/parcel-locker-pin.vue"
+    },
+    "./parcel-locker-search": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/parcel-locker-search.vue"
+    },
+    "./parcel-locker-up": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/parcel-locker-up.vue"
+    },
+    "./parcel-locker-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/parcel-locker-x.vue"
+    },
+    "./pickup-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pickup-check.vue"
+    },
+    "./pickup-clock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pickup-clock.vue"
+    },
+    "./pickup-code": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pickup-code.vue"
+    },
+    "./pickup-code-mobile": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pickup-code-mobile.vue"
+    },
+    "./pickup-heart": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pickup-heart.vue"
+    },
+    "./pickup-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pickup-plus.vue"
+    },
+    "./pickup-point": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pickup-point.vue"
+    },
+    "./pickup-store": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pickup-store.vue"
+    },
+    "./pickup-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pickup-x.vue"
+    },
+    "./plane-delivery": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plane-delivery.vue"
+    },
+    "./price-tag": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/price-tag.vue"
+    },
+    "./price-tag-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/price-tag-check.vue"
+    },
+    "./price-tag-euro": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/price-tag-euro.vue"
+    },
+    "./price-tag-percent": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/price-tag-percent.vue"
+    },
+    "./price-tag-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/price-tag-plus.vue"
+    },
+    "./printer-label": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/printer-label.vue"
+    },
+    "./proof-of-delivery": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/proof-of-delivery.vue"
+    },
+    "./receipt": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/receipt.vue"
+    },
+    "./receipt-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/receipt-check.vue"
+    },
+    "./receipt-euro": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/receipt-euro.vue"
+    },
+    "./receipt-percent": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/receipt-percent.vue"
+    },
+    "./receipt-return": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/receipt-return.vue"
+    },
+    "./receipt-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/receipt-x.vue"
+    },
+    "./restock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/restock.vue"
+    },
+    "./return-label": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/return-label.vue"
+    },
+    "./return-policy": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/return-policy.vue"
+    },
+    "./review": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/review.vue"
+    },
+    "./scan-barcode": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/scan-barcode.vue"
+    },
+    "./scan-package": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/scan-package.vue"
+    },
+    "./scan-qr": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/scan-qr.vue"
+    },
+    "./secure-checkout": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/secure-checkout.vue"
+    },
+    "./ship-delivery": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/ship-delivery.vue"
+    },
+    "./shipping-label": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shipping-label.vue"
+    },
+    "./size-guide": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/size-guide.vue"
+    },
+    "./split-payment": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/split-payment.vue"
+    },
+    "./store": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/store.vue"
+    },
+    "./support": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/support.vue"
+    },
+    "./this-side-up": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/this-side-up.vue"
+    },
+    "./tracking": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tracking.vue"
+    },
+    "./tracking-steps": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tracking-steps.vue"
+    },
+    "./truck": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/truck.vue"
+    },
+    "./truck-alert": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/truck-alert.vue"
+    },
+    "./truck-check": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/truck-check.vue"
+    },
+    "./truck-clock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/truck-clock.vue"
+    },
+    "./truck-fast": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/truck-fast.vue"
+    },
+    "./truck-heart": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/truck-heart.vue"
+    },
+    "./truck-lock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/truck-lock.vue"
+    },
+    "./truck-percent": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/truck-percent.vue"
+    },
+    "./truck-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/truck-plus.vue"
+    },
+    "./truck-return": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/truck-return.vue"
+    },
+    "./truck-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/truck-x.vue"
+    },
+    "./wallet": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wallet.vue"
+    },
+    "./warehouse": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/warehouse.vue"
+    },
+    "./weight": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/weight.vue"
+    },
+    "./wishlist": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wishlist.vue"
+    },
+    "./*": "./*"
+  },
+  "dependencies": {
+    "@iconify/css-vue": "^1.0.0"
+  },
+  "repository": "github:iconify/icons-vue#siunta"
+}

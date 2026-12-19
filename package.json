@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/thesvg-color",
   "type": "module",
-  "version": "1.0.39",
+  "version": "1.0.40",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -8614,9 +8614,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/icq.vue"
     },
-    "./ideogram": {
+    "./ideogram-dark": {
       "types": "./types/dd0bq22g.d.ts",
-      "default": "./components/i/ideogram.vue"
+      "default": "./components/i/ideogram-dark.vue"
+    },
+    "./ideogram-legacy": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/ideogram-legacy.vue"
+    },
+    "./ideogram-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/ideogram-light.vue"
     },
     "./idira": {
       "types": "./types/dd0bq22g.d.ts",
@@ -18210,6 +18218,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sure.vue"
     },
+    "./surething-dark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/surething-dark.vue"
+    },
+    "./surething-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/surething-light.vue"
+    },
     "./surfshark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/surfshark.vue"
@@ -21166,6 +21182,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/x/xbox.vue"
     },
+    "./xcircle-dark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/x/xcircle-dark.vue"
+    },
+    "./xcircle-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/x/xcircle-light.vue"
+    },
     "./xcode": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/x/xcode.vue"
@@ -21717,6 +21741,10 @@
     "./glincker-light": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/glincker-light.vue"
+    },
+    "./ideogram": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/ideogram.vue"
     },
     "./mastra": {
       "types": "./types/dd0bq22g.d.ts",

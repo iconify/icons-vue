@@ -1,0 +1,17 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/h/hntgybcog.css';
+import '../../css/k/kihr2vy3n.css';
+import '../../css/t/tlcz55b3c.css';
+import '../../css/d/d7vjh9b2h.css';
+import '../../css/f/f5sd4ebsq.css';
+import '../../css/q/qqg4_qb_h.css';
+import '../../css/v/vdcnohbxs.css';
+import '../../css/f/fq65xjtvo.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="kihr2vy3n"/><path class="tlcz55b3c"/><path class="d7vjh9b2h"/><path class="f5sd4ebsq"/><path class="qqg4_qb_h"/><path class="vdcnohbxs"/><path class="fq65xjtvo"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="fmicon:global-edit" /></template>

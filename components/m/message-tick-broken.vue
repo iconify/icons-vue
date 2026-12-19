@@ -1,0 +1,14 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/h/hntgybcog.css';
+import '../../css/e/e13nu0vvi.css';
+import '../../css/l/lacmed98p.css';
+import '../../css/p/pii-icboy.css';
+import '../../css/f/flwcoaciz.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="e13nu0vvi"/><path class="lacmed98p"/><path class="pii-icboy"/><path class="flwcoaciz"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="fmicon:message-tick-broken" /></template>

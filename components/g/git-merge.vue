@@ -1,0 +1,15 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/h/hntgybcog.css';
+import '../../css/i/ipzejuxrp.css';
+import '../../css/k/k7zt25_qs.css';
+import '../../css/v/vgem8xb2j.css';
+import '../../css/q/qd5uemblr.css';
+import '../../css/l/l6os_-gwt.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="ipzejuxrp"/><path class="k7zt25_qs"/><path class="vgem8xb2j"/><path class="qd5uemblr"/><path class="l6os_-gwt"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="fmicon:git-merge" /></template>

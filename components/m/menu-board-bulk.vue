@@ -1,0 +1,16 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/c/cuyn6tgcc.css';
+import '../../css/w/wzlpbdc_v.css';
+import '../../css/k/kw5ig5lnj.css';
+import '../../css/p/plj7g7b8x.css';
+import '../../css/t/ts_rhon9c.css';
+import '../../css/d/djv8w3ydt.css';
+import '../../css/e/exsaw9t1f.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="cuyn6tgcc"><path class="wzlpbdc_v"/><path class="kw5ig5lnj"/><path class="plj7g7b8x"/><path class="ts_rhon9c"/><path class="djv8w3ydt"/><path class="exsaw9t1f"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="fmicon:menu-board-bulk" /></template>

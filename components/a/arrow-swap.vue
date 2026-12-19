@@ -1,0 +1,14 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/j/j7fmnlb4r.css';
+import '../../css/x/x49616e_a.css';
+import '../../css/d/d56_z8o7w.css';
+import '../../css/d/d8vkvfvxh.css';
+import '../../css/a/arc26sp0g.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="j7fmnlb4r"><path class="x49616e_a"/><path class="d56_z8o7w"/><path class="d8vkvfvxh"/><path class="arc26sp0g"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="fmicon:arrow-swap" /></template>

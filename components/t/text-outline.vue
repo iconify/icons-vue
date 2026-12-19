@@ -1,0 +1,13 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+import '../../css/c/cuyn6tgcc.css';
+import '../../css/g/g1fas6buw.css';
+import '../../css/s/sebl4537t.css';
+import '../../css/p/p2tt85bvj.css';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="cuyn6tgcc"><path class="g1fas6buw"/><path class="sebl4537t"/><path class="p2tt85bvj"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="fmicon:text-outline" /></template>

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/kubai-duotone",
   "type": "module",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "homepage": "https://icon-sets.iconify.design/kubai-duotone/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -21,6 +21,10 @@
     "./activity": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/activity.vue"
+    },
+    "./adult-content": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/adult-content.vue"
     },
     "./air-conditioner": {
       "types": "./types/dd0bq22g.d.ts",
@@ -694,9 +698,21 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud.vue"
     },
+    "./cloud-alert": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-alert.vue"
+    },
+    "./cloud-backup": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-backup.vue"
+    },
     "./cloud-check": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud-check.vue"
+    },
+    "./cloud-cog": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-cog.vue"
     },
     "./cloud-download": {
       "types": "./types/dd0bq22g.d.ts",
@@ -710,9 +726,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud-lightning.vue"
     },
+    "./cloud-lock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-lock.vue"
+    },
     "./cloud-moon": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud-moon.vue"
+    },
+    "./cloud-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-off.vue"
     },
     "./cloud-rain": {
       "types": "./types/dd0bq22g.d.ts",
@@ -730,9 +754,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud-sun-rain.vue"
     },
+    "./cloud-sync": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-sync.vue"
+    },
     "./cloud-upload": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud-upload.vue"
+    },
+    "./cloud-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-x.vue"
     },
     "./clover": {
       "types": "./types/dd0bq22g.d.ts",

@@ -1,14 +1,13 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/v/vd48b6b9j.css';
-import '../../css/l/llzh89b2x.css';
-import '../../css/w/wus91yb_f.css';
-import '../../css/b/b05jt-2ie.css';
+import '../../css/a/amm061bhl.css';
+import '../../css/y/y7i0kwb0e.css';
+import '../../css/l/lao6lmbmi.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="vd48b6b9j"/><path class="llzh89b2x"/><path class="wus91yb_f"/><path class="b05jt-2ie"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="amm061bhl"/><path class="y7i0kwb0e"/><path class="lao6lmbmi"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="lucide-extended:salad-duotone" /></template>

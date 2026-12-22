@@ -1,10 +1,10 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/f/f6ifidekg.css';
+import '../../css/n/n7_9y7bxt.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="f6ifidekg"/>`;
+const content = `<path clip-rule="evenodd" class="n7_9y7bxt"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="lucide-extended:nut-filled" /></template>

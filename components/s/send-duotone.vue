@@ -1,13 +1,12 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/e/e3s5wzb5x.css';
-import '../../css/o/o9eo1e7xa.css';
-import '../../css/v/v-0f67bvu.css';
+import '../../css/v/vctqz91yr.css';
+import '../../css/d/ds_v34bsw.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="e3s5wzb5x"/><path class="o9eo1e7xa"/><path class="v-0f67bvu"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="vctqz91yr"/><path class="ds_v34bsw"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="lucide-extended:send-duotone" /></template>

@@ -1,11 +1,11 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/e/ehaaoiotd.css';
-import '../../css/z/zf2tkskut.css';
+import '../../css/n/n1mt82g7c.css';
+import '../../css/g/gcar1gbie.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="ehaaoiotd"/><path class="zf2tkskut"/>`;
+const content = `<path clip-rule="evenodd" class="n1mt82g7c"/><path class="gcar1gbie"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="lucide-extended:pen-tool-filled" /></template>

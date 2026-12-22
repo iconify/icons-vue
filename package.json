@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/kubai-line",
   "type": "module",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "homepage": "https://icon-sets.iconify.design/kubai-line/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -25,6 +25,10 @@
     "./ad": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/ad.vue"
+    },
+    "./adult-content": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/adult-content.vue"
     },
     "./air-conditioner": {
       "types": "./types/dd0bq22g.d.ts",
@@ -726,6 +730,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/broom-sparkles.vue"
     },
+    "./brush": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/brush.vue"
+    },
     "./brush-cleaning": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/brush-cleaning.vue"
@@ -1346,6 +1354,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud.vue"
     },
+    "./cloud-alert": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-alert.vue"
+    },
     "./cloud-backup": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud-backup.vue"
@@ -1353,6 +1365,10 @@
     "./cloud-check": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud-check.vue"
+    },
+    "./cloud-cog": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-cog.vue"
     },
     "./cloud-download": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1378,6 +1394,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud-lightning-rain.vue"
     },
+    "./cloud-lock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-lock.vue"
+    },
     "./cloud-moon": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud-moon.vue"
@@ -1385,6 +1405,10 @@
     "./cloud-moon-rain": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud-moon-rain.vue"
+    },
+    "./cloud-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-off.vue"
     },
     "./cloud-rain": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1414,9 +1438,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud-sun-rain.vue"
     },
+    "./cloud-sync": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-sync.vue"
+    },
     "./cloud-upload": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud-upload.vue"
+    },
+    "./cloud-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-x.vue"
     },
     "./clouds": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1473,6 +1505,10 @@
     "./compass": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/compass.vue"
+    },
+    "./compass-3": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/compass-3.vue"
     },
     "./compass-drawing": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4022,6 +4058,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/plus.vue"
     },
+    "./plus-small": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plus-small.vue"
+    },
     "./plus-square": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/plus-square.vue"
@@ -4382,6 +4422,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/search.vue"
     },
+    "./search-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/search-ai.vue"
+    },
     "./search-check": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/search-check.vue"
@@ -4449,6 +4493,10 @@
     "./settings": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/settings.vue"
+    },
+    "./settings-hexagon": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/settings-hexagon.vue"
     },
     "./shapes": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5789,6 +5837,10 @@
     "./x-ray": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/x/x-ray.vue"
+    },
+    "./x-small": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/x/x-small.vue"
     },
     "./zap": {
       "types": "./types/dd0bq22g.d.ts",

@@ -2,11 +2,11 @@
 import { Icon } from '@iconify/css-vue';
 import '../../css/y/y9tr6bcfx.css';
 import '../../css/p/p5d-0pbnv.css';
-import '../../css/r/rz4dtwbab.css';
+import '../../css/g/gn0q0tbqm.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="y9tr6bcfx"><path class="p5d-0pbnv"/><path transform="matrix(.5 0 0 .5 6 6)" class="rz4dtwbab"/></g>`;
+const content = `<g class="y9tr6bcfx"><path class="p5d-0pbnv"/><path transform="matrix(.5 0 0 .5 6 6)" class="gn0q0tbqm"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="kubai-line:square-arrow-left" /></template>

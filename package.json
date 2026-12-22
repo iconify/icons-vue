@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/tabler",
   "type": "module",
-  "version": "1.0.34",
+  "version": "1.0.35",
   "homepage": "https://icon-sets.iconify.design/tabler/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -5382,6 +5382,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/brush-off.vue"
     },
+    "./brush-paint": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/brush-paint.vue"
+    },
     "./bubble": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bubble.vue"
@@ -9453,6 +9457,10 @@
     "./credit-card-refund": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/credit-card-refund.vue"
+    },
+    "./creditcard-numbers": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/creditcard-numbers.vue"
     },
     "./credits": {
       "types": "./types/dd0bq22g.d.ts",
@@ -16806,9 +16814,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/loader-4.vue"
     },
+    "./loader-dense": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/loader-dense.vue"
+    },
     "./loader-quarter": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/loader-quarter.vue"
+    },
+    "./loader-slow": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/loader-slow.vue"
     },
     "./location": {
       "types": "./types/dd0bq22g.d.ts",
@@ -18858,6 +18874,22 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/moon-filled.vue"
     },
+    "./moon-first-quarter": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/moon-first-quarter.vue"
+    },
+    "./moon-full": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/moon-full.vue"
+    },
+    "./moon-last-quarter": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/moon-last-quarter.vue"
+    },
+    "./moon-new": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/moon-new.vue"
+    },
     "./moon-off": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/moon-off.vue"
@@ -18865,6 +18897,22 @@
     "./moon-stars": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/moon-stars.vue"
+    },
+    "./moon-waning-crescent": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/moon-waning-crescent.vue"
+    },
+    "./moon-waning-gibbous": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/moon-waning-gibbous.vue"
+    },
+    "./moon-waxing-crescent": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/moon-waxing-crescent.vue"
+    },
+    "./moon-waxing-gibbous": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/moon-waxing-gibbous.vue"
     },
     "./moped": {
       "types": "./types/dd0bq22g.d.ts",
@@ -20485,6 +20533,10 @@
     "./perfume": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/perfume.vue"
+    },
+    "./person-mind-body": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/person-mind-body.vue"
     },
     "./perspective": {
       "types": "./types/dd0bq22g.d.ts",
@@ -25238,6 +25290,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/star-off.vue"
     },
+    "./starburst": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/starburst.vue"
+    },
     "./stars": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/stars.vue"
@@ -26617,6 +26673,22 @@
     "./trash-x-filled": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/trash-x-filled.vue"
+    },
+    "./tray-arrow-down": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tray-arrow-down.vue"
+    },
+    "./tray-arrow-up": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tray-arrow-up.vue"
+    },
+    "./tray-empty": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tray-empty.vue"
+    },
+    "./tray-filled": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tray-filled.vue"
     },
     "./treadmill": {
       "types": "./types/dd0bq22g.d.ts",

@@ -1,13 +1,13 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/x/xn5eo9bqs.css';
-import '../../css/y/yen9g7bht.css';
-import '../../css/m/mlcd-5bnp.css';
+import '../../css/s/skqnwmbqq.css';
+import '../../css/a/asb_9jb9k.css';
 import '../../css/t/tekp_ab_r.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="xn5eo9bqs"><path class="yen9g7bht"/><path class="mlcd-5bnp"/><path class="tekp_ab_r"/></g>`;
+const content = `<g class="xn5eo9bqs"><path class="skqnwmbqq"/><path class="asb_9jb9k"/><path class="tekp_ab_r"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="matita:server" /></template>

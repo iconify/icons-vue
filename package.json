@@ -1,11 +1,19 @@
 {
   "name": "@iconify-vue/struq",
   "type": "module",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "homepage": "https://icon-sets.iconify.design/struq/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
   "exports": {
+    "./activity": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/activity.vue"
+    },
+    "./activity-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/activity-draw.vue"
+    },
     "./adjust": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/adjust.vue"
@@ -113,6 +121,14 @@
     "./bell-draw": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bell-draw.vue"
+    },
+    "./bell-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bell-off.vue"
+    },
+    "./bell-off-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bell-off-draw.vue"
     },
     "./blocked": {
       "types": "./types/dd0bq22g.d.ts",
@@ -234,6 +250,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chevron-up.vue"
     },
+    "./chevrons-left": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevrons-left.vue"
+    },
+    "./chevrons-right": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chevrons-right.vue"
+    },
     "./chevrons-up-down": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chevrons-up-down.vue"
@@ -277,6 +301,10 @@
     "./code": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/code.vue"
+    },
+    "./collapse": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/collapse.vue"
     },
     "./columns": {
       "types": "./types/dd0bq22g.d.ts",
@@ -322,6 +350,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/customer-draw.vue"
     },
+    "./dashboard": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dashboard.vue"
+    },
+    "./dashboard-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dashboard-draw.vue"
+    },
     "./database": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/database.vue"
@@ -337,6 +373,22 @@
     "./delete-draw": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/delete-draw.vue"
+    },
+    "./delivery": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/delivery.vue"
+    },
+    "./delivery-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/delivery-draw.vue"
+    },
+    "./density-comfortable": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/density-comfortable.vue"
+    },
+    "./density-compact": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/density-compact.vue"
     },
     "./device": {
       "types": "./types/dd0bq22g.d.ts",
@@ -361,6 +413,10 @@
     "./documents-draw": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/documents-draw.vue"
+    },
+    "./dollar": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/dollar.vue"
     },
     "./done": {
       "types": "./types/dd0bq22g.d.ts",
@@ -826,9 +882,21 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/minus.vue"
     },
+    "./mobile": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mobile.vue"
+    },
+    "./mobile-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mobile-draw.vue"
+    },
     "./more": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/more.vue"
+    },
+    "./more-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/more-vertical.vue"
     },
     "./move-vertical": {
       "types": "./types/dd0bq22g.d.ts",
@@ -894,6 +962,18 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/pause.vue"
     },
+    "./percent": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/percent.vue"
+    },
+    "./pie-chart": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pie-chart.vue"
+    },
+    "./pie-chart-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pie-chart-draw.vue"
+    },
     "./pin": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/pin.vue"
@@ -926,6 +1006,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/practice-draw.vue"
     },
+    "./printer": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/printer.vue"
+    },
+    "./printer-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/printer-draw.vue"
+    },
     "./quote": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/q/quote.vue"
@@ -941,6 +1029,30 @@
     "./receipt": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/receipt.vue"
+    },
+    "./redo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/redo.vue"
+    },
+    "./redo-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/redo-draw.vue"
+    },
+    "./refresh": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/refresh.vue"
+    },
+    "./refresh-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/refresh-draw.vue"
+    },
+    "./refund": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/refund.vue"
+    },
+    "./refund-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/refund-draw.vue"
     },
     "./remind": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1042,6 +1154,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/send-later-draw.vue"
     },
+    "./server": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/server.vue"
+    },
+    "./server-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/server-draw.vue"
+    },
     "./settings": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/settings.vue"
@@ -1134,6 +1254,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/snippets-draw.vue"
     },
+    "./sort": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sort.vue"
+    },
     "./sort-az": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sort-az.vue"
@@ -1194,6 +1318,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/stop-draw.vue"
     },
+    "./store": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/store.vue"
+    },
+    "./store-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/store-draw.vue"
+    },
     "./support": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/support.vue"
@@ -1226,6 +1358,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/template-draw.vue"
     },
+    "./terminal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/terminal.vue"
+    },
+    "./terminal-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/terminal-draw.vue"
+    },
     "./text": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/text.vue"
@@ -1253,6 +1393,14 @@
     "./theme-light-draw": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/theme-light-draw.vue"
+    },
+    "./thumbs-down": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/thumbs-down.vue"
+    },
+    "./thumbs-down-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/thumbs-down-draw.vue"
     },
     "./thumbs-up": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1294,6 +1442,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/trend.vue"
     },
+    "./trend-down": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/trend-down.vue"
+    },
+    "./trend-down-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/trend-down-draw.vue"
+    },
     "./trend-draw": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/trend-draw.vue"
@@ -1310,6 +1466,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/undo-draw.vue"
     },
+    "./unlock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/unlock.vue"
+    },
+    "./unlock-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/unlock-draw.vue"
+    },
     "./unpin": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/unpin.vue"
@@ -1325,6 +1489,14 @@
     "./upload-draw": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/upload-draw.vue"
+    },
+    "./upload-tray": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/upload-tray.vue"
+    },
+    "./upload-tray-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/upload-tray-draw.vue"
     },
     "./user": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1393,6 +1565,22 @@
     "./zap-draw": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/z/zap-draw.vue"
+    },
+    "./zoom-in": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/z/zoom-in.vue"
+    },
+    "./zoom-in-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/z/zoom-in-draw.vue"
+    },
+    "./zoom-out": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/z/zoom-out.vue"
+    },
+    "./zoom-out-draw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/z/zoom-out-draw.vue"
     },
     "./*": "./*"
   },

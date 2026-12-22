@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/vscode-icons",
   "type": "module",
-  "version": "1.0.83",
+  "version": "1.0.84",
   "homepage": "https://icon-sets.iconify.design/vscode-icons/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -121,6 +121,10 @@
     "./file-type-allure": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-allure.vue"
+    },
+    "./file-type-amplify": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-amplify.vue"
     },
     "./file-type-android": {
       "types": "./types/dd0bq22g.d.ts",
@@ -357,6 +361,10 @@
     "./file-type-binary": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-binary.vue"
+    },
+    "./file-type-binary-ninja": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-binary-ninja.vue"
     },
     "./file-type-biome": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2642,6 +2650,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-light-toon.vue"
     },
+    "./file-type-light-travis": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-light-travis.vue"
+    },
     "./file-type-light-tree": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-light-tree.vue"
@@ -3033,6 +3045,10 @@
     "./file-type-neon": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type-neon.vue"
+    },
+    "./file-type-nes": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-type-nes.vue"
     },
     "./file-type-nest-adapter-js": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5250,6 +5266,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-adonisjs-opened.vue"
     },
+    "./folder-type-agents": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-agents.vue"
+    },
+    "./folder-type-agents-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-agents-opened.vue"
+    },
     "./folder-type-alpine": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-alpine.vue"
@@ -5257,6 +5281,14 @@
     "./folder-type-alpine-opened": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-alpine-opened.vue"
+    },
+    "./folder-type-amplify": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-amplify.vue"
+    },
+    "./folder-type-amplify-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-amplify-opened.vue"
     },
     "./folder-type-android": {
       "types": "./types/dd0bq22g.d.ts",
@@ -6130,6 +6162,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-library-opened.vue"
     },
+    "./folder-type-light-agents": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-light-agents.vue"
+    },
+    "./folder-type-light-agents-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-light-agents-opened.vue"
+    },
     "./folder-type-light-alpine": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-light-alpine.vue"
@@ -6305,6 +6345,14 @@
     "./folder-type-light-tanstack-opened": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-type-light-tanstack-opened.vue"
+    },
+    "./folder-type-light-travis": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-light-travis.vue"
+    },
+    "./folder-type-light-travis-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-type-light-travis-opened.vue"
     },
     "./folder-type-light-viteplus": {
       "types": "./types/dd0bq22g.d.ts",

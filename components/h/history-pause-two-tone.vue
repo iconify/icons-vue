@@ -4,17 +4,12 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="bp9wqob4q"/><path class="hm0kntbkq"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="u8agf4ugk"/><path class="l3niyob5c"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:history-pause-two-tone" /></template>
 <style>
-.bp9wqob4q {
-  stroke-opacity: 0.4;
-  d: path("M12 22C6.4772 22 2 17.52 2 12C2 8.96 3.3577 6.23 5.5 4.4C5.6619 4.26 5.8284 4.13 5.999 4M3.0454 3L6.0617 3.86C6.3273 3.94 6.4811 4.21 6.4054 4.48L5.5451 7.49");
-}
-
-.hm0kntbkq {
-  d: path("M22 12C22 6.48 17.5228 2 12 2C11.6625 2 11.3289 2.02 11 2.05M12 6V12H17M17 16L17 22M21 16L21 22");
+.l3niyob5c {
+  d: path("M12 6V12H17M17 16V22M21 16V22");
 }
 
 .nrj6p8qat {
@@ -23,6 +18,11 @@ const content = `<g class="nrj6p8qat"><path class="bp9wqob4q"/><path class="hm0k
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.u8agf4ugk {
+  stroke-opacity: 0.4;
+  d: path("M2.2352 9.8437C2.0789 10.5518 2 11.2748 2 12C2 17.5228 6.4772 22 12 22M22 12C22 6.4772 17.5228 2 12 2C9.241 2 6.6046 3.1399 4.7147 5.1499M3.5572 2.315L4.0008 5.42C4.0398 5.6934 4.2931 5.8833 4.5665 5.8443L7.6715 5.4007");
 }
 
 </style>

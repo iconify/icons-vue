@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/qingicon",
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "homepage": "https://icon-sets.iconify.design/qingicon/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "Apache-2.0",
@@ -350,6 +350,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/album-arrow-up.vue"
     },
+    "./album-close": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/album-close.vue"
+    },
     "./album-disc": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/album-disc.vue"
@@ -677,6 +681,10 @@
     "./archive-bundle": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/archive-bundle.vue"
+    },
+    "./archive-close": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/archive-close.vue"
     },
     "./archive-line": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1882,6 +1890,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/box-arrow-up.vue"
     },
+    "./box-close": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/box-close.vue"
+    },
     "./box-line": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/box-line.vue"
@@ -1905,6 +1917,10 @@
     "./box-open-arrow-up": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/box-open-arrow-up.vue"
+    },
+    "./box-open-close": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/box-open-close.vue"
     },
     "./box-open-line": {
       "types": "./types/dd0bq22g.d.ts",
@@ -8569,6 +8585,10 @@
     "./inbox-arrow-up": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/inbox-arrow-up.vue"
+    },
+    "./inbox-close": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/inbox-close.vue"
     },
     "./inbox-line": {
       "types": "./types/dd0bq22g.d.ts",

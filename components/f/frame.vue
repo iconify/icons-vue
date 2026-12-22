@@ -1,10 +1,10 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/o/ohmdic58f.css';
+import '../../css/c/cjl44gbee.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="ohmdic58f"/>`;
+const content = `<path class="cjl44gbee"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="qingicon:frame" /></template>

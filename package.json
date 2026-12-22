@@ -1,11 +1,23 @@
 {
   "name": "@iconify-vue/selfhst",
   "type": "module",
-  "version": "1.0.43",
+  "version": "1.0.44",
   "homepage": "https://icon-sets.iconify.design/selfhst/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "CC-BY-4.0",
   "exports": {
+    "./1337x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/1/1337x.vue"
+    },
+    "./1337x-dark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/1/1337x-dark.vue"
+    },
+    "./1337x-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/1/1337x-light.vue"
+    },
     "./1panel": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/1/1panel.vue"
@@ -605,6 +617,18 @@
     "./alexandrie-light": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/alexandrie-light.vue"
+    },
+    "./algosec": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/algosec.vue"
+    },
+    "./algosec-dark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/algosec-dark.vue"
+    },
+    "./algosec-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/algosec-light.vue"
     },
     "./aliasvault": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2621,6 +2645,18 @@
     "./bludit-light": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bludit-light.vue"
+    },
+    "./bluecat-networks": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bluecat-networks.vue"
+    },
+    "./bluecat-networks-dark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bluecat-networks-dark.vue"
+    },
+    "./bluecat-networks-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bluecat-networks-light.vue"
     },
     "./bluesky": {
       "types": "./types/dd0bq22g.d.ts",
@@ -14114,6 +14150,18 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/lunasea-light.vue"
     },
+    "./lychee": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lychee.vue"
+    },
+    "./lychee-dark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lychee-dark.vue"
+    },
+    "./lychee-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lychee-light.vue"
+    },
     "./lyft": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/lyft.vue"
@@ -14853,6 +14901,18 @@
     "./medusa-light": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/medusa-light.vue"
+    },
+    "./meduzavpn": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/meduzavpn.vue"
+    },
+    "./meduzavpn-dark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/meduzavpn-dark.vue"
+    },
+    "./meduzavpn-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/meduzavpn-light.vue"
     },
     "./meelo": {
       "types": "./types/dd0bq22g.d.ts",
@@ -16406,6 +16466,18 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/mxroute-light.vue"
     },
+    "./myanonamouse": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/myanonamouse.vue"
+    },
+    "./myanonamouse-dark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/myanonamouse-dark.vue"
+    },
+    "./myanonamouse-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/myanonamouse-light.vue"
+    },
     "./mydrive": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/mydrive.vue"
@@ -17253,6 +17325,18 @@
     "./nezha-light": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/n/nezha-light.vue"
+    },
+    "./nference": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/nference.vue"
+    },
+    "./nference-dark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/nference-dark.vue"
+    },
+    "./nference-light": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/nference-light.vue"
     },
     "./nforwardauth": {
       "types": "./types/dd0bq22g.d.ts",

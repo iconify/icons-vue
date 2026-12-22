@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="ri5owy26v"/><path class="yg-_-mb8s"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="z3g98xbkk"/><path class="w9plr-dfi"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:chat-share-corner-duotone-sharp" /></template>
 <style>
@@ -12,18 +12,18 @@ const content = `<g class="ft5dv1b6b"><path class="ri5owy26v"/><path class="yg-_
   fill: none;
 }
 
-.ri5owy26v {
-  fill: currentColor;
-  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M21 9H9v8H7l-4 4V3h18Z");
-}
-
-.yg-_-mb8s {
+.w9plr-dfi {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M9 17H7l-4 4V3h18v6m-5 5h4v4m0-4l-6 6");
+  d: path("M11.784 17H7l-4 4V3h18v8m-4 4h4v4m0-4l-6 6");
+}
+
+.z3g98xbkk {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("M17 11a4 4 0 0 0-3.559 2.163L11.789 16l-.005.03V17H7l-4 4V3h18v8Z");
 }
 
 </style>

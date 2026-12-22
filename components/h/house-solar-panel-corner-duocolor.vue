@@ -4,12 +4,12 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="qb-3c8bsq"/><path class="ggg8arb0z"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="qb-3c8bsq"/><path class="gp601ybxl"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:house-solar-panel-corner-duocolor" /></template>
 <style>
-.ggg8arb0z {
-  d: path("M8 21H6a2 2 0 0 1-2-2v-8.092a2 2 0 0 1 .683-1.506l6-5.25a2 2 0 0 1 2.634 0L17.714 8");
+.gp601ybxl {
+  d: path("M9 21H6a2 2 0 0 1-2-2v-8.092c0-.577.249-1.126.683-1.506l6-5.25a2 2 0 0 1 2.634 0L18 8.248");
 }
 
 .nrj6p8qat {

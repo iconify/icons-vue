@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="onxvj9b_v"/><path class="p9ht8ub9z"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="onxvj9b_v"/><path class="gyzpa_b3d"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:window-check-corner-duotone-round" /></template>
 <style>
@@ -12,18 +12,18 @@ const content = `<g class="ft5dv1b6b"><path class="onxvj9b_v"/><path class="p9ht
   fill: none;
 }
 
-.onxvj9b_v {
-  fill: currentColor;
-  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M3 8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z");
-}
-
-.p9ht8ub9z {
+.gyzpa_b3d {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M3 8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4M8 20H7a4 4 0 0 1-4-4V8m0 0h18m-8 9l3 3l5-6");
+  d: path("M11.127 20H7a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v4M3 8h18m-6 10l2 2l4-4");
+}
+
+.onxvj9b_v {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("M3 8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z");
 }
 
 </style>

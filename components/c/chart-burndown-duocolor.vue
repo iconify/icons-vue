@@ -4,12 +4,12 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="nt-syvbnj"/><path class="m0_tsblfm"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="nt-syvbnj"/><path class="j44jvccuo"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:chart-burndown-duocolor" /></template>
 <style>
-.m0_tsblfm {
-  d: path("M7 7h4l3 5h2c.613 0 1.387.774 2 2l3 6");
+.j44jvccuo {
+  d: path("M7 7h2.868a2 2 0 0 1 1.715.971l1.834 3.058a2 2 0 0 0 1.715.971h.632a2 2 0 0 1 1.789 1.106L21 20");
 }
 
 .nrj6p8qat {

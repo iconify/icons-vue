@@ -4,20 +4,20 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="wg-b82bmf"/><path class="dpf0gdthc"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="wg-b82bmf"/><path class="rppz_dpaf"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:window-minus-corner-duotone" /></template>
 <style>
-.dpf0gdthc {
+.ft5dv1b6b {
+  fill: none;
+}
+
+.rppz_dpaf {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M3 8V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2M8 20H5a2 2 0 0 1-2-2V8m0 0h18m-8 8h8");
-}
-
-.ft5dv1b6b {
-  fill: none;
+  d: path("M11.535 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7M3 8h18m-6 9h6");
 }
 
 .wg-b82bmf {

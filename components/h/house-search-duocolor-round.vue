@@ -4,17 +4,17 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="dpsf-bb7q"/><path class="jcln6ijka"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="lt_r2cbtz"/><path class="jcln6ijka"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:house-search-duocolor-round" /></template>
 <style>
-.dpsf-bb7q {
-  stroke-opacity: 0.4;
-  d: path("M9 13a2 2 0 1 0 4 0a2 2 0 0 0-4 0m4 2l2 2");
-}
-
 .jcln6ijka {
   d: path("M12 21H8a4 4 0 0 1-4-4v-5.185a4 4 0 0 1 1.366-3.01l4-3.5a4 4 0 0 1 5.268 0l4 3.5A4 4 0 0 1 20 11.815V17a4 4 0 0 1-4 4z");
+}
+
+.lt_r2cbtz {
+  stroke-opacity: 0.4;
+  d: path("M9 13.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 0 0-5 0m4.268 1.768L15 17");
 }
 
 .nrj6p8qat {

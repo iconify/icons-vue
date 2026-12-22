@@ -4,13 +4,13 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="h37cbrb7y"/><path class="n5iafhovj"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="furh41jlz"/><path class="n5iafhovj"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:chat-circle-warning-duocolor" /></template>
 <style>
-.h37cbrb7y {
+.furh41jlz {
   stroke-opacity: 0.4;
-  d: path("M12 9v3m0 3h.01");
+  d: path("M12 8v5m0 3h.01");
 }
 
 .n5iafhovj {

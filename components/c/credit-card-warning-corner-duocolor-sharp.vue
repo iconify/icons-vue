@@ -4,15 +4,10 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="e906b4bdd"/><path class="xy52n6bdp"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="phl1oub2d"/><path class="r9fnts8xh"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:credit-card-warning-corner-duocolor-sharp" /></template>
 <style>
-.e906b4bdd {
-  stroke-opacity: 0.4;
-  d: path("M17 14v4m0 3h.01");
-}
-
 .nrj6p8qat {
   fill: none;
   stroke: currentColor;
@@ -21,8 +16,13 @@ const content = `<g class="nrj6p8qat"><path class="e906b4bdd"/><path class="xy52
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.xy52n6bdp {
-  d: path("M21 9V5H3v14h6M3 9h18");
+.phl1oub2d {
+  stroke-opacity: 0.4;
+  d: path("M18 15v3m0 3h.01");
+}
+
+.r9fnts8xh {
+  d: path("M14 19H3V5h18v6.535M3 9h18M7 15h4");
 }
 
 </style>

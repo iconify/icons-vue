@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="o93jq0btc"/><path class="zg_1vbbfh"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="o93jq0btc"/><path class="qoy5a26-e"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:mail-search-duotone" /></template>
 <style>
@@ -18,12 +18,12 @@ const content = `<g class="ft5dv1b6b"><path class="o93jq0btc"/><path class="zg_1
   d: path("M21 14v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5a6.084 6.084 0 0 0 7.62 6.863l1.259 1.258A3 3 0 0 0 21 14");
 }
 
-.zg_1vbbfh {
+.qoy5a26-e {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M21 14v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5M4 6l4 4c.64.64 1.36 1 2 1h2m2-7a2.828 2.828 0 1 1 4 4a2.828 2.828 0 0 1-4-4m4 4l3 3");
+  d: path("M21 14v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5M4 6l4 4c.64.64 1.36 1 2 1h2m2-7a2.828 2.828 0 1 1 4 4a2.828 2.828 0 0 1-4-4m4 4l2 2");
 }
 
 </style>

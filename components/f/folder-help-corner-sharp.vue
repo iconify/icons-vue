@@ -4,17 +4,17 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="uo9r46anp"/>`;
+const content = `<path class="qvhdnouem"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:folder-help-corner-sharp" /></template>
 <style>
-.uo9r46anp {
+.qvhdnouem {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M12 6h9v2M8 20H3V4h7l2 2m3 10a2 2 0 1 1 2 2m0 3h.01");
+  d: path("M12.893 20H3V4h7l2 2h9v4.343M16 16a2 2 0 1 1 2 2m0 3h.01");
 }
 
 </style>

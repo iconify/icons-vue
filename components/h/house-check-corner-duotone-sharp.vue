@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="gxcgoj3gp"/><path class="xw7xk7b5p"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="sdk5tlbhw"/><path class="znvf8ib1g"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:house-check-corner-duotone-sharp" /></template>
 <style>
@@ -12,18 +12,18 @@ const content = `<g class="ft5dv1b6b"><path class="gxcgoj3gp"/><path class="xw7x
   fill: none;
 }
 
-.gxcgoj3gp {
+.sdk5tlbhw {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("m12 3l5.714 5H8v13H4V10Z");
+  d: path("M20 12.122a4 4 0 0 0-1.832 1.046l-.812.812a1 1 0 0 1-1.036.237a4.007 4.007 0 0 0-4.784 5.794V21H4V10l8-7l8 7Z");
 }
 
-.xw7xk7b5p {
+.znvf8ib1g {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M8 21H4V10l8-7l5.714 5M13 17l3 3l5-6");
+  d: path("M11.536 21H4V10l8-7l8 7v2m-5 6l2 2l4-4");
 }
 
 </style>

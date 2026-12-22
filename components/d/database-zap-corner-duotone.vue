@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="lo5ean2fo"/><path class="g9l-41l2y"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="lo5ean2fo"/><path class="gcbbci6sy"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:database-zap-corner-duotone" /></template>
 <style>
@@ -12,12 +12,12 @@ const content = `<g class="ft5dv1b6b"><path class="lo5ean2fo"/><path class="g9l-
   fill: none;
 }
 
-.g9l-41l2y {
+.gcbbci6sy {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M3 6c0 1.657 2.686 3 6 3s6-1.343 6-3s-2.686-3-6-3s-6 1.343-6 3m0 0v10c0 1.657 2.686 3 6 3m6-13v3M3 11c0 1.657 2.686 3 6 3m10-1l-4 4h5l-4 4");
+  d: path("M3 6c0 1.657 2.686 3 6 3s6-1.343 6-3s-2.686-3-6-3s-6 1.343-6 3m0 0v10c0 1.657 2.686 3 6 3c1.097 0 2.124-.147 3-.404m3-7.369V6M3 11c0 1.657 2.686 3 6 3s6-1.343 6-3m4 4l-3 3h4l-3 3");
 }
 
 .lo5ean2fo {

@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="mepwg219h"/><path class="oszte3b1b"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="jk40qn3ee"/><path class="oszte3b1b"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:calendar-settings-corner-bulk" /></template>
 <style>
@@ -12,9 +12,9 @@ const content = `<g class="cuyn6tgcc"><path class="mepwg219h"/><path class="oszt
   fill: currentColor;
 }
 
-.mepwg219h {
+.jk40qn3ee {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M20 10h-9a.997.997 0 0 0-1 1v10a1 1 0 0 1-1 1H6a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v2a1 1 0 0 1-1 1");
+  d: path("M18 4a3 3 0 0 1 3 3v1.975a.9.9 0 0 0-.045-.272A.3.3 0 0 0 20.7 9a.72.72 0 0 1-.435.65c-.05.02-.101.027-.152.042A1 1 0 0 1 20 9.7h-2.809a.305.305 0 0 0-.3.296a3 3 0 0 0-2.435 1.405a1 1 0 0 1-.358.341q-.09.049-.177.102a1 1 0 0 1-.5.155a3 3 0 0 0-1.885.758a3 3 0 0 0-.96 1.72l-.045 4.505V19a2.95 2.95 0 0 0 .401 1.5a.998.998 0 0 1-.866 1.5H6a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3Z");
 }
 
 .oszte3b1b {

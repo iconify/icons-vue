@@ -4,17 +4,13 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="ctvxwm04k"/><path class="e1ij25anb"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="niu89ubvc"/><path class="p4-8uywgp"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:user-info-corner-duocolor-sharp" /></template>
 <style>
-.ctvxwm04k {
+.niu89ubvc {
   stroke-opacity: 0.4;
-  d: path("M17 14h.01M17 17v4");
-}
-
-.e1ij25anb {
-  d: path("M5 7a4 4 0 1 0 8 0a4 4 0 0 0-8 0M3 21a6 6 0 0 1 6-6");
+  d: path("M18 15h.01M18 18v3");
 }
 
 .nrj6p8qat {
@@ -23,6 +19,10 @@ const content = `<g class="nrj6p8qat"><path class="ctvxwm04k"/><path class="e1ij
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.p4-8uywgp {
+  d: path("M5 7a4 4 0 1 0 8 0a4 4 0 0 0-8 0M3 21a6 6 0 0 1 10.49-3.98");
 }
 
 </style>

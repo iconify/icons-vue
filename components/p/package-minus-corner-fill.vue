@@ -4,13 +4,13 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="dxsbw9_qu"/>`;
+const content = `<path class="hxnqljbcp"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:package-minus-corner-fill" /></template>
 <style>
-.dxsbw9_qu {
+.hxnqljbcp {
   fill: currentColor;
-  d: path("m3.106 7.553l1-2C4.643 4.478 5.652 3.001 7 3h10c1.348.001 2.357 1.478 2.894 2.553l1 2A1 1 0 0 1 20 9H5v9a1 1 0 0 0 1 1h2a1 1 0 0 1 0 2H6a3 3 0 0 1-3-3V8c0-.155.036-.308.106-.447M21 15a1 1 0 0 1 0 2h-8a1 1 0 0 1 0-2Z");
+  d: path("M4.106 5.552C4.649 4.468 5.659 3.001 7 3h10c1.341.001 2.351 1.468 2.894 2.552l1 2v.001c.07.139.106.292.106.447v5a1 1 0 0 1-2 0V9H5v9a1 1 0 0 0 1 1h5.535a1 1 0 0 1 0 2H6a3 3 0 0 1-3-3V8c0-.155.036-.308.106-.447l1-2ZM15 16h6a1 1 0 0 1 0 2h-6a1 1 0 0 1 0-2");
 }
 
 </style>

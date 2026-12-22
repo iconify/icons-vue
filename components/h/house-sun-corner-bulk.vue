@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="fx2-nmbdp"/><path class="t8jh3siyy"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="rkm6zjb9v"/><path class="t8jh3siyy"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:house-sun-corner-bulk" /></template>
 <style>
@@ -12,9 +12,9 @@ const content = `<g class="cuyn6tgcc"><path class="fx2-nmbdp"/><path class="t8jh
   fill: currentColor;
 }
 
-.fx2-nmbdp {
+.rkm6zjb9v {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M17.714 9H10a.997.997 0 0 0-1 1v11a1 1 0 0 1-1 1H6a3 3 0 0 1-3-3v-8.092c0-.866.373-1.689 1.024-2.258l6-5.25a3 3 0 0 1 3.952 0l4.397 3.847A1.001 1.001 0 0 1 17.714 9");
+  d: path("M9.281 22H6a3 3 0 0 1-3-3v-8.092c0-.865.374-1.689 1.024-2.258l6-5.251a3.004 3.004 0 0 1 3.951 0l4.509 3.945a1.002 1.002 0 0 1-.815 1.741a7.5 7.5 0 0 0-7.427 3.271a7.5 7.5 0 0 0-.112 8.115A.998.998 0 0 1 9.281 22");
 }
 
 .t8jh3siyy {

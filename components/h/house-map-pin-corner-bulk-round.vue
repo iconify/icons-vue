@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="v8xhjm3ii"/><path class="znwteqb7e"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="oe0lsblsf"/><path class="znwteqb7e"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:house-map-pin-corner-bulk-round" /></template>
 <style>
@@ -12,9 +12,9 @@ const content = `<g class="cuyn6tgcc"><path class="v8xhjm3ii"/><path class="znwt
   fill: currentColor;
 }
 
-.v8xhjm3ii {
+.oe0lsblsf {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M17.714 9H12a3 3 0 0 0-3 3v9a1 1 0 0 1-1 1a5 5 0 0 1-3.536-1.464A4.98 4.98 0 0 1 3 17v-5.185a5 5 0 0 1 1.707-3.763l4-3.5a5 5 0 0 1 6.586 0l3.08 2.695A1.001 1.001 0 0 1 17.714 9");
+  d: path("M11.543 22H8a5 5 0 0 1-5-5v-5.185c0-1.442.622-2.813 1.708-3.763l3.999-3.5a5 5 0 0 1 6.586.001l4 3.499q.339.297.62.649a1.001 1.001 0 0 1-1.085 1.577a6.01 6.01 0 0 0-7.341 3.34c-.481 1.091-.59 2.277-.412 3.45c.185 1.212.654 2.363 1.311 3.395A.999.999 0 0 1 11.543 22");
 }
 
 .znwteqb7e {

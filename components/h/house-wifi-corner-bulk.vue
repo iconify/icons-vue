@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="fx2-nmbdp"/><path class="pdmz-r1yt"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="oag-4e2cv"/><path class="pdmz-r1yt"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:house-wifi-corner-bulk" /></template>
 <style>
@@ -12,9 +12,9 @@ const content = `<g class="cuyn6tgcc"><path class="fx2-nmbdp"/><path class="pdmz
   fill: currentColor;
 }
 
-.fx2-nmbdp {
+.oag-4e2cv {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M17.714 9H10a.997.997 0 0 0-1 1v11a1 1 0 0 1-1 1H6a3 3 0 0 1-3-3v-8.092c0-.866.373-1.689 1.024-2.258l6-5.25a3 3 0 0 1 3.952 0l4.397 3.847A1.001 1.001 0 0 1 17.714 9");
+  d: path("m10.512 16.685l1.32 1.98a1 1 0 0 1 .168.555V21a1 1 0 0 1-1 1H6a3 3 0 0 1-3-3v-8.092c0-.865.374-1.689 1.024-2.258l6-5.251a3.004 3.004 0 0 1 3.951 0l6.001 5.25c.272.239.5.524.67.844a1 1 0 0 1-1.148 1.436a9.3 9.3 0 0 0-4.395-.145a9.3 9.3 0 0 0-3.98 1.87a3 3 0 0 0-1.094 1.893a3 3 0 0 0 .48 2.134Z");
 }
 
 .pdmz-r1yt {

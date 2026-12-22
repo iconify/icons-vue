@@ -4,12 +4,13 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="ok8l_-wct"/><path class="g5s6ahb7t"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="dax2p4b0u"/><path class="z_fc13ugn"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:house-check-corner-duocolor-sharp" /></template>
 <style>
-.g5s6ahb7t {
-  d: path("M8 21H4V10l8-7l5.714 5");
+.dax2p4b0u {
+  stroke-opacity: 0.4;
+  d: path("m15 18l2 2l4-4");
 }
 
 .nrj6p8qat {
@@ -20,9 +21,8 @@ const content = `<g class="nrj6p8qat"><path class="ok8l_-wct"/><path class="g5s6
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.ok8l_-wct {
-  stroke-opacity: 0.4;
-  d: path("m13 17l3 3l5-6");
+.z_fc13ugn {
+  d: path("M11.536 21H4V10l8-7l8 7v2");
 }
 
 </style>

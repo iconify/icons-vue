@@ -4,12 +4,12 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="o-qgb6efn"/><path class="npzrxlb1p"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="o-qgb6efn"/><path class="l24fc7bsr"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:ferry-duocolor" /></template>
 <style>
-.npzrxlb1p {
-  d: path("m4 17l-1-5m0 0h18l-1 5M3 12V8a2 2 0 0 1 2-2h11l3 6M5 6V3");
+.l24fc7bsr {
+  d: path("m4 17l-1-5m0 0h18l-1 5M3 12V8a2 2 0 0 1 2-2h10.382a1 1 0 0 1 .894.553L19 12M5 6V3");
 }
 
 .nrj6p8qat {

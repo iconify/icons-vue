@@ -4,17 +4,17 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="bx773o40v"/><path class="oz9_x_b3d"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="m6a483bfl"/><path class="oz9_x_b3d"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:synagogue-bulk" /></template>
 <style>
-.bx773o40v {
-  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M18 22H6a3 3 0 0 1-3-3V9c.001-1.348 1.478-2.357 2.553-2.894l6-3a1 1 0 0 1 .894 0l6 3C19.522 6.643 20.999 7.652 21 9v10a3 3 0 0 1-3 3");
-}
-
 .cuyn6tgcc {
   fill: currentColor;
+}
+
+.m6a483bfl {
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M18 22H6a3 3 0 0 1-3-3V9.236a3 3 0 0 1 1.658-2.683l6-3a3 3 0 0 1 2.684 0l6 3A3 3 0 0 1 21 9.236V19a3 3 0 0 1-3 3");
 }
 
 .oz9_x_b3d {

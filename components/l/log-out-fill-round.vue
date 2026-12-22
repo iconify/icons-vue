@@ -4,13 +4,13 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="o55bhr6zy"/>`;
+const content = `<path class="i6nrcd43v"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:log-out-fill-round" /></template>
 <style>
-.o55bhr6zy {
+.i6nrcd43v {
   fill: currentColor;
-  d: path("M10 22H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5h3c1.33 0 2.597.522 3.536 1.464A5 5 0 0 1 15 7a1 1 0 0 1-2 0a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h3a3 3 0 0 0 3-3a1 1 0 0 1 2 0a5 5 0 0 1-1.464 3.536A4.98 4.98 0 0 1 10 22m7.293-12.293a1 1 0 0 1 1.414-1.414l3 3a1 1 0 0 1 .009 1.405l-.008.008l-.001.001l-3 3a1 1 0 0 1-1.414-1.414L18.586 13H11a1 1 0 0 1 0-2h7.586Z");
+  d: path("M7 2h3a5 5 0 0 1 5 5v2h-4a3 3 0 1 0 0 6h4v2a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5m11.586 11H11a1 1 0 0 1 0-2h7.586l-1.293-1.293a1 1 0 0 1 1.414-1.414l3 3a1 1 0 0 1 .009 1.405l-.001.001l-.001.001l-.005.005l-.001.001l-.001.001l-3 3a1 1 0 0 1-1.414-1.414Z");
 }
 
 </style>

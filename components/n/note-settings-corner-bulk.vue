@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="h3e06682f"/><path class="lcfsbhbtb"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="fb2n7fb0g"/><path class="lcfsbhbtb"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:note-settings-corner-bulk" /></template>
 <style>
@@ -12,9 +12,9 @@ const content = `<g class="cuyn6tgcc"><path class="h3e06682f"/><path class="lcfs
   fill: currentColor;
 }
 
-.h3e06682f {
+.fb2n7fb0g {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M20 9H10a.997.997 0 0 0-1 1v10a1 1 0 0 1-1 1H6a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v2a1 1 0 0 1-1 1");
+  d: path("M18.523 10.409a3 3 0 0 0-2.235-.329a3 3 0 0 0-1.832 1.321a1 1 0 0 1-.358.341q-.09.049-.177.102a1 1 0 0 1-.5.155a3 3 0 0 0-1.885.758a3 3 0 0 0-.96 1.72l-.045 4.505V19q0 .381.096.751A1 1 0 0 1 9.658 21H6a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v4.108a1 1 0 0 1-1.501.866l-.97-.561Z");
 }
 
 .lcfsbhbtb {

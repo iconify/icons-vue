@@ -4,14 +4,21 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="lr47oovvk"/>`;
+const content = `<g class="cuyn6tgcc"><path class="pac7s6syh"/><path class="vpo1dfbaq"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:navigation-bulk-round" /></template>
 <style>
-.lr47oovvk {
+.cuyn6tgcc {
   fill: currentColor;
+}
+
+.pac7s6syh {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("m12.316 5.051l6 2c.56.187.986.612 1.159 1.178c.145.476.098.981-.058 1.449a3.7 3.7 0 0 1-.728 1.25a4 4 0 0 1-1.242.966l-2 1a5.72 5.72 0 0 0-2.553 2.553l-1 2a4 4 0 0 1-.966 1.242a3.7 3.7 0 0 1-1.25.728c-.468.156-.973.203-1.449.058a1.78 1.78 0 0 1-1.178-1.159l-4-12a2.582 2.582 0 0 1 3.265-3.265Z");
+  d: path("m7.111 3.316l10.41 3.47a2.657 2.657 0 0 1 .349 4.897l-3.23 1.615a3 3 0 0 0-1.342 1.342l-1.615 3.23a2.657 2.657 0 0 1-4.897-.349l-3.47-10.41a3 3 0 0 1 3.795-3.795");
+}
+
+.vpo1dfbaq {
+  d: path("M17.521 6.786a2.657 2.657 0 0 1 .349 4.897l-3.23 1.615a3 3 0 0 0-1.342 1.342l-1.615 3.23a2.657 2.657 0 0 1-4.897-.349l-3.47-10.41a3 3 0 0 1 3.795-3.795ZM6.479 5.214a1 1 0 0 0-1.265 1.265l3.47 10.41a.657.657 0 0 0 1.21.086l1.615-3.23a5 5 0 0 1 2.236-2.236l3.23-1.615a.657.657 0 0 0-.086-1.21Z");
 }
 
 </style>

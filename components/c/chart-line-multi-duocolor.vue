@@ -4,13 +4,17 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="e7ree_m_g"/><path class="o9cjq4dox"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="cq9k3ib9s"/><path class="a4huq2bqu"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:chart-line-multi-duocolor" /></template>
 <style>
-.e7ree_m_g {
+.a4huq2bqu {
+  d: path("m7 10l2.773-2.773a2 2 0 0 1 2.615-.186l1.224.918a2 2 0 0 0 2.615-.186L21 3M3 4v14a2 2 0 0 0 2 2h16");
+}
+
+.cq9k3ib9s {
   stroke-opacity: 0.4;
-  d: path("m7 16l4-3l4 2l6-5");
+  d: path("m7 16l3.011-2.258a2 2 0 0 1 2.095-.19l1.724.863a2 2 0 0 0 2.175-.252L21 10");
 }
 
 .nrj6p8qat {
@@ -19,10 +23,6 @@ const content = `<g class="nrj6p8qat"><path class="e7ree_m_g"/><path class="o9cj
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-}
-
-.o9cjq4dox {
-  d: path("m7 10l4-4l4 3l6-6M3 4v14a2 2 0 0 0 2 2h16");
 }
 
 </style>

@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="fhclqv_fm"/><path class="m9t7rsb7s"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="fhclqv_fm"/><path class="mfl0rqbvs"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:database-settings-corner-duocolor-round" /></template>
 <style>
@@ -13,8 +13,8 @@ const content = `<g class="nrj6p8qat"><path class="fhclqv_fm"/><path class="m9t7
   d: path("M14 17a3 3 0 1 0 6 0a3 3 0 0 0-6 0m3-3v-1m2.598 2.5l.866-.5m-.866 3.5l.866.5M17 20v1m-2.598-2.5l-.866.5m.866-3.5l-.866-.5");
 }
 
-.m9t7rsb7s {
-  d: path("M3 6c0 1.657 2.686 3 6 3s6-1.343 6-3s-2.686-3-6-3s-6 1.343-6 3m0 0v10c0 1.657 2.686 3 6 3m6-13v3M3 11c0 1.657 2.686 3 6 3");
+.mfl0rqbvs {
+  d: path("M3 6c0 1.657 2.686 3 6 3s6-1.343 6-3s-2.686-3-6-3s-6 1.343-6 3m0 0v10c0 1.657 2.686 3 6 3c.181 0 .36 0 .537-.012M15 9.128V6M3 11c0 1.657 2.686 3 6 3c.167 0 .332 0 .496-.01");
 }
 
 .nrj6p8qat {

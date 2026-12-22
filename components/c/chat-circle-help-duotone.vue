@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="b_5suczoi"/><path class="edj8_ebbp"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="b_5suczoi"/><path class="zc16epb0r"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:chat-circle-help-duotone" /></template>
 <style>
@@ -14,16 +14,16 @@ const content = `<g class="ft5dv1b6b"><path class="b_5suczoi"/><path class="edj8
   d: path("M4 16A8.944 8.944 0 0 1 18.325 5.675A8.944 8.944 0 0 1 8 20l-5 1Z");
 }
 
-.edj8_ebbp {
+.ft5dv1b6b {
+  fill: none;
+}
+
+.zc16epb0r {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M4 16a8.944 8.944 0 1 1 4 4l-5 1Zm6-5a2 2 0 1 1 2 2m0 3h.01");
-}
-
-.ft5dv1b6b {
-  fill: none;
+  d: path("M4 16a8.944 8.944 0 1 1 4 4l-5 1Zm5-5a3 3 0 1 1 3 3m0 3h.01");
 }
 
 </style>

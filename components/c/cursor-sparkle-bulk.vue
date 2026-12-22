@@ -4,17 +4,17 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="fzd5ie_fo"/><path class="whhvmkbqa"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="a2kd-pagj"/><path class="whhvmkbqa"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:cursor-sparkle-bulk" /></template>
 <style>
-.cuyn6tgcc {
-  fill: currentColor;
+.a2kd-pagj {
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("m12.316 11.051l9 3a1 1 0 0 1 .131 1.843l-3.702 1.851l-1.851 3.702a1 1 0 0 1-1.843-.131l-3-9a1.001 1.001 0 0 1 1.265-1.265");
 }
 
-.fzd5ie_fo {
-  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("m12.316 11.051l9 3a1 1 0 0 1 0 1.898l-1.473.491a2.416 2.416 0 0 1-3.403 3.403l-.491 1.473a1 1 0 0 1-1.898 0l-3-9a1.001 1.001 0 0 1 1.265-1.265");
+.cuyn6tgcc {
+  fill: currentColor;
 }
 
 .whhvmkbqa {

@@ -4,12 +4,12 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="nvyn6ibbt"/><path class="g5s6ahb7t"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="nvyn6ibbt"/><path class="nbap00k2h"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:house-thermometer-corner-duocolor-sharp" /></template>
 <style>
-.g5s6ahb7t {
-  d: path("M8 21H4V10l8-7l5.714 5");
+.nbap00k2h {
+  d: path("M10.918 21H4V10l8-7l4.91 4.296");
 }
 
 .nrj6p8qat {

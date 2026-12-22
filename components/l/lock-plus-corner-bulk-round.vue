@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="p1wljk6dr"/><path class="v0myoabtg"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="ihkd366tv"/><path class="v0myoabtg"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:lock-plus-corner-bulk-round" /></template>
 <style>
@@ -12,9 +12,9 @@ const content = `<g class="cuyn6tgcc"><path class="p1wljk6dr"/><path class="v0my
   fill: currentColor;
 }
 
-.p1wljk6dr {
+.ihkd366tv {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M11 22H8a5 5 0 0 1-5-5v-4a5 5 0 0 1 5-5h8a4.9 4.9 0 0 1 2.5.67a4.9 4.9 0 0 1 1.83 1.83a.997.997 0 0 1-.366 1.366a1 1 0 0 1-.5.134H15c-.796 0-1.559.316-2.121.879A3 3 0 0 0 12 15v6a1 1 0 0 1-1 1");
+  d: path("M8 8h8a5 5 0 0 1 4.556 2.937a1 1 0 0 1-1.322 1.323a3 3 0 0 0-1.29-.265a3 3 0 0 0-2.872 2.328a1 1 0 0 1-.749.749a3.007 3.007 0 0 0-1.311 5.181A1.002 1.002 0 0 1 12.347 22H8a5 5 0 0 1-5-5v-4a5 5 0 0 1 5-5");
 }
 
 .v0myoabtg {

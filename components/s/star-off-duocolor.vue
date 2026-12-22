@@ -4,10 +4,14 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="p52u7fomt"/><path class="z_5r16mkm"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="p52u7fomt"/><path class="e0ushxuvt"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:star-off-duocolor" /></template>
 <style>
+.e0ushxuvt {
+  d: path("m11 5l.553-1.106a.5.5 0 0 1 .894 0l2.319 4.637a1 1 0 0 0 .753.543L18.5 9.5l2.51.359a.5.5 0 0 1 .283.848L19 13m-1.4 5.6l.236 1.414a.51.51 0 0 1-.73.539l-4.659-2.33a1 1 0 0 0-.894 0l-4.659 2.33a.51.51 0 0 1-.73-.54l.751-4.505a1 1 0 0 0-.279-.872l-3.929-3.929a.5.5 0 0 1 .283-.848l5.135-.734");
+}
+
 .nrj6p8qat {
   fill: none;
   stroke: currentColor;
@@ -19,10 +23,6 @@ const content = `<g class="nrj6p8qat"><path class="p52u7fomt"/><path class="z_5r
 .p52u7fomt {
   stroke-opacity: 0.4;
   d: path("m2 3l19 19");
-}
-
-.z_5r16mkm {
-  d: path("m11 5l1-2l3 6l7 1l-3 3m-1.4 5.6L18 21l-6-3l-6 3l1-6l-5-5l6.125-.875");
 }
 
 </style>

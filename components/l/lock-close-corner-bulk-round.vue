@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="p1wljk6dr"/><path class="cueb7zb_r"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="n6sj7u81w"/><path class="cueb7zb_r"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:lock-close-corner-bulk-round" /></template>
 <style>
@@ -16,9 +16,9 @@ const content = `<g class="cuyn6tgcc"><path class="p1wljk6dr"/><path class="cueb
   fill: currentColor;
 }
 
-.p1wljk6dr {
+.n6sj7u81w {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M11 22H8a5 5 0 0 1-5-5v-4a5 5 0 0 1 5-5h8a4.9 4.9 0 0 1 2.5.67a4.9 4.9 0 0 1 1.83 1.83a.997.997 0 0 1-.366 1.366a1 1 0 0 1-.5.134H15c-.796 0-1.559.316-2.121.879A3 3 0 0 0 12 15v6a1 1 0 0 1-1 1");
+  d: path("M8 8h8a5.004 5.004 0 0 1 4.841 3.749A1 1 0 0 1 19.873 13h-3.854A2.993 2.993 0 0 0 13 16.019V20c-.002.252.028.507.09.751A1 1 0 0 1 12.121 22H8a5 5 0 0 1-5-5v-4a5 5 0 0 1 5-5");
 }
 
 </style>

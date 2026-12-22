@@ -4,12 +4,13 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="pgpbwyp0g"/><path class="f0pa7lqfz"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="je5p-64ip"/><path class="wdtsekbok"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:file-shield-corner-duocolor" /></template>
 <style>
-.f0pa7lqfz {
-  d: path("M13 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h2m4-18l6 6m-6-6v4a2 2 0 0 0 2 2h4");
+.je5p-64ip {
+  stroke-opacity: 0.4;
+  d: path("M18 15h2a1 1 0 0 1 1 1v1c0 2-1.25 3.25-3 4c-1.75-.75-3-2-3-4v-1a1 1 0 0 1 1-1z");
 }
 
 .nrj6p8qat {
@@ -20,9 +21,8 @@ const content = `<g class="nrj6p8qat"><path class="pgpbwyp0g"/><path class="f0pa
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.pgpbwyp0g {
-  stroke-opacity: 0.4;
-  d: path("M17 13h3a1 1 0 0 1 1 1v2c0 2.5-1.5 4-4 5c-2.5-1-4-2.5-4-5v-2a1 1 0 0 1 1-1z");
+.wdtsekbok {
+  d: path("M13 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4.567M19 11V9m-6-6l6 6m-6-6v4a2 2 0 0 0 2 2h4");
 }
 
 </style>

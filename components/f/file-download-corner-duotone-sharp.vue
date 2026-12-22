@@ -4,26 +4,26 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="esus3r06j"/><path class="x6r6xpqcv"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="i8b_j97cp"/><path class="qrp99lb3s"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:file-download-corner-duotone-sharp" /></template>
 <style>
-.esus3r06j {
-  fill: currentColor;
-  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M5 3h8l.034.034q-.01-.01-.022-.004a.02.02 0 0 0-.012.018V8.98q.002.018.02.02H9v12H5Z");
-}
-
 .ft5dv1b6b {
   fill: none;
 }
 
-.x6r6xpqcv {
+.i8b_j97cp {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("m13 3l6 6v2.121A4 4 0 0 0 18 11h-.018c-1.056 0-2.068.42-2.814 1.168l-3 3a4.01 4.01 0 0 0-.633 4.844V21H5V3Zm0 5h4l-4-4Z");
+}
+
+.qrp99lb3s {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M13 3H5v18h4m4-18l6 6m-6-6v6h6m-5 9l3 3l3-3m-3 3v-8");
+  d: path("M13 3H5v18h6.535M19 11V9m-6-6l6 6m-6-6v6h6m-4 9l3 3l3-3m-3 3v-6");
 }
 
 </style>

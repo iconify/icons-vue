@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="oq90vzbhr"/><path class="popaz21gp"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="evhzcpbar"/><path class="popaz21gp"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:star-off-bulk" /></template>
 <style>
@@ -12,9 +12,9 @@ const content = `<g class="cuyn6tgcc"><path class="oq90vzbhr"/><path class="popa
   fill: currentColor;
 }
 
-.oq90vzbhr {
+.evhzcpbar {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M18.328 15.086L9.336 6.093l1.77-3.54a.998.998 0 0 1 1.788 0l2.766 5.531l6.481.926a1.001 1.001 0 0 1 .566 1.697ZM17.6 18.6l1.217 1.217l.169 1.019a1 1 0 0 1-.392.968a1 1 0 0 1-1.041.09L12 19.118l-5.553 2.776a1 1 0 0 1-1.041-.09a1 1 0 0 1-.392-.968l.915-5.493l-4.636-4.636a1.001 1.001 0 0 1 .566-1.697l5.382-.769Z");
+  d: path("m9.336 6.093l1.322-2.646a1.5 1.5 0 0 1 2.684 0l2.318 4.637l5.491.785A1.499 1.499 0 0 1 22 11.414l-3.672 3.672Zm9.481 13.724l.005.032a1.509 1.509 0 0 1-2.164 1.598L12 19.118l-4.658 2.329a1.508 1.508 0 0 1-2.164-1.598l.751-4.506L2 11.414a1.499 1.499 0 0 1 .849-2.545l4.392-.628Z");
 }
 
 .popaz21gp {

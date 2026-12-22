@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="oac49acxn"/><path class="di3f7ccwg"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="oac49acxn"/><path class="ioqy39r3t"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:mail-search-bulk-sharp" /></template>
 <style>
@@ -12,8 +12,8 @@ const content = `<g class="cuyn6tgcc"><path class="oac49acxn"/><path class="di3f
   fill: currentColor;
 }
 
-.di3f7ccwg {
-  d: path("m19.321 7.907l2.386 2.386a.999.999 0 1 1-1.414 1.414l-2.386-2.386a3.83 3.83 0 1 1 1.414-1.414M3.707 4.293L9.414 10H12a1 1 0 0 1 0 2H9a1 1 0 0 1-.707-.293l-6-6a.999.999 0 1 1 1.414-1.414m13.586 3a1.829 1.829 0 1 0-2.587-2.586a1.829 1.829 0 0 0 2.587 2.586");
+.ioqy39r3t {
+  d: path("m19.321 7.907l1.386 1.386a.999.999 0 1 1-1.414 1.414l-1.386-1.386a3.83 3.83 0 1 1 1.414-1.414M3.707 4.293L9.414 10H12a1 1 0 0 1 0 2H9a1 1 0 0 1-.707-.293l-6-6a.999.999 0 1 1 1.414-1.414m13.586 3a1.829 1.829 0 1 0-2.587-2.586a1.829 1.829 0 0 0 2.587 2.586");
 }
 
 .oac49acxn {

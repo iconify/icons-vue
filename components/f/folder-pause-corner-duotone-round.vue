@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="ny257zbtk"/><path class="nxg51bccl"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="sv0i9ti_k"/><path class="oi4yk8i-w"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:folder-pause-corner-duotone-round" /></template>
 <style>
@@ -12,18 +12,18 @@ const content = `<g class="ft5dv1b6b"><path class="ny257zbtk"/><path class="nxg5
   fill: none;
 }
 
-.nxg51bccl {
+.oi4yk8i-w {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M12 6h7a2 2 0 0 1 2 2M8 20H7a4 4 0 0 1-4-4V6a2 2 0 0 1 2-2h5l2 2m3 7v8m4-8v8");
+  d: path("M12 20H7a4 4 0 0 1-4-4V6a2 2 0 0 1 2-2h5l2 2h5a4 4 0 0 1 4 4v1m-5 4v6m4-6v6");
 }
 
-.ny257zbtk {
+.sv0i9ti_k {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("m10 4l2 2h7a2 2 0 0 1 2 2h-9a4 4 0 0 0-4 4v8H7a4 4 0 0 1-4-4V6a2 2 0 0 1 2-2Z");
+  d: path("M17 6a4 4 0 0 1 4 4v1.12a4 4 0 0 0-1-.12h-4a4 4 0 0 0-4 4v5H7a4 4 0 0 1-4-4V6a2 2 0 0 1 2-2h5l2 2Z");
 }
 
 </style>

@@ -4,10 +4,14 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="u6thig5fy"/><path class="p9nk_hb0c"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="palwwpbqi"/><path class="fpeqm4fyu"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:note-lock-corner-duocolor-sharp" /></template>
 <style>
+.fpeqm4fyu {
+  d: path("M11 20H4V4h16v6.083");
+}
+
 .nrj6p8qat {
   fill: none;
   stroke: currentColor;
@@ -16,13 +20,9 @@ const content = `<g class="nrj6p8qat"><path class="u6thig5fy"/><path class="p9nk
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.p9nk_hb0c {
-  d: path("M8 20H4V4h16v4");
-}
-
-.u6thig5fy {
+.palwwpbqi {
   stroke-opacity: 0.4;
-  d: path("M13 16h8v5h-8Zm2 0v-1a2 2 0 1 1 4 0v1");
+  d: path("M15 17h6v4h-6Zm1 0v-1a2 2 0 1 1 4 0v1");
 }
 
 </style>

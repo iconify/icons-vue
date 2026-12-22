@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="wg-b82bmf"/><path class="vkq498wru"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="wg-b82bmf"/><path class="v1qvb3b2h"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:window-edit-duotone" /></template>
 <style>
@@ -12,12 +12,12 @@ const content = `<g class="ft5dv1b6b"><path class="wg-b82bmf"/><path class="vkq4
   fill: none;
 }
 
-.vkq498wru {
+.v1qvb3b2h {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M3 8V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm0 0h18M9 17v-2l4-4l2 2l-4 4Z");
+  d: path("M3 8V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm0 0h18M9 17v-2l3.293-3.293a1 1 0 0 1 1.414 0l.586.586a1 1 0 0 1 0 1.414L11 17z");
 }
 
 .wg-b82bmf {

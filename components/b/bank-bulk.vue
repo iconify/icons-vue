@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="m4t4_yb1z"/><path class="cjxs-8b7m"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="wvzs09tlv"/><path class="cjxs-8b7m"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:bank-bulk" /></template>
 <style>
@@ -16,9 +16,9 @@ const content = `<g class="cuyn6tgcc"><path class="m4t4_yb1z"/><path class="cjxs
   fill: currentColor;
 }
 
-.m4t4_yb1z {
+.wvzs09tlv {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M21 8H3a1 1 0 0 1-.406-1.914l9-4a1 1 0 0 1 .812 0l9 4A1 1 0 0 1 21 8");
+  d: path("M20 8H4a1.213 1.213 0 0 1-.492-2.32l7.274-3.233a3 3 0 0 1 2.436 0l7.274 3.233A1.212 1.212 0 0 1 20 8");
 }
 
 </style>

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/lucide",
   "type": "module",
-  "version": "1.0.102",
+  "version": "1.0.103",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "ISC",
@@ -4566,6 +4566,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/laptop-minimal-check.vue"
     },
+    "./laptop-minimal-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/laptop-minimal-off.vue"
+    },
+    "./laptop-minimal-x": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/laptop-minimal-x.vue"
+    },
     "./laser": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/laser.vue"
@@ -4673,6 +4681,10 @@
     "./leather": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/leather.vue"
+    },
+    "./leather-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/leather-off.vue"
     },
     "./lectern": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5986,6 +5998,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/paperclip.vue"
     },
+    "./parallelogram": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/parallelogram.vue"
+    },
     "./parasol": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/parasol.vue"
@@ -6877,6 +6893,10 @@
     "./search-large": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/search-large.vue"
+    },
+    "./search-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/search-plus.vue"
     },
     "./search-slash": {
       "types": "./types/dd0bq22g.d.ts",

@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVG6Vo3Yb4H)" class="r4i437pya"/><path class="uxse0_bxj"/><path class="hbfioehsa"/><path class="jcu8nupmi"/><path class="tuy3jtbhu"/></g><defs><linearGradient id="SVG6Vo3Yb4H" x1="4.003" x2="4.003" y1="11.541" y2="19.998" gradientUnits="userSpaceOnUse"><stop class="drnl68g2n"/><stop offset="1" class="a_ycg-7ms"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVG6Vo3Yb4H)" class="r4i437pya"/><path class="uxse0_bxj"/><path class="hbfioehsa"/><path class="jcu8nupmi"/><path class="tuy3jtbhu"/></g><defs><linearGradient id="SVG6Vo3Yb4H" x1="4.003" x2="4.003" y1="11.541" y2="19.998" gradientUnits="userSpaceOnUse"><stop class="drnl68g2n"/><stop offset="1" class="a_ycg-7ms"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:cirus-background" /></template>
 <style>
@@ -30,13 +30,12 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
   d: path("M11.977 4.001h.225c-.6.8-.465 1.825.47 3.005q.195.254.45.515l.08.09l.264.264l.085.08l.125.12l.13.12c.145.125.29.255.45.385l.27.225l.16.125l.16.13l.34.26l.175.13l.275.2l.19.135l.29.2l.3.21l.205.14l.105.07l.215.14l.215.145l.225.14l.224.15l.235.145l.235.15l.24.145l.5.3l.25.154l.26.15l.265.16l.27.155l.14.08q-.044.735-.215 1.425c-.755-1.12-2.17-2.054-4.209-2.81l-.2-.074a21 21 0 0 0-.835-.275l-.215-.07l-.45-.13l-.115-.03l-.235-.065l-.115-.03l-.24-.06l-.364-.09l-.47-.11l-.215-.05l-.215-.055l-.21-.05l-.2-.06l-.1-.025l-.2-.06l-.1-.025l-.185-.06l-.1-.03l-.18-.055l-.09-.03l-.175-.06l-.34-.12l-.165-.06l-.075-.03l-.08-.035l-.15-.06l-.08-.03l-.15-.065l-.31-.145l-.1-.05l-.125-.065a3.8 3.8 0 0 1-1.474-1.2c-.445-.69-.28-1.534.6-2.589a8.05 8.05 0 0 1 4.059-1.09");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r4i437pya {
   d: path("M24 0H0v24h24z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .tuy3jtbhu {

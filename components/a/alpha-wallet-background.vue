@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="hvs2xnxcl"/><path class="j4h3qxbhs"/><path class="vkf3qobpk"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="hvs2xnxcl"/><path class="j4h3qxbhs"/><path class="vkf3qobpk"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:alpha-wallet-background" /></template>
 <style>
@@ -22,8 +22,7 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M15.744 11.618c0 .619-.507 1.122-1.13 1.122a1.125 1.125 0 0 1-1.128-1.122a1.126 1.126 0 0 1 1.56-1.037a1.13 1.13 0 0 1 .612.608c.056.136.086.282.086.43m3.729-4.767c-.156.248-2.266 3.543-2.47 3.857c-.046.073-.095.144-.138.214l-.088.136a2.23 2.23 0 0 0-1.813-1.633c.04-.062 1.278-2.007 1.591-2.501c.034-.057.069-.099.145-.099q1.366.004 2.73.003c.01.006.018.014.043.023M20 16.4c-.456.536-.968.915-1.62 1.067c-.897.21-1.748.113-2.514-.435c-.555-.398-.894-.958-1.141-1.58q-.014-.028-.026-.064l-.006-.017a23 23 0 0 1-.282-.794a10 10 0 0 1-.23-.789a2.25 2.25 0 0 0 2.104-.7l.005-.006c.151.37.308.95.456 1.398v.003q.06.189.12.334c.165.407.338.808.668 1.11l.069.06c.43.353.945.446 1.483.463c.29.014.58-.025.914-.05");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 

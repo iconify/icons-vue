@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="jejgidsxa"/><path class="j1_n3ebgg"/><path class="lgmxpri_r"/><path class="gh44picja"/><path class="byuwllb3x"/><path class="ksm-ehqga"/><path class="g50rslpws"/><path class="k_vdo83vx"/><path class="uns-fbbjt"/><path class="o-5as5beo"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="jejgidsxa"/><path class="j1_n3ebgg"/><path class="lgmxpri_r"/><path class="gh44picja"/><path class="byuwllb3x"/><path class="ksm-ehqga"/><path class="g50rslpws"/><path class="k_vdo83vx"/><path class="uns-fbbjt"/><path class="o-5as5beo"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:dome-background" /></template>
 <style>
@@ -57,8 +57,7 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M12.401 6.31c.05-.05.1-.09.165-.12c.545-.24 1.53.4 3.2 2.07c1.664 1.665 2.3 2.65 2.064 3.184c-.25.55-1.304.5-2.53.43c-1.174-.06-2.5-.13-3.029.395c-.525.525-.455 1.855-.395 3.025c.065 1.23.125 2.284-.425 2.534c-.54.24-1.525-.4-3.19-2.064c-1.67-1.67-2.304-2.655-2.064-3.2c.245-.55 1.3-.5 2.52-.44c1.16.05 2.48.115 3-.41c.53-.524.464-1.84.41-3c-.05-1.084-.1-2.034.274-2.404m5.18 5.164a.3.3 0 0 0 .074-.105c.195-.44-.485-1.44-2.025-2.974c-1.54-1.54-2.544-2.225-2.984-2.03c-.435.195-.38 1.285-.33 2.34c.06 1.26.12 2.564-.465 3.15c-.58.58-1.885.52-3.15.46c-1.05-.05-2.14-.1-2.334.33c-.195.44.49 1.45 2.03 2.984c1.534 1.54 2.534 2.22 2.974 2.025c.43-.195.37-1.29.315-2.35c-.07-1.27-.14-2.585.45-3.17c.585-.59 1.9-.52 3.17-.45c.964.05 1.96.1 2.274-.21");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 

@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGSO9HecpE)" class="r4i437pya"/><path class="wzsks6bdp"/></g><defs><linearGradient id="SVGSO9HecpE" x1="7.469" x2="17.124" y1="5.98" y2="16.998" gradientUnits="userSpaceOnUse"><stop class="f6w29vb6s"/><stop offset="1" class="iivi246rg"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGSO9HecpE)" class="r4i437pya"/><path class="wzsks6bdp"/></g><defs><linearGradient id="SVGSO9HecpE" x1="7.469" x2="17.124" y1="5.98" y2="16.998" gradientUnits="userSpaceOnUse"><stop class="f6w29vb6s"/><stop offset="1" class="iivi246rg"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:nxra-background" /></template>
 <style>
@@ -20,13 +20,12 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
   stop-color: var(--svg-color--b370ff, #b370ff);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r4i437pya {
   d: path("M24 0H0v24h24z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .wzsks6bdp {

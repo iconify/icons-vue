@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGggbxYd5s)" class="r4i437pya"/><path class="yhiltsbig"/></g><defs><linearGradient id="SVGggbxYd5s" x1="10.909" x2="13.721" y1="7.302" y2="19.387" gradientUnits="userSpaceOnUse"><stop offset=".18" class="wvxzetb7r"/><stop offset=".23" class="po-x6pbfy"/><stop offset=".31" class="aucn-8m7b"/><stop offset=".4" class="q-_-sxlgr"/><stop offset=".51" class="sivfzgbzu"/><stop offset=".62" class="qjxt69obc"/><stop offset=".74" class="o_swsjoqm"/><stop offset=".78" class="wli72ud7c"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGggbxYd5s)" class="r4i437pya"/><path class="yhiltsbig"/></g><defs><linearGradient id="SVGggbxYd5s" x1="10.909" x2="13.721" y1="7.302" y2="19.387" gradientUnits="userSpaceOnUse"><stop offset=".18" class="wvxzetb7r"/><stop offset=".23" class="po-x6pbfy"/><stop offset=".31" class="aucn-8m7b"/><stop offset=".4" class="q-_-sxlgr"/><stop offset=".51" class="sivfzgbzu"/><stop offset=".62" class="qjxt69obc"/><stop offset=".74" class="o_swsjoqm"/><stop offset=".78" class="wli72ud7c"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:thundercore-background" /></template>
 <style>
@@ -24,11 +24,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
   stop-color: var(--svg-color--00f8d5, #00f8d5);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .q-_-sxlgr {
   stop-color: var(--svg-color--00c3d5, #00c3d5);
 }
@@ -43,6 +38,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
 
 .sivfzgbzu {
   stop-color: var(--svg-color--0096d5, #0096d5);
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .wli72ud7c {

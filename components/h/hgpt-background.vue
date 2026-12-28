@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path fill="url(#SVG6YZ1dVsw)" class="oxn90ac-t"/><path fill="url(#SVGa1OiJdGG)" class="u0lqtmhyo"/><path fill="url(#SVGAJZiweJk)" clip-rule="evenodd" class="u3rex7zzm"/></g><defs><linearGradient id="SVG6YZ1dVsw" x1="18.691" x2="11.984" y1="9.445" y2="14.267" gradientUnits="userSpaceOnUse"><stop class="iqj7pzb2r"/><stop offset="1" class="qubfbccdf"/></linearGradient><linearGradient id="SVGa1OiJdGG" x1="4.053" x2="10.554" y1="14.886" y2="9.844" gradientUnits="userSpaceOnUse"><stop class="i4gb10bpl"/><stop offset="1" class="bm4941zoh"/></linearGradient><linearGradient id="SVGAJZiweJk" x1="5.929" x2="18.124" y1="12.212" y2="12.212" gradientUnits="userSpaceOnUse"><stop class="efzyhpswx"/><stop offset="1" class="n_h54ab2f"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path fill="url(#SVG6YZ1dVsw)" class="oxn90ac-t"/><path fill="url(#SVGa1OiJdGG)" class="u0lqtmhyo"/><path fill="url(#SVGAJZiweJk)" class="u3rex7zzm"/></g><defs><linearGradient id="SVG6YZ1dVsw" x1="18.691" x2="11.984" y1="9.445" y2="14.267" gradientUnits="userSpaceOnUse"><stop class="iqj7pzb2r"/><stop offset="1" class="qubfbccdf"/></linearGradient><linearGradient id="SVGa1OiJdGG" x1="4.053" x2="10.554" y1="14.886" y2="9.844" gradientUnits="userSpaceOnUse"><stop class="i4gb10bpl"/><stop offset="1" class="bm4941zoh"/></linearGradient><linearGradient id="SVGAJZiweJk" x1="5.929" x2="18.124" y1="12.212" y2="12.212" gradientUnits="userSpaceOnUse"><stop class="efzyhpswx"/><stop offset="1" class="n_h54ab2f"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:hgpt-background" /></template>
 <style>
@@ -41,13 +41,12 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M12.026 19.951a7.973 7.973 0 1 0 0-15.947a7.973 7.973 0 0 0 0 15.947");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .qubfbccdf {
   stop-color: var(--svg-color--9578ef, #9578ef);
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .u0lqtmhyo {

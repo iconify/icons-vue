@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="o4zq2-b_z"/><path fill="url(#SVG279inc3D)" class="s_6zknv2w"/><path fill="url(#SVGoUoLU4NC)" class="hugow9ejz"/></g><defs><linearGradient id="SVG279inc3D" x1="5.185" x2="18.808" y1="16.22" y2="16.22" gradientUnits="userSpaceOnUse"><stop class="rdy3q2ast"/><stop offset=".006" class="rdy3q2ast"/><stop offset=".253" class="fdp62_bdt"/><stop offset=".298" class="uemnp80iw"/><stop offset=".388" class="o8apaqw0p"/><stop offset=".512" class="rl-9wvb2v"/><stop offset=".596" class="tq27dw91a"/><stop offset=".823" class="axfbzr3yy"/><stop offset=".871" class="bwvp5bbhr"/><stop offset="1" class="fdp62_bdt"/></linearGradient><linearGradient id="SVGoUoLU4NC" x1="5.185" x2="18.808" y1="7.645" y2="7.645" gradientUnits="userSpaceOnUse"><stop class="rdy3q2ast"/><stop offset=".006" class="rdy3q2ast"/><stop offset=".253" class="fdp62_bdt"/><stop offset=".298" class="uemnp80iw"/><stop offset=".388" class="o8apaqw0p"/><stop offset=".512" class="rl-9wvb2v"/><stop offset=".596" class="tq27dw91a"/><stop offset=".823" class="axfbzr3yy"/><stop offset=".871" class="bwvp5bbhr"/><stop offset="1" class="fdp62_bdt"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="o4zq2-b_z"/><path fill="url(#SVG279inc3D)" class="s_6zknv2w"/><path fill="url(#SVGoUoLU4NC)" class="hugow9ejz"/></g><defs><linearGradient id="SVG279inc3D" x1="5.185" x2="18.808" y1="16.22" y2="16.22" gradientUnits="userSpaceOnUse"><stop class="rdy3q2ast"/><stop offset=".006" class="rdy3q2ast"/><stop offset=".253" class="fdp62_bdt"/><stop offset=".298" class="uemnp80iw"/><stop offset=".388" class="o8apaqw0p"/><stop offset=".512" class="rl-9wvb2v"/><stop offset=".596" class="tq27dw91a"/><stop offset=".823" class="axfbzr3yy"/><stop offset=".871" class="bwvp5bbhr"/><stop offset="1" class="fdp62_bdt"/></linearGradient><linearGradient id="SVGoUoLU4NC" x1="5.185" x2="18.808" y1="7.645" y2="7.645" gradientUnits="userSpaceOnUse"><stop class="rdy3q2ast"/><stop offset=".006" class="rdy3q2ast"/><stop offset=".253" class="fdp62_bdt"/><stop offset=".298" class="uemnp80iw"/><stop offset=".388" class="o8apaqw0p"/><stop offset=".512" class="rl-9wvb2v"/><stop offset=".596" class="tq27dw91a"/><stop offset=".823" class="axfbzr3yy"/><stop offset=".871" class="bwvp5bbhr"/><stop offset="1" class="fdp62_bdt"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:cypherock-background" /></template>
 <style>
@@ -37,11 +37,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   stop-color: var(--svg-color--e7d08f, #e7d08f);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .rdy3q2ast {
   stop-color: var(--svg-color--fbc926, #fbc926);
 }
@@ -52,6 +47,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
 
 .s_6zknv2w {
   d: path("M12.723 18.175L13.886 20l4.614-6.928h-4.484l-3.366 5.049l-3.175-4.59l2.011-.016l1.692 2.431l.59-.909l-1.708-2.462H5.5l5.126 7.402l3.971-5.965h2.005l-2.755 4.085l-.527-.823z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .tq27dw91a {

@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="i03r8o4gq"/><path class="maa4cjxbe"/><path class="q4uc96bbl"/><path class="kspmzwbel"/><path class="o9wpq5zuy"/><path class="ebovegb9b"/><path class="toiiwymbi"/><path class="q1vx4xljz"/><path class="anrdsebgt"/><path class="bovjwk5ty"/><path class="y_3xdibwq"/><path class="xgi3o4zed"/><path class="b54-qnmoj"/><path class="efg_e8b4x"/><path class="j5uqsuuan"/><path class="c4jap3b_t"/><path class="ej_sqbiso"/><path class="jazt8acen"/><path class="iu_08ie8u"/><path class="n0xnenb_n"/><path class="u7x6veujt"/><path class="q29yarlrv"/><path class="oz9uskz4n"/><path class="ods7bxm0e"/><path class="zks06rbvy"/><path class="dke7i0svs"/><path class="l5655-4lm"/><path class="ymf5rzbku"/><path class="g2e99_bdf"/><path class="gjieqhb7b"/><path class="kcm5-bcmp"/><path class="s--blyb3e"/><path class="ih_qzbi_b"/><path class="kalnunb9h"/><path class="xx9fxdbly"/><path class="qusx6wb9g"/><path class="z01ft0g6h"/><path class="yjmd46p1u"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="i03r8o4gq"/><path class="maa4cjxbe"/><path class="q4uc96bbl"/><path class="kspmzwbel"/><path class="o9wpq5zuy"/><path class="ebovegb9b"/><path class="toiiwymbi"/><path class="q1vx4xljz"/><path class="anrdsebgt"/><path class="bovjwk5ty"/><path class="y_3xdibwq"/><path class="xgi3o4zed"/><path class="b54-qnmoj"/><path class="efg_e8b4x"/><path class="j5uqsuuan"/><path class="c4jap3b_t"/><path class="ej_sqbiso"/><path class="jazt8acen"/><path class="iu_08ie8u"/><path class="n0xnenb_n"/><path class="u7x6veujt"/><path class="q29yarlrv"/><path class="oz9uskz4n"/><path class="ods7bxm0e"/><path class="zks06rbvy"/><path class="dke7i0svs"/><path class="l5655-4lm"/><path class="ymf5rzbku"/><path class="g2e99_bdf"/><path class="gjieqhb7b"/><path class="kcm5-bcmp"/><path class="s--blyb3e"/><path class="ih_qzbi_b"/><path class="kalnunb9h"/><path class="xx9fxdbly"/><path class="qusx6wb9g"/><path class="z01ft0g6h"/><path class="yjmd46p1u"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:popcat-background" /></template>
 <style>
@@ -137,11 +137,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M17.324 9.385a2 2 0 0 0-.291-.053q-.023 0-.044-.03q-.014-.02.01-.019a.18.18 0 0 0 .121-.029c.068-.048.044-.204.015-.272q0-.034.029-.024q.017.002.024.024a1 1 0 0 1 .073.243c0 .015.01.024.02.039c.043.049.058.097.043.121");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .q1vx4xljz {
   fill: var(--svg-color--e6d1cc, #e6d1cc);
   d: path("m18.058 8.957l-.01.02a.03.03 0 0 1-.024.005l-.01-.005l-.005-.01a4.1 4.1 0 0 1-.297-1.322c-.019-.291.044-.583.069-.875a.8.8 0 0 0-.03-.306c-.111-.374-.461-.389-.768-.291a6 6 0 0 0-.704.277l.063-.151q.365-.298.89-.442a.64.64 0 0 1 .369-.01c.238.073.364.36.388.593c.025.194.01.476-.014.729a6.3 6.3 0 0 0 .082 1.788");
@@ -165,6 +160,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
 .s--blyb3e {
   fill: var(--svg-color--cbb2ad, #cbb2ad);
   d: path("M19.205 13.585c0 .301-.058.593-.097.88a5.8 5.8 0 0 1-1.351 3.09a6.7 6.7 0 0 1-2.226 1.687c-.895.423-1.837.486-2.81.462a8 8 0 0 1-1.817-.263a4 4 0 0 1-.583-.194a6.2 6.2 0 0 1-2.187-1.521A7 7 0 0 1 6.85 15.68a.9.9 0 0 0 .277-.224c.053-.068.102-.136.145-.214c.059.078.098.165.132.253q.195.569.456 1.079c.22.461.584.84 1.036 1.079q.32.153.7.219c.291.048.573.097.855.16c.413.087.777.306 1.157.486a4.3 4.3 0 0 0 1.817.428a4.34 4.34 0 0 0 3.29-1.181a8.9 8.9 0 0 0 1.804-2.304q.372-.694.534-1.497a1 1 0 0 1 .073-.19a.8.8 0 0 0 .078-.189");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .toiiwymbi {

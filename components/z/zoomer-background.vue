@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="ca9nc9bky"/><path class="jx9ogsbmc"/><path class="opt9mnb7a"/><path class="ry2lt480z"/><path class="xi3ci6b7i"/><path class="hp5s477-l"/><path class="f13i8cb0n"/><path class="e-vrg1buz"/><path class="famnlmb-r"/><path class="u-fpdscql"/><path class="oru5hkbfz"/><path class="ofwjtcctj"/><path clip-rule="evenodd" class="dmymfac1w"/><path clip-rule="evenodd" class="zh-1kabsy"/><path class="a6hvkabcz"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="ca9nc9bky"/><path class="jx9ogsbmc"/><path class="opt9mnb7a"/><path class="ry2lt480z"/><path class="xi3ci6b7i"/><path class="hp5s477-l"/><path class="f13i8cb0n"/><path class="e-vrg1buz"/><path class="famnlmb-r"/><path class="u-fpdscql"/><path class="oru5hkbfz"/><path class="ofwjtcctj"/><path class="dmymfac1w"/><path class="zh-1kabsy"/><path class="a6hvkabcz"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:zoomer-background" /></template>
 <style>
@@ -73,14 +73,13 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M11.934 10.415c-.17.075-.34.1-.505.065c.06-.28.41-.36.5-.065z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .ry2lt480z {
   fill: var(--svg-color--020202, #020202);
   d: path("M15.964 4.025q.136-.015.265.03c.473.717.793 1.524.94 2.37a.07.07 0 0 0 .055.01l.045-.01c.06-.02.085-.06.07-.13l-.18-1.065a2.1 2.1 0 0 0-.49-1.1c-.035-.04-.03-.065.02-.085a.3.3 0 0 1 .125-.015a.3.3 0 0 1 .195 0q.473 1.035.54 1.875q.038.451.12.61q-.36.111-.615.14a.24.24 0 0 1-.17-.08a1.6 1.6 0 0 0-.08-.64l-.165-.48a3.6 3.6 0 0 0-.665-1.265c-.025-.03-.025-.085-.01-.165");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .u-fpdscql {

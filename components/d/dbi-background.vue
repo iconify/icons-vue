@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="yqttg0mnl"/><path class="kl4ysubtb"/><path class="u6b0186kt"/><path class="m99h7bxdh"/><path class="zjk64fhpp"/><path class="b8d3sacek"/><path class="sbbc40fje"/><path class="tzkyeir9f"/><path class="b8uqblb6z"/><path class="e6b1f15et"/><path class="r962kr6bs"/><path class="gbhzfsbvc"/><path class="stam6pbau"/><path class="en0-96brt"/><path class="atvr3z9tt"/><path clip-rule="evenodd" class="ifbfrlbhe"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="yqttg0mnl"/><path class="kl4ysubtb"/><path class="u6b0186kt"/><path class="m99h7bxdh"/><path class="zjk64fhpp"/><path class="b8d3sacek"/><path class="sbbc40fje"/><path class="tzkyeir9f"/><path class="b8uqblb6z"/><path class="e6b1f15et"/><path class="r962kr6bs"/><path class="gbhzfsbvc"/><path class="stam6pbau"/><path class="en0-96brt"/><path class="atvr3z9tt"/><path class="ifbfrlbhe"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:dbi-background" /></template>
 <style>
@@ -63,11 +63,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M14.234 9.45c1.38.85 2.55 2.32 2.385 4.13c.005-.05-.035-.06-.12-.04a.3.3 0 0 1-.12.01c-.16-.035-.325-.06-.485-.09c.13-1.465-.62-2.765-1.545-3.765a.4.4 0 0 1-.115-.245");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r962kr6bs {
   fill: var(--svg-color--070404, #070404);
   d: path("M9.155 12.5c-.445-.05-.68-.47-.63-.825c.05-.36.39-.715.835-.67a.71.71 0 0 1 .64.82c-.04.28-.24.55-.55.646q-.141.037-.29.024z");
@@ -81,6 +76,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
 .stam6pbau {
   fill: var(--svg-color--070404, #070404);
   d: path("M13.5 11.75a.755.755 0 0 1-.75.75a.75.75 0 1 1 .75-.75");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .tzkyeir9f {

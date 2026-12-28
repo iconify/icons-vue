@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path fill="url(#SVG3nJVlcUB)" class="q622_hbqb"/><path fill="url(#SVG3nJVlcUB)" clip-rule="evenodd" class="stnnu9bsg"/><defs><linearGradient id="SVG3nJVlcUB" x1="4.694" x2="19.03" y1="17.281" y2="8.863" gradientUnits="userSpaceOnUse"><stop class="b5d5li0go"/><stop offset=".34" class="mv-9cxbpf"/><stop offset=".69" class="a90pzubhc"/><stop offset="1" class="t5p8xpzfr"/></linearGradient></defs></g>`;
+const content = `<g class="ft5dv1b6b"><path fill="url(#SVG3nJVlcUB)" class="q622_hbqb"/><path fill="url(#SVG3nJVlcUB)" class="stnnu9bsg"/><defs><linearGradient id="SVG3nJVlcUB" x1="4.694" x2="19.03" y1="17.281" y2="8.863" gradientUnits="userSpaceOnUse"><stop class="b5d5li0go"/><stop offset=".34" class="mv-9cxbpf"/><stop offset=".69" class="a90pzubhc"/><stop offset="1" class="t5p8xpzfr"/></linearGradient></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:iris" /></template>
 <style>

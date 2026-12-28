@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="mumfproca"/><path fill="url(#SVGL9bhkWOT)" class="sn85jcbmw"/><path fill="url(#SVG2vwvZcYv)" class="umzjdybgx"/><path class="pb5w4l59c"/></g><defs><linearGradient id="SVGL9bhkWOT" x1="5.745" x2="18.255" y1="12.147" y2="12.246" gradientUnits="userSpaceOnUse"><stop class="zi1c5acua"/><stop offset="1" class="vbd5qwbyz"/></linearGradient><linearGradient id="SVG2vwvZcYv" x1="4" x2="18.255" y1="12.147" y2="12.147" gradientUnits="userSpaceOnUse"><stop class="sw_pnb_jw"/><stop offset="1" class="fqpgn-bey"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="mumfproca"/><path fill="url(#SVGL9bhkWOT)" class="sn85jcbmw"/><path fill="url(#SVG2vwvZcYv)" class="umzjdybgx"/><path class="pb5w4l59c"/></g><defs><linearGradient id="SVGL9bhkWOT" x1="5.745" x2="18.255" y1="12.147" y2="12.246" gradientUnits="userSpaceOnUse"><stop class="zi1c5acua"/><stop offset="1" class="vbd5qwbyz"/></linearGradient><linearGradient id="SVG2vwvZcYv" x1="4" x2="18.255" y1="12.147" y2="12.147" gradientUnits="userSpaceOnUse"><stop class="sw_pnb_jw"/><stop offset="1" class="fqpgn-bey"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:lumio-background" /></template>
 <style>
@@ -26,11 +26,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M18.11 13.91A1.9 1.9 0 0 0 20 12a1.9 1.9 0 0 0-1.89-1.91A1.9 1.9 0 0 0 16.217 12a1.9 1.9 0 0 0 1.891 1.91");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .sn85jcbmw {
   d: path("m4 4.8l14.109 5.29v3.82L4 19.2z");
 }
@@ -38,6 +33,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
 .sw_pnb_jw {
   stop-color: var(--svg-color--f03f79, #f03f79);
   stop-opacity: 0;
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .umzjdybgx {

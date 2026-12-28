@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path fill="url(#SVGB6QO3dIX)" class="beea8ldsd"/><path fill="url(#SVGB6QO3dIX)" clip-rule="evenodd" class="nfq6txb4n"/><defs><linearGradient id="SVGB6QO3dIX" x1="7.179" x2="16.661" y1="4.607" y2="19.071" gradientUnits="userSpaceOnUse"><stop class="uvhtnccri"/><stop offset=".38" class="jrfu1k1kl"/><stop offset=".74" class="ebrro4btw"/><stop offset="1" class="ffhlweo6a"/></linearGradient></defs></g>`;
+const content = `<g class="ft5dv1b6b"><path fill="url(#SVGB6QO3dIX)" class="beea8ldsd"/><path fill="url(#SVGB6QO3dIX)" class="nfq6txb4n"/><defs><linearGradient id="SVGB6QO3dIX" x1="7.179" x2="16.661" y1="4.607" y2="19.071" gradientUnits="userSpaceOnUse"><stop class="uvhtnccri"/><stop offset=".38" class="jrfu1k1kl"/><stop offset=".74" class="ebrro4btw"/><stop offset="1" class="ffhlweo6a"/></linearGradient></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:cummies" /></template>
 <style>

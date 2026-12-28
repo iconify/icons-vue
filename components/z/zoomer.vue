@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="son3wiw0q"/><path class="x2tnckb5h"/><path class="tclb1btne"/><path class="dw_twybrf"/><path class="aqvlh6b0n"/><path class="wm9zgqbad"/><path class="bycihryvk"/><path class="hp4e6verx"/><path class="b1ttvub7c"/><path class="mn1rxcccp"/><path class="t-aohbn7c"/><path class="p6jb4-ogl"/><path clip-rule="evenodd" class="ix7e9k48w"/><path clip-rule="evenodd" class="pb88bdajz"/><path class="aykmen23j"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="son3wiw0q"/><path class="x2tnckb5h"/><path class="tclb1btne"/><path class="dw_twybrf"/><path class="aqvlh6b0n"/><path class="wm9zgqbad"/><path class="bycihryvk"/><path class="hp4e6verx"/><path class="b1ttvub7c"/><path class="mn1rxcccp"/><path class="t-aohbn7c"/><path class="p6jb4-ogl"/><path class="ix7e9k48w"/><path class="pb88bdajz"/><path class="aykmen23j"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:zoomer" /></template>
 <style>

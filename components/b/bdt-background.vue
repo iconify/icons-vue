@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGwwXOJmUT)" class="r4i437pya"/><path class="mludnnb0d"/><path class="qq_nqjb0p"/><path class="pyhipqc9s"/></g><defs><linearGradient id="SVGwwXOJmUT" x1="8" x2="19.547" y1="1.571" y2="12.965" gradientUnits="userSpaceOnUse"><stop class="agmr6_b_o"/><stop offset="1" class="s8jb17m6a"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGwwXOJmUT)" class="r4i437pya"/><path class="mludnnb0d"/><path class="qq_nqjb0p"/><path class="pyhipqc9s"/></g><defs><linearGradient id="SVGwwXOJmUT" x1="8" x2="19.547" y1="1.571" y2="12.965" gradientUnits="userSpaceOnUse"><stop class="agmr6_b_o"/><stop offset="1" class="s8jb17m6a"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:bdt-background" /></template>
 <style>
@@ -19,11 +19,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
 .mludnnb0d {
   fill: var(--svg-color--fff, #fff);
   d: path("M11.619 17.582c0 1.335-1.109 2.418-2.476 2.418c-1.368 0-2.477-1.083-2.477-2.418s1.11-2.42 2.477-2.42s2.476 1.084 2.476 2.42m5.714 0c0 1.335-1.108 2.418-2.476 2.418s-2.476-1.083-2.476-2.418s1.108-2.42 2.476-2.42s2.476 1.084 2.476 2.42m-6.857-9.125a2.4 2.4 0 0 0 1.143-2.039C11.619 5.083 10.51 4 9.143 4C7.775 4 6.666 5.083 6.666 6.418c0 .857.456 1.61 1.143 2.04v.007a.92.92 0 0 1 .001 1.488A2.42 2.42 0 0 0 6.666 12c0 1.336 1.108 2.419 2.476 2.419s2.476-1.083 2.476-2.419c0-.856-.456-1.617-1.143-2.046a.92.92 0 0 1-.381-.745c0-.304.15-.574.38-.744z");
-}
-
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
 }
 
 .pyhipqc9s {
@@ -42,6 +37,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
 
 .s8jb17m6a {
   stop-color: var(--svg-color--0c59aa, #0c59aa);
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 </style>

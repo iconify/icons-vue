@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path fill="url(#SVGraJvEbNj)" clip-rule="evenodd" class="h7zaeqb1j"/><defs><linearGradient id="SVGraJvEbNj" x1="4.659" x2="18.57" y1="10.364" y2="16.34" gradientUnits="userSpaceOnUse"><stop class="syhgycynn"/><stop offset=".35" class="kp1i5sb1z"/><stop offset=".48" class="q5kcf5nvs"/><stop offset=".79" class="ppcaokpxh"/><stop offset="1" class="bh0wvzbmf"/></linearGradient></defs></g>`;
+const content = `<g class="ft5dv1b6b"><path fill="url(#SVGraJvEbNj)" class="h7zaeqb1j"/><defs><linearGradient id="SVGraJvEbNj" x1="4.659" x2="18.57" y1="10.364" y2="16.34" gradientUnits="userSpaceOnUse"><stop class="syhgycynn"/><stop offset=".35" class="kp1i5sb1z"/><stop offset=".48" class="q5kcf5nvs"/><stop offset=".79" class="ppcaokpxh"/><stop offset="1" class="bh0wvzbmf"/></linearGradient></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:gora" /></template>
 <style>

@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGyXZNZIIB)" class="r4i437pya"/><path class="h5raevnys"/><path class="y7282-b-h"/></g><defs><linearGradient id="SVGyXZNZIIB" x1="9.132" x2="13.232" y1="10.936" y2="15.257" gradientUnits="userSpaceOnUse"><stop offset=".117" class="oxg89m8kg"/><stop offset=".188" class="n3i64cbbo"/><stop offset=".348" class="r6bsw0b0n"/><stop offset=".507" class="xb7n26a9b"/><stop offset=".662" class="ll1o_6blo"/><stop offset=".808" class="ef85f7rmq"/><stop offset="1" class="ddkoktb1k"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGyXZNZIIB)" class="r4i437pya"/><path class="h5raevnys"/><path class="y7282-b-h"/></g><defs><linearGradient id="SVGyXZNZIIB" x1="9.132" x2="13.232" y1="10.936" y2="15.257" gradientUnits="userSpaceOnUse"><stop offset=".117" class="oxg89m8kg"/><stop offset=".188" class="n3i64cbbo"/><stop offset=".348" class="r6bsw0b0n"/><stop offset=".507" class="xb7n26a9b"/><stop offset=".662" class="ll1o_6blo"/><stop offset=".808" class="ef85f7rmq"/><stop offset="1" class="ddkoktb1k"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:lightlink-background" /></template>
 <style>
@@ -37,17 +37,16 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
   stop-color: var(--svg-color--6978ff, #6978ff);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r4i437pya {
   d: path("M24 0H0v24h24z");
 }
 
 .r6bsw0b0n {
   stop-color: var(--svg-color--4da5ff, #4da5ff);
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .xb7n26a9b {

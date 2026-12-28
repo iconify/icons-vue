@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path class="kwuuvwbzr"/><path class="j2vm08btf"/><path class="hx-wg0rmp"/><path class="um9j8zb5t"/><path class="x_s37qsbu"/><path class="vml61eb5z"/><path class="t63cj6-qd"/><path class="oi1g1hjln"/><path class="bqi1jibht"/><path class="g6l0dyvlb"/><path class="ryh3pm-je"/><path class="q0s3lbkqz"/><path class="a8so40bff"/><path class="fums7ycpa"/><path class="la3pbs_2g"/><path class="rzhzi_bgs"/><path class="catztr67b"/><path class="mcumt5ofg"/><path clip-rule="evenodd" class="cfy9e-bbg"/><path class="vnazd8bih"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="kwuuvwbzr"/><path class="j2vm08btf"/><path class="hx-wg0rmp"/><path class="um9j8zb5t"/><path class="x_s37qsbu"/><path class="vml61eb5z"/><path class="t63cj6-qd"/><path class="oi1g1hjln"/><path class="bqi1jibht"/><path class="g6l0dyvlb"/><path class="ryh3pm-je"/><path class="q0s3lbkqz"/><path class="a8so40bff"/><path class="fums7ycpa"/><path class="la3pbs_2g"/><path class="rzhzi_bgs"/><path class="catztr67b"/><path class="mcumt5ofg"/><path class="cfy9e-bbg"/><path class="vnazd8bih"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:pooh" /></template>
 <style>

@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="l6lp5phyx"/><path class="ffcem0-zv"/><path class="h3yfprbek"/><path class="lhet4cupf"/><path class="k_n3mwbwa"/><path class="ncqucrbza"/><path class="ocqxonfcb"/><path class="t8q4ilg5p"/><path class="rri2xwc2j"/><path class="q-igh8a-v"/><path class="irp47qbwy"/><path class="e8qgp9blc"/><path class="wbeq78_9t"/><path class="lf2z1fbbi"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="l6lp5phyx"/><path class="ffcem0-zv"/><path class="h3yfprbek"/><path class="lhet4cupf"/><path class="k_n3mwbwa"/><path class="ncqucrbza"/><path class="ocqxonfcb"/><path class="t8q4ilg5p"/><path class="rri2xwc2j"/><path class="q-igh8a-v"/><path class="irp47qbwy"/><path class="e8qgp9blc"/><path class="wbeq78_9t"/><path class="lf2z1fbbi"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:symbiosis-background" /></template>
 <style>
@@ -62,11 +62,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("m14.729 5.425l.282.035l.084.108l.389.047l.946 1.24l-.046.403l.111.138l-.028.252l-.305-.036l-.085-.103l-.39-.047l-.935-1.238l.044-.399l-.099-.118zm1.749 4.865l-.281.033l-.083.11l-.39.046l-.946 1.24l.045.403l-.111.138l.028.252l.305-.037l.086-.102l.39-.047l.936-1.238l-.045-.399l.098-.119z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .q-igh8a-v {
   fill: var(--svg-color--000, #000);
   d: path("m9.64 13.305l-.006-.152l-.195-.198l-.2.21v.139l-.224.236l-.05.052v2.025l-.12.12h-1.96l-.116-.12v-.406l-.278-.286H6.1l-.267.286v.406l.267.277h.392l.127.13v.406l.267.276h1.96l.276-.276v-.406l.126-.13h.394l.266-.277v-2.026zm7.858-1.935h.392l.268.292v.39l-.268.291h-.392l-.282-.291v-.39z");
@@ -75,6 +70,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
 .rri2xwc2j {
   fill: var(--svg-color--000, #000);
   d: path("m6.341 12.075l-.203.205l-.003.137l-.281.284l-.022 1.813l.274.291l-.006.18l.171.147l.22-.185l.006-.135l.282-.283l.015-1.807l-.27-.288l.009-.156zM4 10.18l.049.405l1.387 1.11l.39-.052l.136.114l.242-.032l-.038-.315l-.1-.086l-.048-.404l-1.386-1.1l-.385.05z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .t8q4ilg5p {

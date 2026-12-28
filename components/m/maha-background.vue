@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGBFX6Nb1N)" class="r4i437pya"/><path class="v04adj8yv"/><path class="rkfsj7_ia"/><path class="ux7i1i6pi"/></g><defs><linearGradient id="SVGBFX6Nb1N" x1="6.953" x2="17.249" y1="17.148" y2="7.056" gradientUnits="userSpaceOnUse"><stop class="jgo7d11uo"/><stop offset=".581" class="iqxmv802c"/><stop offset="1" class="od66jbbkx"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGBFX6Nb1N)" class="r4i437pya"/><path class="v04adj8yv"/><path class="rkfsj7_ia"/><path class="ux7i1i6pi"/></g><defs><linearGradient id="SVGBFX6Nb1N" x1="6.953" x2="17.249" y1="17.148" y2="7.056" gradientUnits="userSpaceOnUse"><stop class="jgo7d11uo"/><stop offset=".581" class="iqxmv802c"/><stop offset="1" class="od66jbbkx"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:maha-background" /></template>
 <style>
@@ -24,11 +24,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
   stop-color: var(--svg-color--fb0078, #fb0078);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r4i437pya {
   d: path("M24 0H0v24h24z");
 }
@@ -36,6 +31,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
 .rkfsj7_ia {
   fill: var(--svg-color--fff, #fff);
   d: path("M10.499 16.587q-.08 0-.159-.008l-.756 1.063l.571.41l1.382-1.936a1.37 1.37 0 0 1-1.038.471m2.997 0q.08 0 .16-.01l.755 1.064l-.57.411l-1.376-1.934a1.35 1.35 0 0 0 1.031.469");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .ux7i1i6pi {

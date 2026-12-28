@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="n8olwzb0s"/><path class="lprn4keyf"/><path class="yi0udkbbu"/><path class="u5sh02x2v"/><path class="btifkbcmh"/><path class="b0tzz9byd"/><path class="rs0oceb2q"/><path class="hiu12zblz"/><path class="n5e2sycru"/><path class="f3y734w3s"/><path class="ewxxrub1d"/><path clip-rule="evenodd" class="isyhkdbji"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="n8olwzb0s"/><path class="lprn4keyf"/><path class="yi0udkbbu"/><path class="u5sh02x2v"/><path class="btifkbcmh"/><path class="b0tzz9byd"/><path class="rs0oceb2q"/><path class="hiu12zblz"/><path class="n5e2sycru"/><path class="f3y734w3s"/><path class="ewxxrub1d"/><path class="isyhkdbji"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:cmos-background" /></template>
 <style>
@@ -58,14 +58,13 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M24 0H0v24h24z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .rs0oceb2q {
   fill: var(--svg-color--fff, #fff);
   d: path("m16.188 13.83l.028.457q.001.023-.011.043a.07.07 0 0 1-.036.027a.1.1 0 0 1-.033.005a.25.25 0 0 0-.122.019a.03.03 0 0 0-.019.014l-.17.344a.16.16 0 0 0-.018.089l.019.193c0 .033.014.038.028.01q.14-.242.287-.462c.038-.056.094-.113.137-.183q.012-.023.033-.01l.014.01l.009.014v.018l-.866 1.346c-.014.024-.037.033-.061.02l-.014-.005l-.01-.005v-.024c.17-.277.283-.451.33-.517c.047-.062.047-.118.019-.165a.1.1 0 0 1-.01-.038l-.028-.25c0-.008 0-.023.01-.032a.2.2 0 0 1 .051-.056l.012-.01l.007-.014c.01-.061.057-.104.075-.141l.057-.118a.06.06 0 0 0-.012-.04a.06.06 0 0 0-.035-.021a.15.15 0 0 0-.095.019a.05.05 0 0 0-.028.047a1 1 0 0 1-.004.193q-.035.141-.061 0l-.038-.202a.05.05 0 0 0-.033-.038a.05.05 0 0 0-.052.014a.1.1 0 0 0-.019.061l-.01.033l-.357.63a.4.4 0 0 1-.202.189l-.014.005a.03.03 0 0 1-.028-.015l-.005-.018c-.01-.236 0-.405-.118-.622c-.01-.009-.019-.014-.028-.004l-.042.004a.05.05 0 0 1-.038-.028a.05.05 0 0 1 .005-.047a1 1 0 0 0 .103-.141a.05.05 0 0 0 .01-.06a.05.05 0 0 0-.057-.02c-.066.005-.127.024-.198.024a70 70 0 0 1-1.388-.02c-.01-.009-.01-.013 0-.023l.01-.023l.31-.189a1 1 0 0 0 .245-.188c.165-.17.348-.334.461-.546c.052-.094.113-.17.165-.263a.1.1 0 0 1 .094-.047c.325.033.668.113.97.263c.075.038.155.061.225.104c.193.113.377.245.546.386z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .u5sh02x2v {

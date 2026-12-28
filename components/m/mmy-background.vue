@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="q05m0lhkr"/><path class="kau13wp6h"/><path class="zi9c7gbde"/><path class="jvg5kb7ne"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="q05m0lhkr"/><path class="kau13wp6h"/><path class="zi9c7gbde"/><path class="jvg5kb7ne"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:mmy-background" /></template>
 <style>
@@ -22,14 +22,13 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M9.267 18.364s.782-.52 2.453-.52c1.667 0 2.45.52 2.45.52s-.228.285-.503.365c-.276.089-.64.009-1.098.324c-.458.311-.849.28-.849.28s-.395.031-.853-.28c-.453-.316-.822-.24-1.098-.324c-.276-.08-.502-.365-.502-.365m1.871-11.333c-.476-.027-1.147.026-1.547-.111c-.689-.236-.8-.471-1.378-.356c-.426.089-.528.409-.568.738c1.026-.178 1.617.053 1.617.053c-1.48.151-1.977.538-2.009.565a.4.4 0 0 0-.097.115c-.045.102-.01.134 0 .33c2.053-.605 3.689-.183 3.689-.183c-1.46 0-2.902.313-4.232.915l.196.667c1.231-.431 1.924-.124 1.924-.124a9 9 0 0 0-2.106.79l.124.312c-.284.209-.52 1-.52 1c-.07-.427.21-1.018.21-1.018c-.579.036-.8.57-.8 1.009c0 .444.297.947.652 1.271c.356.325.436.685.436.685c.267-.712-.253-.774-.111-1.623c.142-.844 1.195-1.297 1.195-1.297a4 4 0 0 0-.657-.09c.453-.07.769-.773 3.573.992c2.805 1.769 4.542-.018 5.476-.56c.275.222.564.542.635.955c.142.85-.382.907-.111 1.623c0 0 .08-.356.436-.685c.355-.324.653-.826.653-1.271s-.222-.978-.8-1.009c0 0 .28.591.209 1.022c0 0-.245-.826-.533-1.022l.15-.373l-.142-.102c-2-1.174-4.982-1.13-4.982-1.13c2.89-.244 4.934.658 4.934.658l.168-.68l-.524-.244s.022-.489-.062-.667c-.05-.102-.2-.204-.311-.27c-1.09-.463-2.96-.56-2.96-.56c1.666-.152 2.493-.054 2.826.013c-.058-.338-.209-.845-.582-.916a1.04 1.04 0 0 0-.569.013a1.34 1.34 0 0 0-.533-.377c-.302-.09-.711-.005-1.213-.356c-.503-.347-.938-.311-.938-.311s-.436-.036-.938.311c-.507.351-.911.267-1.213.356c-.303.093-.556.4-.556.4s.609.408 1.889.542");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .q05m0lhkr {
   fill: var(--svg-color--03f5ae, #03f5ae);
   d: path("M24 0H0v24h24z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .zi9c7gbde {

@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="e4-71303i"/><path class="lpok9zbli"/><path fill="url(#SVGffHZJdTN)" class="c6i83ab9s"/><path class="qchhxhvpe"/><path class="vehnvacia"/><path class="cnobq6g6y"/><path class="pdsrarbwp"/><path class="gvj6il7mn"/><path class="dmto3s7fr"/><path class="lbm-r9fmb"/><path fill="url(#SVGS6Xy8cIY)" class="dq7tj9-yk"/></g><defs><linearGradient id="SVGffHZJdTN" x1="11.999" x2="11.999" y1="4.003" y2="20" gradientUnits="userSpaceOnUse"><stop class="bvebkkajd"/><stop offset=".45" class="frex3sfke"/><stop offset="1" class="or_j_vb6y"/></linearGradient><linearGradient id="SVGS6Xy8cIY" x1="12" x2="12" y1="7.765" y2="16.706" gradientUnits="userSpaceOnUse"><stop offset=".04" class="ab016xb6y"/><stop offset=".54" class="duewmdxae"/><stop offset="1" class="gjd60-bws"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="e4-71303i"/><path class="lpok9zbli"/><path fill="url(#SVGffHZJdTN)" class="c6i83ab9s"/><path class="qchhxhvpe"/><path class="vehnvacia"/><path class="cnobq6g6y"/><path class="pdsrarbwp"/><path class="gvj6il7mn"/><path class="dmto3s7fr"/><path class="lbm-r9fmb"/><path fill="url(#SVGS6Xy8cIY)" class="dq7tj9-yk"/></g><defs><linearGradient id="SVGffHZJdTN" x1="11.999" x2="11.999" y1="4.003" y2="20" gradientUnits="userSpaceOnUse"><stop class="bvebkkajd"/><stop offset=".45" class="frex3sfke"/><stop offset="1" class="or_j_vb6y"/></linearGradient><linearGradient id="SVGS6Xy8cIY" x1="12" x2="12" y1="7.765" y2="16.706" gradientUnits="userSpaceOnUse"><stop offset=".04" class="ab016xb6y"/><stop offset=".54" class="duewmdxae"/><stop offset="1" class="gjd60-bws"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:shdw-background" /></template>
 <style>
@@ -84,14 +84,13 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M13.384 13.322a1.214 1.214 0 1 1 0-2.428a1.214 1.214 0 0 1 0 2.428");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .qchhxhvpe {
   fill: var(--svg-color--4c4e4d, #4c4e4d);
   d: path("M10.71 13.322a1.214 1.214 0 1 0 0-2.428a1.214 1.214 0 0 0 0 2.428");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .vehnvacia {

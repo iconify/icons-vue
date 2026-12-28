@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="ivtagt0pv"/><path class="uqriog9iw"/><path class="rta1nsf3m"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="ivtagt0pv"/><path class="uqriog9iw"/><path class="rta1nsf3m"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:soroswap-background" /></template>
 <style>
@@ -17,14 +17,13 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M24 0H0v24h24z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .rta1nsf3m {
   fill: var(--svg-color--86d, #86d);
   d: path("M6.784 14.513q.124.01.253.016q.49.027 1.03.02c1.283-.011 2.76-.154 4.283-.418a30 30 0 0 0 1.873-.383a.19.19 0 0 0 .144-.217l-.046-.257a.193.193 0 0 0-.236-.151a28 28 0 0 1-1.047.23q-.396.078-.801.15c-1.64.283-3.22.424-4.547.408a15 15 0 0 1-.961-.043c-1.56-.127-2.038-.486-2.074-.683c-.035-.197.29-.695 1.71-1.339a5.2 5.2 0 0 0 .085 1.028q.025.14.057.274a.19.19 0 0 0 .174.144l.503.034a.19.19 0 0 0 .201-.235a4.6 4.6 0 0 1-.15-.991a4.6 4.6 0 0 1 .149-1.341q.095-.355.243-.686a4.7 4.7 0 0 1 3.505-2.715a4.77 4.77 0 0 1 4.184 1.318a.2.2 0 0 0 .14.057l.642-.007c.163-.002.251-.189.147-.311a5.64 5.64 0 0 0-5.264-1.896a5.56 5.56 0 0 0-4.41 3.93a5 5 0 0 0-.147.674q-.12.049-.233.1c-1.568.691-2.3 1.389-2.178 2.073s1.054 1.092 2.769 1.216Z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .uqriog9iw {

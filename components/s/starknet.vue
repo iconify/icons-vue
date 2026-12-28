@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path clip-rule="evenodd" class="bne7rrifs"/><path clip-rule="evenodd" class="t2_nn0csc"/><path fill="url(#SVGqCGk2b6F)" clip-rule="evenodd" class="wwwm9eida"/><path clip-rule="evenodd" class="iuxmlr5yd"/><path clip-rule="evenodd" class="g-pmzob0v"/><defs><linearGradient id="SVGqCGk2b6F" x1="20.903" x2="-13.607" y1="3.792" y2="13.742" gradientUnits="userSpaceOnUse"><stop class="l996otjri"/><stop offset="1" class="ag4da7bfb"/></linearGradient></defs></g>`;
+const content = `<g class="ft5dv1b6b"><path class="bne7rrifs"/><path class="t2_nn0csc"/><path fill="url(#SVGqCGk2b6F)" class="wwwm9eida"/><path class="iuxmlr5yd"/><path class="g-pmzob0v"/><defs><linearGradient id="SVGqCGk2b6F" x1="20.903" x2="-13.607" y1="3.792" y2="13.742" gradientUnits="userSpaceOnUse"><stop class="l996otjri"/><stop offset="1" class="ag4da7bfb"/></linearGradient></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:starknet" /></template>
 <style>

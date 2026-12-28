@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="lpshjn74f"><path class="uhdzzi5da"/><path class="kc1oxn7jv"/><path clip-rule="evenodd" class="hjh3eyhmm"/><path class="vi26dtbku"/><path clip-rule="evenodd" class="qhyeisala"/><path class="fkfj0tust"/><path class="g2fnevbzn"/><path class="u-lnl_v3n"/><path class="iz5gbjb8n"/><path class="wbln00blf"/><path class="odier-8_n"/></g>`;
+const content = `<g class="lpshjn74f"><path class="uhdzzi5da"/><path class="kc1oxn7jv"/><path class="hjh3eyhmm"/><path class="vi26dtbku"/><path class="qhyeisala"/><path class="fkfj0tust"/><path class="g2fnevbzn"/><path class="u-lnl_v3n"/><path class="iz5gbjb8n"/><path class="wbln00blf"/><path class="odier-8_n"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:obsr" /></template>
 <style>

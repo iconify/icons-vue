@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="ck5imib7n"/><path fill="url(#SVGWTgywcDA)" class="x4gbnkbgi"/><path fill="url(#SVGWFYbYiue)" clip-rule="evenodd" class="z1g5bgbew"/></g><defs><linearGradient id="SVGWTgywcDA" x1="16.706" x2="7.294" y1="6.588" y2="17.647" gradientUnits="userSpaceOnUse"><stop class="q46w5xbaf"/><stop offset="1" class="sqeir4bkd"/></linearGradient><linearGradient id="SVGWFYbYiue" x1="14.589" x2="4.236" y1="6.353" y2="13.411" gradientUnits="userSpaceOnUse"><stop class="idq_nd_ga"/><stop offset="1" class="qc0ftvbii"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="ck5imib7n"/><path fill="url(#SVGWTgywcDA)" class="x4gbnkbgi"/><path fill="url(#SVGWFYbYiue)" class="z1g5bgbew"/></g><defs><linearGradient id="SVGWTgywcDA" x1="16.706" x2="7.294" y1="6.588" y2="17.647" gradientUnits="userSpaceOnUse"><stop class="q46w5xbaf"/><stop offset="1" class="sqeir4bkd"/></linearGradient><linearGradient id="SVGWFYbYiue" x1="14.589" x2="4.236" y1="6.353" y2="13.411" gradientUnits="userSpaceOnUse"><stop class="idq_nd_ga"/><stop offset="1" class="qc0ftvbii"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:scar-background" /></template>
 <style>
@@ -26,11 +26,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   stop-color: var(--svg-color--fdfcfd, #fdfcfd);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .q46w5xbaf {
   stop-color: var(--svg-color--878585, #878585);
 }
@@ -41,6 +36,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
 
 .sqeir4bkd {
   stop-color: var(--svg-color--010101, #010101);
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .x4gbnkbgi {

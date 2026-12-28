@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGu1BOjc8c)" class="r4i437pya"/><path class="yl0u1dbyu"/><path class="sw3y28b3b"/></g><defs><linearGradient id="SVGu1BOjc8c" x1="4.613" x2="19.665" y1="11.611" y2="11.66" gradientUnits="userSpaceOnUse"><stop class="or8levbmg"/><stop offset="1" class="h39z6w05y"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGu1BOjc8c)" class="r4i437pya"/><path class="yl0u1dbyu"/><path class="sw3y28b3b"/></g><defs><linearGradient id="SVGu1BOjc8c" x1="4.613" x2="19.665" y1="11.611" y2="11.66" gradientUnits="userSpaceOnUse"><stop class="or8levbmg"/><stop offset="1" class="h39z6w05y"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:fps-background" /></template>
 <style>
@@ -20,11 +20,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
   stop-color: var(--svg-color--aa32f2, #aa32f2);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r4i437pya {
   d: path("M24 0H0v24h24z");
 }
@@ -32,6 +27,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
 .sw3y28b3b {
   fill: var(--svg-color--fff, #fff);
   d: path("M9.244 14.531a1.02 1.02 0 0 0 1.004-1.031a1.02 1.02 0 0 0-1.004-1.031A1.02 1.02 0 0 0 8.239 13.5a1.02 1.02 0 0 0 1.005 1.031m6.399-1.035a1.02 1.02 0 0 1-1.005 1.03a1.02 1.02 0 0 1-1.004-1.03a1.02 1.02 0 0 1 1.005-1.027a1.023 1.023 0 0 1 1.004 1.027");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .yl0u1dbyu {

@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="xd37n8bzj"/><path fill="url(#SVG7EScP4mf)" clip-rule="evenodd" class="zcu5zfb-s"/><path fill="url(#SVGad4kEdvV)" clip-rule="evenodd" class="wemcupo_i"/><path fill="url(#SVGMLFnceRo)" clip-rule="evenodd" class="pas5n5bnx"/><path fill="url(#SVGF7eYRb1E)" clip-rule="evenodd" class="hoa076bgh"/><path fill="url(#SVGHvSigb0M)" clip-rule="evenodd" class="x78pf5k0a"/></g><defs><linearGradient id="SVG7EScP4mf" x1="6.05" x2="18.061" y1="6.896" y2="16.164" gradientUnits="userSpaceOnUse"><stop class="wr1fd059m"/><stop offset="1" class="yq0k8w5lc"/></linearGradient><linearGradient id="SVGad4kEdvV" x1="12.305" x2="15.685" y1="10.818" y2="11.691" gradientUnits="userSpaceOnUse"><stop class="wr1fd059m"/><stop offset="1" class="yq0k8w5lc"/></linearGradient><linearGradient id="SVGMLFnceRo" x1="10.721" x2="13.671" y1="9.867" y2="13.573" gradientUnits="userSpaceOnUse"><stop class="wr1fd059m"/><stop offset="1" class="yq0k8w5lc"/></linearGradient><linearGradient id="SVGF7eYRb1E" x1="10.491" x2="13.91" y1="10.807" y2="11.7" gradientUnits="userSpaceOnUse"><stop class="wr1fd059m"/><stop offset="1" class="yq0k8w5lc"/></linearGradient><linearGradient id="SVGHvSigb0M" x1="11.447" x2="13.341" y1="11.158" y2="11.574" gradientUnits="userSpaceOnUse"><stop class="wr1fd059m"/><stop offset="1" class="yq0k8w5lc"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="xd37n8bzj"/><path fill="url(#SVG7EScP4mf)" class="zcu5zfb-s"/><path fill="url(#SVGad4kEdvV)" class="wemcupo_i"/><path fill="url(#SVGMLFnceRo)" class="pas5n5bnx"/><path fill="url(#SVGF7eYRb1E)" class="hoa076bgh"/><path fill="url(#SVGHvSigb0M)" class="x78pf5k0a"/></g><defs><linearGradient id="SVG7EScP4mf" x1="6.05" x2="18.061" y1="6.896" y2="16.164" gradientUnits="userSpaceOnUse"><stop class="wr1fd059m"/><stop offset="1" class="yq0k8w5lc"/></linearGradient><linearGradient id="SVGad4kEdvV" x1="12.305" x2="15.685" y1="10.818" y2="11.691" gradientUnits="userSpaceOnUse"><stop class="wr1fd059m"/><stop offset="1" class="yq0k8w5lc"/></linearGradient><linearGradient id="SVGMLFnceRo" x1="10.721" x2="13.671" y1="9.867" y2="13.573" gradientUnits="userSpaceOnUse"><stop class="wr1fd059m"/><stop offset="1" class="yq0k8w5lc"/></linearGradient><linearGradient id="SVGF7eYRb1E" x1="10.491" x2="13.91" y1="10.807" y2="11.7" gradientUnits="userSpaceOnUse"><stop class="wr1fd059m"/><stop offset="1" class="yq0k8w5lc"/></linearGradient><linearGradient id="SVGHvSigb0M" x1="11.447" x2="13.341" y1="11.158" y2="11.574" gradientUnits="userSpaceOnUse"><stop class="wr1fd059m"/><stop offset="1" class="yq0k8w5lc"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:ame-chain-background" /></template>
 <style>
@@ -22,8 +22,7 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("m12 9.973l-1.725.928l.702.383L12 10.739l1.026.544l.702-.382z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 

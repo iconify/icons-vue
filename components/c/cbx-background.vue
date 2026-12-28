@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="mumfproca"/><path class="hrhvwcbxw"/><path clip-rule="evenodd" class="ul2sbdcxv"/><path class="mp0p8-epl"/><path class="cx066gbeg"/><path class="rawk87hwj"/><path class="qsn1dcc_p"/><path class="h-dv6ec5o"/><path class="gh_b_acez"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="mumfproca"/><path class="hrhvwcbxw"/><path class="ul2sbdcxv"/><path class="mp0p8-epl"/><path class="cx066gbeg"/><path class="rawk87hwj"/><path class="qsn1dcc_p"/><path class="h-dv6ec5o"/><path class="gh_b_acez"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:cbx-background" /></template>
 <style>
@@ -42,11 +42,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M24 0H0v24h24z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .qsn1dcc_p {
   fill: var(--svg-color--f0f3fa, #f0f3fa);
   d: path("M15.879 9.527c.363-.19 1.28-.393 2.05.194a2.21 2.21 0 0 1 .859 1.813c-.364.189-1.28.456-2.051-.15a2.28 2.28 0 0 1-.858-1.862z");
@@ -55,6 +50,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
 .rawk87hwj {
   fill: var(--svg-color--f8d45c, #f8d45c);
   d: path("M8.113 18.06c-.17.082-.495.358-.475.756c.019.397.32.61.475.698c.17-.082.518-.34.494-.747c-.029-.402-.33-.616-.494-.708m-.96-1.43c-.078-.17-.34-.51-.742-.51c-.398 0-.62.29-.713.436c.078.18.325.543.728.534s.63-.296.727-.46");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .ul2sbdcxv {

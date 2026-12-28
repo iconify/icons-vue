@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="ypjl1rb6b"/><path class="d38l4c_id"/><path class="mg0m-7bua"/><path class="mgo0l9ojs"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="ypjl1rb6b"/><path class="d38l4c_id"/><path class="mg0m-7bua"/><path class="mgo0l9ojs"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:atpay-background" /></template>
 <style>
@@ -27,8 +27,7 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M19.972 9.52a.21.21 0 0 1-.05.215l-4.95 4.84l-.285.28l-.835.814a2.595 2.595 0 0 1-3.61 0l-.965-.95l1.35-1.32l.975.955c.25.25.65.25.9 0l6.675-6.524c.33.525.6 1.095.8 1.69z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 

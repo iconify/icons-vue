@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="i7oghqbjc"/><path class="pxwgc7btu"/><path class="kavtlccly"/><path class="q0xpwm-ui"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="i7oghqbjc"/><path class="pxwgc7btu"/><path class="kavtlccly"/><path class="q0xpwm-ui"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:gswift-background" /></template>
 <style>
@@ -27,14 +27,13 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("m4 16.4l5-5.377l1 .489l-1.5 1.711L11.252 12l1.248.732z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .q0xpwm-ui {
   fill: var(--svg-color--fff, #fff);
   d: path("m15.876 11.572l-.912-.988l-.464.192l-.28-.268l1.28 1.248z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 </style>

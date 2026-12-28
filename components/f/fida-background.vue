@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="e04xsnbce"/><path class="zlreewvwc"/><path clip-rule="evenodd" class="l4mgn3bow"/><path class="do9xlxrbx"/><path class="i2k8y279u"/><path class="ktaqf-d5q"/><path clip-rule="evenodd" class="sqjyw093f"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="e04xsnbce"/><path class="zlreewvwc"/><path class="l4mgn3bow"/><path class="do9xlxrbx"/><path class="i2k8y279u"/><path class="ktaqf-d5q"/><path class="sqjyw093f"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:fida-background" /></template>
 <style>
@@ -38,15 +38,14 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M8.21 9.907L12 7.789l3.79 2.118v4.19L12 16.21l-3.79-2.114zm.422.185L12 8.21l3.368 1.882v3.722l-3.364 1.975l-3.372-1.975z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .sqjyw093f {
   fill: var(--svg-color--fff, #fff);
   fill-rule: evenodd;
   d: path("M4.842 8.021L12 4l7.158 4.021v7.962L12 20l-7.158-4.017zm.421.19L12 4.42l6.737 3.79v7.579L12 19.579l-6.737-3.79z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .zlreewvwc {

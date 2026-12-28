@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGh7UOEbiz)" class="r4i437pya"/><path class="pp6v-oblh"/><path class="e3i5z4baf"/></g><defs><linearGradient id="SVGh7UOEbiz" x1="5.961" x2="10.582" y1="8.667" y2="19.021" gradientUnits="userSpaceOnUse"><stop class="lrxp2fb9w"/><stop offset=".13" class="mgur39bvh"/><stop offset=".258" class="ss2ufhbeu"/><stop offset=".376" class="f9cro4egm"/><stop offset=".492" class="eojwqixaj"/><stop offset=".612" class="zgxo820li"/><stop offset=".731" class="ahe1014pz"/><stop offset=".829" class="bdukn1b5f"/><stop offset="1" class="l77ol0bwj"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGh7UOEbiz)" class="r4i437pya"/><path class="pp6v-oblh"/><path class="e3i5z4baf"/></g><defs><linearGradient id="SVGh7UOEbiz" x1="5.961" x2="10.582" y1="8.667" y2="19.021" gradientUnits="userSpaceOnUse"><stop class="lrxp2fb9w"/><stop offset=".13" class="mgur39bvh"/><stop offset=".258" class="ss2ufhbeu"/><stop offset=".376" class="f9cro4egm"/><stop offset=".492" class="eojwqixaj"/><stop offset=".612" class="zgxo820li"/><stop offset=".731" class="ahe1014pz"/><stop offset=".829" class="bdukn1b5f"/><stop offset="1" class="l77ol0bwj"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:swap-background" /></template>
 <style>
@@ -50,17 +50,16 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
   d: path("M8 9.881v.92L10.8 8.8L8 7v.818a4.4 4.4 0 0 0 .4 8.782c1.008 0 2.4-.355 3.2-1.2c1-1.154 2.192-4.062 2.192-4.062l-3.57 2.315a2.302 2.302 0 0 1-3.703-.36A2.3 2.3 0 0 1 8 9.882");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r4i437pya {
   d: path("M24 0H0v24h24z");
 }
 
 .ss2ufhbeu {
   stop-color: var(--svg-color--0084f6, #0084f6);
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .zgxo820li {

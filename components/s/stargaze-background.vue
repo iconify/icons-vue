@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="icfg452kz"/><path class="n9wlbmbmg"/><path class="wgpfh6n9g"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="icfg452kz"/><path class="n9wlbmbmg"/><path class="wgpfh6n9g"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:stargaze-background" /></template>
 <style>
@@ -22,8 +22,7 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M8.96 10.21a.24.24 0 0 0-.258-.316l-4.493.64a.24.24 0 0 0-.142.405l3.2 3.303a.236.236 0 0 0 .336.011a.24.24 0 0 0 .064-.105zm-1.632 9.25a.235.235 0 0 0 .334.282l4.202-1.995a.24.24 0 0 1 .198 0l4.39 1.99a.24.24 0 0 0 .324-.296c-.828-2.494-1.576-4.96-2.376-7.448a.235.235 0 0 0-.423-.048l-1.774 3.181a.24.24 0 0 1-.212.123h-.075a.24.24 0 0 1-.207-.128l-1.722-3.166a.24.24 0 0 0-.207-.127h-.024a.24.24 0 0 0-.23.17a217 217 0 0 0-2.198 7.462m8.972-5.383a.235.235 0 0 0 .396.094l3.233-3.232a.241.241 0 0 0-.137-.41l-4.47-.625a.24.24 0 0 0-.263.31z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 

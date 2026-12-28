@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="eqxlnjb7n"/><path class="wy1xe0vas"/><path fill="url(#SVGCbF2yAVD)" class="ne86m8ypz"/><path class="cmzm74byv"/></g><defs><linearGradient id="SVGCbF2yAVD" x1="11.898" x2="11.898" y1="4.471" y2="16.035" gradientUnits="userSpaceOnUse"><stop class="m7lkmjbog"/><stop offset="1" class="d_ccwpbtt"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="eqxlnjb7n"/><path class="wy1xe0vas"/><path fill="url(#SVGCbF2yAVD)" class="ne86m8ypz"/><path class="cmzm74byv"/></g><defs><linearGradient id="SVGCbF2yAVD" x1="11.898" x2="11.898" y1="4.471" y2="16.035" gradientUnits="userSpaceOnUse"><stop class="m7lkmjbog"/><stop offset="1" class="d_ccwpbtt"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:xsushi-background" /></template>
 <style>
@@ -39,8 +39,7 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M19.794 11.951a5 5 0 0 0-.143-.371c-.62-1.464-2.083-3.2-4.075-4.656c-2-1.45-4.076-2.305-5.644-2.436c-1.137-.093-2.015.193-2.47.84l-3.128 4.44c-.455.648-.44 1.588.015 2.653c.415.967 1.19 2.053 2.246 3.096a2 2 0 0 0 .28-.045c.563-.128 1.101-.635 1.639-1.141c.693-.653 1.382-1.302 2.111-1.126c.511.115.918.664 1.335 1.228c.176.238.355.48.544.692c.606.713 1.273 1.024 1.947.877c.77-.154 1.358-.843 1.903-1.62c-1.344-.31-2.938-1.066-4.483-2.193C9.97 10.801 8.568 9.16 7.97 7.756c-.356-.833-.432-1.565-.091-2.081l.015-.031c.364-.516 1.083-.686 1.993-.61c1.491.124 3.47.95 5.37 2.337c1.907 1.385 3.307 3.024 3.907 4.419l.09.007c.215.023.392.077.54.154");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 

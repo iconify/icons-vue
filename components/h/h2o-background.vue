@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="ifakt_yxe"/><path clip-rule="evenodd" class="g66q75bca"/><path class="fjg93gpxw"/><path clip-rule="evenodd" class="jwqx-pblu"/><path class="v49fzcbqj"/><path class="rbm7e3e4i"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="ifakt_yxe"/><path class="g66q75bca"/><path class="fjg93gpxw"/><path class="jwqx-pblu"/><path class="v49fzcbqj"/><path class="rbm7e3e4i"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:h2o-background" /></template>
 <style>
@@ -34,15 +34,14 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M18.703 15.028c.718 0 1.297-.778 1.297-1.73c0-.951-.58-1.73-1.297-1.73c-.718 0-1.298.779-1.298 1.73c0 .952.58 1.73 1.298 1.73m0-.432c.475 0 .864-.58.864-1.298s-.389-1.297-.864-1.297c-.476 0-.865.58-.865 1.297c0 .718.389 1.298.865 1.298");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .rbm7e3e4i {
   fill: var(--svg-color--fff, #fff);
   d: path("m9.837 14.656l.06-.58a2.5 2.5 0 0 1-2.21 1.354c-1.841.017-2.72-1.92-1.785-3.365A8.8 8.8 0 0 1 7.978 9.99l-.835-1.198q-.373.744-.796 1.462c-.363.614-.774 1.081-1.137 1.492c-.242.277-.463.528-.636.783a4 4 0 0 0-.195 1.994l.005.013c.683 1.755 2.508 2.4 3.957 1.665a3.55 3.55 0 0 0 1.492-1.544z");
   opacity: var(--svg-opacity--0-4, 0.4);
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .v49fzcbqj {

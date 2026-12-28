@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="m_5tqpb2j"/><path class="z-gr_8beq"/><path class="bmnzbtbnc"/><path class="liq4z7wjt"/><path class="ie4nnc-ev"/><path class="f6wbkybhm"/><path class="jvqnsobuy"/><path class="kop41zb_v"/><path class="tzzluyqkh"/><path class="cv9zeib4w"/><path class="hg4z_ybkv"/><path class="ttkxod38w"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="m_5tqpb2j"/><path class="z-gr_8beq"/><path class="bmnzbtbnc"/><path class="liq4z7wjt"/><path class="ie4nnc-ev"/><path class="f6wbkybhm"/><path class="jvqnsobuy"/><path class="kop41zb_v"/><path class="tzzluyqkh"/><path class="cv9zeib4w"/><path class="hg4z_ybkv"/><path class="ttkxod38w"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:moon-background" /></template>
 <style>
@@ -62,8 +62,7 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M9.905 4.819a.8.8 0 0 1 .692-.678c.33-.085 1.332-.221 2.65-.08c.253.033.724.226.78.734a7.5 7.5 0 0 1 2.306 1.101c.236-.14.678-.254 1.12.189c.302.263 1.101 1.115 1.897 2.428c.165.282.343.927-.189 1.275a7.5 7.5 0 0 1 .311 2.758c.259.127.588.41.518.87c-.02.32-.203 1.224-.763 2.301a.88.88 0 0 1-.974.4a7.5 7.5 0 0 1-1.2 1.398c.113.264.165.762-.324 1.097a9.1 9.1 0 0 1-2.542 1.27c-.282.08-.884.094-1.152-.485a7.6 7.6 0 0 1-1.398.062c-.236.574-.875.583-1.186.508a10.8 10.8 0 0 1-2.87-1.186a.904.904 0 0 1-.457-1.12a7.8 7.8 0 0 1-1.19-1.294c-.598.165-.994-.339-1.12-.63c-.41-.956-.68-1.966-.8-2.998c-.08-.58.244-.88.512-1.003a7.6 7.6 0 0 1 .452-2.324c-.41-.353-.273-.885-.141-1.125a9.3 9.3 0 0 1 1.717-2.184c.386-.376.8-.282 1.036-.14c.7-.514 1.483-.9 2.315-1.144");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 

@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="p3rm82mjj"/><path clip-rule="evenodd" class="s5yg9ibdd"/><path class="o20do-91m"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="p3rm82mjj"/><path class="s5yg9ibdd"/><path class="o20do-91m"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:swash-background" /></template>
 <style>
@@ -22,15 +22,14 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M24 0H0v24h24z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .s5yg9ibdd {
   fill: var(--svg-color--fff, #fff);
   fill-rule: evenodd;
   d: path("M15.61 5.982a.496.496 0 1 0 0 .992a.496.496 0 0 0 0-.992m-2.477.496a2.478 2.478 0 1 1 4.956 0a2.478 2.478 0 0 1-4.956 0M12 11.504a.496.496 0 1 0 0 .992a.496.496 0 0 0 0-.992m-1.752-1.256a2.478 2.478 0 1 1 3.504 3.504a2.478 2.478 0 0 1-3.504-3.504M8.39 17.026a.496.496 0 1 0 0 .992a.496.496 0 0 0 0-.992M6.637 15.77a2.478 2.478 0 1 1 3.504 3.504a2.478 2.478 0 0 1-3.504-3.504");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 </style>

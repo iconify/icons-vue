@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="ui2_sjbrc"/><path clip-rule="evenodd" class="ngzif1ynv"/><path clip-rule="evenodd" class="m1fqhjdws"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="ui2_sjbrc"/><path class="ngzif1ynv"/><path class="m1fqhjdws"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:aquarius-background" /></template>
 <style>
@@ -24,8 +24,7 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("m13.832 10.828l2.54 2.53l2.521-2.514L20 11.94l-3.628 3.616l-2.54-2.53l-4.004 3.99l-2.15-2.14l-2.572 2.562L4 16.34l3.679-3.665l2.149 2.14Z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 

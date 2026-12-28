@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path clip-rule="evenodd" class="ppvxkwb8f"/><path class="hy6pnactq"/><path class="l56gifb1n"/><path class="r_f8o0uet"/><path class="krpdk3bys"/><path class="ydez0_bsk"/><path class="f9_--fwfe"/><path class="kwd3v663v"/><path class="nroahta-o"/><path class="n0ber2n5p"/><path class="jm4b3w_ab"/><path class="x8r_ifbna"/><path class="y_ljw6soa"/><path class="hvv522bow"/><path class="mbg183zxs"/></g>`;
+const content = `<g class="ft5dv1b6b"><path class="ppvxkwb8f"/><path class="hy6pnactq"/><path class="l56gifb1n"/><path class="r_f8o0uet"/><path class="krpdk3bys"/><path class="ydez0_bsk"/><path class="f9_--fwfe"/><path class="kwd3v663v"/><path class="nroahta-o"/><path class="n0ber2n5p"/><path class="jm4b3w_ab"/><path class="x8r_ifbna"/><path class="y_ljw6soa"/><path class="hvv522bow"/><path class="mbg183zxs"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:linu" /></template>
 <style>

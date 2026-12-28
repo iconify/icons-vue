@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="sn8bgzebf"/><path class="llnfaxa8u"/><path class="biguufk5a"/><path class="pdlhkwhfg"/><path clip-rule="evenodd" class="zh8ph5aru"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="sn8bgzebf"/><path class="llnfaxa8u"/><path class="biguufk5a"/><path class="pdlhkwhfg"/><path class="zh8ph5aru"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:uniswap-background" /></template>
 <style>
@@ -27,14 +27,13 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M15.632 14.136c-.263-.562-.323-1.104-.18-1.61c.016-.054.041-.098.056-.098s.077.033.138.074c.12.081.363.218 1.01.568c.807.438 1.267.777 1.58 1.164c.274.339.444.725.525 1.196c.047.267.02.908-.05 1.177c-.216.847-.72 1.512-1.44 1.9c-.105.057-.2.104-.21.104s.028-.097.085-.216c.242-.503.27-.992.087-1.537c-.112-.333-.34-.74-.802-1.428c-.536-.8-.667-1.012-.8-1.294m-7.424 3.03c.733-.617 1.646-1.054 2.477-1.189a3.9 3.9 0 0 1 1.288.05c.532.136 1.007.439 1.255.8c.242.353.345.66.453 1.345c.043.27.09.541.103.603c.081.355.24.638.435.78c.31.227.845.24 1.372.037a.7.7 0 0 1 .172-.053c.02.018-.246.195-.433.288a1.5 1.5 0 0 1-.717.173c-.482 0-.882-.244-1.216-.741a6 6 0 0 1-.328-.651c-.353-.8-.527-1.044-.936-1.31c-.357-.233-.816-.274-1.162-.106c-.454.222-.58.799-.255 1.165c.129.145.37.27.567.295a.605.605 0 0 0 .685-.604c0-.24-.092-.377-.326-.482c-.32-.144-.663.024-.661.322c0 .127.056.207.184.265c.083.037.085.04.018.026c-.294-.06-.362-.412-.127-.645c.283-.28.868-.156 1.07.226c.084.16.093.48.02.673c-.165.432-.645.66-1.132.536c-.332-.084-.467-.175-.867-.585c-.694-.712-.964-.85-1.966-1.005l-.192-.03z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .sn8bgzebf {
   fill: var(--svg-color--f50db4, #f50db4);
   d: path("M24 0H0v24h24z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .zh8ph5aru {

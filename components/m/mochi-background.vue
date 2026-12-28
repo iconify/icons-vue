@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="ppnmo1bkc"/><path class="t-sd63bha"/><path class="am_ffacxi"/><path class="la6hlsrxn"/><path fill="url(#SVGtFNeLbXg)" class="cwgj9pb6b"/><path fill="url(#SVGNr5v0dqr)" class="p86n-bb7u"/><path class="e44doqv7u"/><path class="zd_kfdc_g"/><path class="l709q6j2h"/><path class="lqry04bcm"/></g><defs><linearGradient id="SVGtFNeLbXg" x1="6.007" x2="19.029" y1="6.628" y2="16.91" gradientUnits="userSpaceOnUse"><stop class="uiqwzjb_e"/><stop offset=".73" class="ji9ej4bzw"/></linearGradient><linearGradient id="SVGNr5v0dqr" x1="12.001" x2="12.001" y1="4" y2="20" gradientUnits="userSpaceOnUse"><stop class="ggqwzccao"/><stop offset="1" class="hku5g7bmc"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="ppnmo1bkc"/><path class="t-sd63bha"/><path class="am_ffacxi"/><path class="la6hlsrxn"/><path fill="url(#SVGtFNeLbXg)" class="cwgj9pb6b"/><path fill="url(#SVGNr5v0dqr)" class="p86n-bb7u"/><path class="e44doqv7u"/><path class="zd_kfdc_g"/><path class="l709q6j2h"/><path class="lqry04bcm"/></g><defs><linearGradient id="SVGtFNeLbXg" x1="6.007" x2="19.029" y1="6.628" y2="16.91" gradientUnits="userSpaceOnUse"><stop class="uiqwzjb_e"/><stop offset=".73" class="ji9ej4bzw"/></linearGradient><linearGradient id="SVGNr5v0dqr" x1="12.001" x2="12.001" y1="4" y2="20" gradientUnits="userSpaceOnUse"><stop class="ggqwzccao"/><stop offset="1" class="hku5g7bmc"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:mochi-background" /></template>
 <style>
@@ -67,8 +67,7 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M12.002 4a8 8 0 1 1-.004 16a8 8 0 0 1 .004-16");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 

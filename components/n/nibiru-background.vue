@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVG29Dgregb)" class="r4i437pya"/><path class="lpbji_1gz"/></g><defs><linearGradient id="SVG29Dgregb" x1=".922" x2="70.517" y1="2.277" y2="17.064" gradientUnits="userSpaceOnUse"><stop class="yqbov8bgh"/><stop offset=".13" class="nsxy5j6ft"/><stop offset=".275" class="jvfbfhz3y"/><stop offset=".395" class="j2oooab-l"/><stop offset=".52" class="bsutt-qml"/><stop offset=".66" class="srjb01h8m"/><stop offset=".8" class="l-s1yjbah"/><stop offset="1" class="rxnkilbzg"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVG29Dgregb)" class="r4i437pya"/><path class="lpbji_1gz"/></g><defs><linearGradient id="SVG29Dgregb" x1=".922" x2="70.517" y1="2.277" y2="17.064" gradientUnits="userSpaceOnUse"><stop class="yqbov8bgh"/><stop offset=".13" class="nsxy5j6ft"/><stop offset=".275" class="jvfbfhz3y"/><stop offset=".395" class="j2oooab-l"/><stop offset=".52" class="bsutt-qml"/><stop offset=".66" class="srjb01h8m"/><stop offset=".8" class="l-s1yjbah"/><stop offset="1" class="rxnkilbzg"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:nibiru-background" /></template>
 <style>
@@ -37,11 +37,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
   stop-color: var(--svg-color--f2a9cb, #f2a9cb);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r4i437pya {
   d: path("M24 0H0v24h24z");
 }
@@ -52,6 +47,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
 
 .srjb01h8m {
   stop-color: var(--svg-color--09d4d7, #09d4d7);
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .yqbov8bgh {

@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="m7c9wuqye"/><path class="g-a0sfc3w"/><path class="mdsnzfbip"/><path class="hsmhgi1sa"/><path class="l9b0stpkr"/><path class="ac99d_b5k"/><path class="p3pib0arc"/><path class="pe8v8pbfk"/><path class="pujmzsbaj"/><path class="b07kojmla"/><path class="ui-h4yd2m"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="m7c9wuqye"/><path class="g-a0sfc3w"/><path class="mdsnzfbip"/><path class="hsmhgi1sa"/><path class="l9b0stpkr"/><path class="ac99d_b5k"/><path class="p3pib0arc"/><path class="pe8v8pbfk"/><path class="pujmzsbaj"/><path class="b07kojmla"/><path class="ui-h4yd2m"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:mdx-background" /></template>
 <style>
@@ -62,8 +62,7 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M13.645 11.982c.32-.036.64-.076.982-.133a3.08 3.08 0 0 0 2.223-1.468c.018-.022.018-.044.058-.044c.378.022.72.116 1.022.333a.2.2 0 0 0 .076.058v.018c-.111.035-.209.053-.302.089c-.303.151-.587.333-.756.613a.98.98 0 0 0 .089 1.2c.247.279.572.477.933.57c.018 0 .036.018.058.018c0 0 .018 0 .018.017a1.3 1.3 0 0 1-.36.223c-.231.11-.494.146-.743.164c-.035 0-.057-.018-.075-.053a4 4 0 0 0-.511-.61a2.85 2.85 0 0 0-1.37-.755a7 7 0 0 0-1.249-.205h-.075c-.04-.017-.04-.035-.023-.035z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 

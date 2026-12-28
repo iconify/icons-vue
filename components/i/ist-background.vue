@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGtRG3fefk)" class="r4i437pya"/><path class="crzqfmb2f"/><path class="rk0l8z9oc"/><path class="lyutunbyy"/></g><defs><linearGradient id="SVGtRG3fefk" x1="14.84" x2="5.285" y1="5.953" y2="11.247" gradientUnits="userSpaceOnUse"><stop class="caubetbuc"/><stop offset="1" class="pthg5sbxi"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGtRG3fefk)" class="r4i437pya"/><path class="crzqfmb2f"/><path class="rk0l8z9oc"/><path class="lyutunbyy"/></g><defs><linearGradient id="SVGtRG3fefk" x1="14.84" x2="5.285" y1="5.953" y2="11.247" gradientUnits="userSpaceOnUse"><stop class="caubetbuc"/><stop offset="1" class="pthg5sbxi"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:ist-background" /></template>
 <style>
@@ -30,11 +30,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
   stop-color: var(--svg-color--fa81cf, #fa81cf);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r4i437pya {
   d: path("M24 0H0v24h24z");
 }
@@ -42,6 +37,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
 .rk0l8z9oc {
   fill: var(--svg-color--fff, #fff);
   d: path("M7.6 13.152c0-2.4 1.968-4.352 4.4-4.352c.82 0 1.592.224 2.248.612l-.752.948A3.1 3.1 0 0 0 12 10c-1.82 0-3.2 1.352-3.2 3.152v2.496c0 1.8 1.38 3.152 3.2 3.152s3.2-1.352 3.2-3.152v-2.496c0-.464-.04-.732-.216-1.132l.992-.736c.272.568.424 1.2.424 1.868v2.496C16.4 18.052 14.432 20 12 20s-4.4-1.948-4.4-4.352z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 </style>

@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path fill="url(#SVGnR2Endgx)" clip-rule="evenodd" class="tj_sx3-rb"/><defs><linearGradient id="SVGnR2Endgx" x1="18.226" x2="5.326" y1="2.147" y2="20.689" gradientUnits="userSpaceOnUse"><stop class="rlp60sb4c"/><stop offset=".253" class="g9cn6cb6i"/><stop offset=".497" class="ky-o6c4pf"/><stop offset=".75" class="q1a3ybc8v"/><stop offset=".999" class="la1q1sbut"/></linearGradient></defs></g>`;
+const content = `<g class="ft5dv1b6b"><path fill="url(#SVGnR2Endgx)" class="tj_sx3-rb"/><defs><linearGradient id="SVGnR2Endgx" x1="18.226" x2="5.326" y1="2.147" y2="20.689" gradientUnits="userSpaceOnUse"><stop class="rlp60sb4c"/><stop offset=".253" class="g9cn6cb6i"/><stop offset=".497" class="ky-o6c4pf"/><stop offset=".75" class="q1a3ybc8v"/><stop offset=".999" class="la1q1sbut"/></linearGradient></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:pulsechain" /></template>
 <style>

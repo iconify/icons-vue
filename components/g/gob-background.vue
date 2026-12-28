@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="k0r1d017x"/><path class="cgx867bso"/><path class="bz8jg0b6z"/><path class="m-m7lrbhi"/><path class="zexa8zb5c"/><path class="q-7_zpbnu"/><path class="jy64o5bhk"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="k0r1d017x"/><path class="cgx867bso"/><path class="bz8jg0b6z"/><path class="m-m7lrbhi"/><path class="zexa8zb5c"/><path class="q-7_zpbnu"/><path class="jy64o5bhk"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:gob-background" /></template>
 <style>
@@ -42,14 +42,13 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M16.485 12.54c.148-.316.223-.662.22-1.011c0-.283-.15-.466-.234-.706c-.396-.095-.72-.236-1.177-.236a5.5 5.5 0 0 0-1.28.146a2.4 2.4 0 0 0-.132.795a.942.942 0 0 1 .669 1.6c.216.18.47.283.743.283c.207 0 .405-.061.584-.165a.47.47 0 0 1 .611-.706z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .q-7_zpbnu {
   fill: var(--svg-color--000, #000);
   d: path("M9.177 12.706c0-.62-.4-1.106-.47-1.176c.235 0 .705.461.705 1.176c0 .457-.235.942-.705 1.177c.202-.4.47-.683.47-1.177");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .zexa8zb5c {

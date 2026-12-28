@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="nnskafbgh"/><path class="httkr8sqa"/><path fill="url(#SVGHFNNLetO)" class="b9dyopbeo"/><path class="kzibx0uxn"/><path clip-rule="evenodd" class="wfxhfod-a"/><path class="ka87yzbbx"/><path class="s_3vezbxo"/><path clip-rule="evenodd" class="r9ntd4o_w"/><path clip-rule="evenodd" class="ru0wfje9d"/><path class="kmvw8qbkc"/><path class="edysdh2mp"/><path class="hj3m83b-a"/><path class="tqbcgxx-f"/><path class="ot_km20vq"/><path class="c-ul-dloy"/><path class="br3oczb1w"/><path class="l3tf-rbgd"/><path class="rpy1-cccs"/><path class="m49ac-b5m"/><path class="lmd977b0u"/><path class="fllhm_08z"/><path class="mnph0f81f"/><path class="ob6cvjbug"/><path class="cqkyz6bfu"/><path class="aah9nlb9d"/><path clip-rule="evenodd" class="d1gvg_1dn"/><path class="hvb61y6mj"/><path fill="url(#SVGY6Zy1RBK)" class="q96_jl-1l"/><path clip-rule="evenodd" class="c4u4l9wjc"/><path clip-rule="evenodd" class="dirk44bgh"/><path clip-rule="evenodd" class="v8_-30bry"/><path clip-rule="evenodd" class="tf0f8zbnj"/><path clip-rule="evenodd" class="tu154n2ih"/></g><defs><linearGradient id="SVGHFNNLetO" x1="6.21" x2="18.793" y1="14.194" y2="10.936" gradientUnits="userSpaceOnUse"><stop class="rg8yshsmq"/><stop offset="1" class="j1lqhlb4i"/></linearGradient><linearGradient id="SVGY6Zy1RBK" x1="11.999" x2="11.999" y1="4.229" y2="19.772" gradientUnits="userSpaceOnUse"><stop class="fb0k-2fnz"/><stop offset="1" class="g8aacmb3k"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="nnskafbgh"/><path class="httkr8sqa"/><path fill="url(#SVGHFNNLetO)" class="b9dyopbeo"/><path class="kzibx0uxn"/><path class="wfxhfod-a"/><path class="ka87yzbbx"/><path class="s_3vezbxo"/><path class="r9ntd4o_w"/><path class="ru0wfje9d"/><path class="kmvw8qbkc"/><path class="edysdh2mp"/><path class="hj3m83b-a"/><path class="tqbcgxx-f"/><path class="ot_km20vq"/><path class="c-ul-dloy"/><path class="br3oczb1w"/><path class="l3tf-rbgd"/><path class="rpy1-cccs"/><path class="m49ac-b5m"/><path class="lmd977b0u"/><path class="fllhm_08z"/><path class="mnph0f81f"/><path class="ob6cvjbug"/><path class="cqkyz6bfu"/><path class="aah9nlb9d"/><path class="d1gvg_1dn"/><path class="hvb61y6mj"/><path fill="url(#SVGY6Zy1RBK)" class="q96_jl-1l"/><path class="c4u4l9wjc"/><path class="dirk44bgh"/><path class="v8_-30bry"/><path class="tf0f8zbnj"/><path class="tu154n2ih"/></g><defs><linearGradient id="SVGHFNNLetO" x1="6.21" x2="18.793" y1="14.194" y2="10.936" gradientUnits="userSpaceOnUse"><stop class="rg8yshsmq"/><stop offset="1" class="j1lqhlb4i"/></linearGradient><linearGradient id="SVGY6Zy1RBK" x1="11.999" x2="11.999" y1="4.229" y2="19.772" gradientUnits="userSpaceOnUse"><stop class="fb0k-2fnz"/><stop offset="1" class="g8aacmb3k"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:sats-background" /></template>
 <style>
@@ -146,11 +146,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M8.45 18.26c.344.114.72-.088.838-.451c.12-.364-.062-.752-.406-.867c-.343-.114-.718.088-.837.451c-.12.364.062.752.406.866");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .q96_jl-1l {
   d: path("M19.343 13.917c0-.996-.8-1.804-1.787-1.804s-1.786.808-1.786 1.804s.8 1.803 1.787 1.803s1.786-.807 1.786-1.803");
 }
@@ -179,6 +174,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
 .s_3vezbxo {
   fill: var(--svg-color--fda925, #fda925);
   d: path("M5.563 10.2c-.148-.298-.397-.406-.503-.423c-.273-.092-.82.509-.82 3.648c0 3.924 4.283 6.226 7.417 6.226c2.43 0 4.716-2.281 5.555-3.422l-1.5-2.804c-.13.216-.556.721-1.213 1.02c-.656.3-1.764.462-2.236.507c-5.243 0-6.516-4.38-6.7-4.753");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .tf0f8zbnj {

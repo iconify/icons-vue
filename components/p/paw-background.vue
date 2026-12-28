@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="fadyolb1x"/><path class="ebct2v-jq"/><path class="qfk5qxbxg"/><path class="dkxphhb0t"/><path class="xnsf7ibhf"/><path class="j5r3i_v-x"/><path clip-rule="evenodd" class="ces8cv_lr"/><path class="tli6wp9vk"/><path class="xjvgtnbhg"/><path class="vbxbw0_3x"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="fadyolb1x"/><path class="ebct2v-jq"/><path class="qfk5qxbxg"/><path class="dkxphhb0t"/><path class="xnsf7ibhf"/><path class="j5r3i_v-x"/><path class="ces8cv_lr"/><path class="tli6wp9vk"/><path class="xjvgtnbhg"/><path class="vbxbw0_3x"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:paw-background" /></template>
 <style>
@@ -43,14 +43,13 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M11.685 9.238c.188.687-.132 1.35-.706 1.492a1.07 1.07 0 0 1-1.002-.34c.475-.112 1.242-.47 1.68-1.255zM9.822 11.45c-.33.932-.965 1.318-1.473 1.435c.405.283.903.34 1.27.104c.47-.301.556-.974.203-1.539m6.102 1.365a2.7 2.7 0 0 1-1.162-1.675a1.56 1.56 0 0 0-.607.452c-.443.55-.414 1.27.07 1.623c.48.348 1.228.188 1.67-.363zm-1.68-2.47c-1.012-.226-1.571-.72-1.82-1.096l-.034.094c-.202.677.104 1.345.673 1.5c.433.113.894-.098 1.181-.498m-.884 3.858c.296 0 .545-.094.724-.198a.8.8 0 0 1-.099.353a.93.93 0 0 1-1.096.41a3.76 3.76 0 0 0-2.004-.095a1 1 0 0 1-.259.028a1 1 0 0 1-.522-.207a.9.9 0 0 1-.315-.447a.9.9 0 0 1-.024-.418c.061.207.245.47.687.47c.339 0 .522-.028.706-.056c.188-.024.376-.052.748-.052c.376 0 .588.056.79.113c.188.047.367.099.659.099z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .qfk5qxbxg {
   fill: var(--svg-color--000, #000);
   d: path("M18.954 12.406a6.93 6.93 0 0 0-3.929-6.65a6.9 6.9 0 0 0-2.629-.67a6.996 6.996 0 0 0-7.349 6.586a6.934 6.934 0 0 0 6.559 7.325a6.996 6.996 0 0 0 7.348-6.587zM12.401 4.99a7.027 7.027 0 0 1 6.647 7.42a7.09 7.09 0 0 1-7.447 6.68a7.023 7.023 0 0 1-6.648-7.424a7.09 7.09 0 0 1 7.448-6.676");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .tli6wp9vk {

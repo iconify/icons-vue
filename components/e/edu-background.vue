@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="cgfs0jbfj"/><path class="deant62kw"/><path class="aj8mhe-bs"/><path class="b47pw0bmc"/><path class="smmk8pb9q"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="cgfs0jbfj"/><path class="deant62kw"/><path class="aj8mhe-bs"/><path class="b47pw0bmc"/><path class="smmk8pb9q"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:edu-background" /></template>
 <style>
@@ -32,14 +32,13 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   fill: none;
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .smmk8pb9q {
   fill: var(--svg-color--fff, #fff);
   d: path("M14.5 19.653v-8.557l1.36-.943c.111.12.14.32.14.393v8.138zm3.5-2.144V9.054l1.36-.93c.111.118.14.315.14.387v7.644s0 .32-.226.482z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 </style>

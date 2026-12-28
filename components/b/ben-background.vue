@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="l7yl2dbjc"/><path class="uo78mfi4z"/><path class="iwsv_wbwi"/><path fill="url(#SVGc4AmHnjD)" class="e9zouebzy"/><path class="xj-800bbc"/><path class="rbp6-6bgq"/></g><defs><linearGradient id="SVGc4AmHnjD" x1="4.001" x2="20.308" y1="11.385" y2="11.385" gradientUnits="userSpaceOnUse"><stop class="k827ibcbc"/><stop offset=".2" class="w0k8ahbcl"/><stop offset=".54" class="we2yf3b-w"/><stop offset="1" class="eduq_71-i"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="l7yl2dbjc"/><path class="uo78mfi4z"/><path class="iwsv_wbwi"/><path fill="url(#SVGc4AmHnjD)" class="e9zouebzy"/><path class="xj-800bbc"/><path class="rbp6-6bgq"/></g><defs><linearGradient id="SVGc4AmHnjD" x1="4.001" x2="20.308" y1="11.385" y2="11.385" gradientUnits="userSpaceOnUse"><stop class="k827ibcbc"/><stop offset=".2" class="w0k8ahbcl"/><stop offset=".54" class="we2yf3b-w"/><stop offset="1" class="eduq_71-i"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:ben-background" /></template>
 <style>
@@ -39,14 +39,13 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M12 20c4.418 0 8-3.365 8-7.515S16.418 4.97 12 4.97s-8 3.365-8 7.515S7.582 20 12 20");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .rbp6-6bgq {
   fill: var(--svg-color--e3e3e3, #e3e3e3);
   d: path("M11 9.336v1.7l.75.48l.75-.725V9.336H14l-2.5-3.15l-2 3.15zm1 8.15L11 17c-.4-4.075 2.165-5.89 3.5-6.21l-.25-.97l3.5 1.45L15 13.456l-.25-.97C12.95 13.26 12.835 15.87 13 17zm-1-5.245l-1.5.97c-.2-.19-.585-.24-.75-.24l-.25 1.21l-2.75-2.665l3.5-1.45l-.25 1.21c1 0 1.75.645 2 .965");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .uo78mfi4z {

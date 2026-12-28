@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="m9cw8ac_n"/><path clip-rule="evenodd" class="ejvyg_7dh"/><path class="k9vwl4s-w"/><path class="g3y5zxx9l"/><path clip-rule="evenodd" class="lbwndrbbm"/><path class="bg7o2ob6o"/><path clip-rule="evenodd" class="xcx3ff7vu"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="m9cw8ac_n"/><path class="ejvyg_7dh"/><path class="k9vwl4s-w"/><path class="g3y5zxx9l"/><path class="lbwndrbbm"/><path class="bg7o2ob6o"/><path class="xcx3ff7vu"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:shib-background" /></template>
 <style>
@@ -49,8 +49,7 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M5.107 14.485c0-1.47.728-3.218 1.092-3.908c-.556-1.746-1.458-5.399-.625-6.044c.833-.646 2.845 1.5 3.746 2.652c.368-.195 1.412-.584 2.643-.584s2.388.39 2.813.584c2.425-2.713 3.439-2.899 3.643-2.652c.857 1.082-.037 4.48-.59 6.044c.357.572 1.07 2.157 1.07 3.909c0 2.19-3.146 5.329-6.95 5.329c-3.802 0-6.842-3.492-6.842-5.33");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 

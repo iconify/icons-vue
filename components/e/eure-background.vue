@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGZKaC5bMw)" class="r4i437pya"/><path clip-rule="evenodd" class="vywedq73d"/></g><defs><linearGradient id="SVGZKaC5bMw" x1="3.6" x2="20.4" y1="1.6" y2="22.4" gradientUnits="userSpaceOnUse"><stop class="v0l1u0q9q"/><stop offset="1" class="tekpau5op"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGZKaC5bMw)" class="r4i437pya"/><path class="vywedq73d"/></g><defs><linearGradient id="SVGZKaC5bMw" x1="3.6" x2="20.4" y1="1.6" y2="22.4" gradientUnits="userSpaceOnUse"><stop class="v0l1u0q9q"/><stop offset="1" class="tekpau5op"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:eure-background" /></template>
 <style>
@@ -12,13 +12,12 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fil
   fill: none;
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r4i437pya {
   d: path("M24 0H0v24h24z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .tekpau5op {

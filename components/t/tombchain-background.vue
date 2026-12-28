@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="aagmyzvoe"/><path class="xmxjgrl3a"/><path class="odocaabxw"/><path class="kpd7fodoy"/><path class="a3iu5nfcz"/><path class="i4cta9bmm"/><path class="w_e6v7bci"/><path class="aacp1gbji"/><path class="e0jlw_swj"/><path class="xg-slibvl"/><path class="grvvcmfpv"/><path class="kw1kf6sky"/><path class="r8a32v6-a"/><path class="jk3tgabpn"/><path class="tg2p9cb5t"/><path class="i7-cu32yq"/><path class="o3q62cnvb"/><path class="vd5lj_bxs"/><path class="u_08yb1kw"/><path class="wz6srfgae"/><path class="of0r_pbvp"/><path class="vt-7mkb1c"/><path class="hjsoce58j"/><path class="sq7ze6dwp"/><path class="do4dt4bwd"/><path class="d95-s05th"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="aagmyzvoe"/><path class="xmxjgrl3a"/><path class="odocaabxw"/><path class="kpd7fodoy"/><path class="a3iu5nfcz"/><path class="i4cta9bmm"/><path class="w_e6v7bci"/><path class="aacp1gbji"/><path class="e0jlw_swj"/><path class="xg-slibvl"/><path class="grvvcmfpv"/><path class="kw1kf6sky"/><path class="r8a32v6-a"/><path class="jk3tgabpn"/><path class="tg2p9cb5t"/><path class="i7-cu32yq"/><path class="o3q62cnvb"/><path class="vd5lj_bxs"/><path class="u_08yb1kw"/><path class="wz6srfgae"/><path class="of0r_pbvp"/><path class="vt-7mkb1c"/><path class="hjsoce58j"/><path class="sq7ze6dwp"/><path class="do4dt4bwd"/><path class="d95-s05th"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:tombchain-background" /></template>
 <style>
@@ -121,11 +121,6 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M8.606 8.755c0 .02.005.037.005.054z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r8a32v6-a {
   fill: var(--svg-color--100342, #100342);
   d: path("M8.79 12.648c-.008.038-.02.075-.012.113c.004.037.03.074.067.083c.042.012.088-.021.105-.063a.3.3 0 0 0 .013-.129l-.147-.025");
@@ -137,6 +132,10 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   stroke-miterlimit: 10;
   stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
   d: path("M12.012 10.535a.56.56 0 0 0-.037.52c.02.05.05.096.096.125c.092.054.21.004.306-.046c.126-.066.256-.146.306-.279a.38.38 0 0 0-.025-.3a.6.6 0 0 0-.105-.153c-.029-.03-.054-.067-.1-.07a.47.47 0 0 0-.44.203Zm-1.908.029a.4.4 0 0 0-.063.187c-.008.113.046.217.096.317a.14.14 0 0 0 .038.054q.026.016.059.02c.21.03.428-.054.562-.216a.4.4 0 0 0 .059-.104a.5.5 0 0 0 .012-.175c-.004-.083-.012-.178-.075-.237a.3.3 0 0 0-.105-.066a1 1 0 0 0-.151-.071a.23.23 0 0 0-.118.017a.56.56 0 0 0-.226.154q-.026.028-.05.058c-.009.012-.017.02-.021.033c-.005.004-.009.02-.017.03Z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .tg2p9cb5t {

@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="a_cfr3bpj"/><path clip-rule="evenodd" class="ubh98c8di"/><path class="t_lebhb5i"/><path class="rusewb-pu"/><path class="uidrtfb5t"/><path class="daacanp5m"/><path class="p3cabyb3r"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="a_cfr3bpj"/><path class="ubh98c8di"/><path class="t_lebhb5i"/><path class="rusewb-pu"/><path class="uidrtfb5t"/><path class="daacanp5m"/><path class="p3cabyb3r"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:extra-background" /></template>
 <style>
@@ -27,14 +27,13 @@ const content = `<g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path cla
   d: path("M15.497 15.765L12 11.06h1.242l3.464 4.706z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .rusewb-pu {
   fill: var(--svg-color--fff, #fff);
   d: path("M7.718 12.471c.33.198.847.377 1.426.264c.513-.104.056-.518-.551-.913a2 2 0 0 0-.875.65");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .t_lebhb5i {

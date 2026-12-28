@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><path clip-rule="evenodd" class="rnq20jjtn"/><path fill="url(#SVGcec9pcWL)" class="pia-ob8ao"/><path clip-rule="evenodd" class="co19r9lcy"/><path class="snhtd-dbm"/><path class="e5bmiob6c"/><path class="c33-yhb0k"/><path class="atvtrebqa"/><path class="mh9_avbye"/><path clip-rule="evenodd" class="bza4lqgne"/><path class="z1-vzyb3q"/><path clip-rule="evenodd" class="iati333ge"/><defs><linearGradient id="SVGcec9pcWL" x1="7.172" x2="11.918" y1="5.401" y2="10.5" gradientUnits="userSpaceOnUse"><stop class="e42v5ybih"/><stop offset="1" class="stui2mbih"/></linearGradient></defs></g>`;
+const content = `<g class="ft5dv1b6b"><path class="rnq20jjtn"/><path fill="url(#SVGcec9pcWL)" class="pia-ob8ao"/><path class="co19r9lcy"/><path class="snhtd-dbm"/><path class="e5bmiob6c"/><path class="c33-yhb0k"/><path class="atvtrebqa"/><path class="mh9_avbye"/><path class="bza4lqgne"/><path class="z1-vzyb3q"/><path class="iati333ge"/><defs><linearGradient id="SVGcec9pcWL" x1="7.172" x2="11.918" y1="5.401" y2="10.5" gradientUnits="userSpaceOnUse"><stop class="e42v5ybih"/><stop offset="1" class="stui2mbih"/></linearGradient></defs></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token-branded:quick" /></template>
 <style>

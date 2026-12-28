@@ -1,10 +1,12 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/r/rc5obaccd.css';
+import '../../css/n/nrj6p8qat.css';
+import '../../css/f/fvkn-pzdz.css';
+import '../../css/d/dao7y_b_u.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="rc5obaccd"/>`;
+const content = `<g class="nrj6p8qat"><path class="fvkn-pzdz"/><path class="dao7y_b_u"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="vadivam:mail-dot" /></template>

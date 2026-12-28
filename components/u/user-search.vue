@@ -1,10 +1,10 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/b/b1ra4ravg.css';
+import '../../css/s/sj-wg2b1j.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="b1ra4ravg"/>`;
+const content = `<path class="sj-wg2b1j"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="vadivam:user-search" /></template>

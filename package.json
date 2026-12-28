@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/meteor-icons",
   "type": "module",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "homepage": "https://icon-sets.iconify.design/meteor-icons/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -230,6 +230,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/ban.vue"
     },
+    "./bank": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bank.vue"
+    },
     "./barcode": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/barcode.vue"
@@ -381,6 +385,10 @@
     "./camera": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/camera.vue"
+    },
+    "./captions": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/captions.vue"
     },
     "./carrot": {
       "types": "./types/dd0bq22g.d.ts",
@@ -670,6 +678,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cross.vue"
     },
+    "./crown": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crown.vue"
+    },
     "./cube": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cube.vue"
@@ -826,6 +838,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-down.vue"
     },
+    "./file-history": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-history.vue"
+    },
     "./file-lines": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-lines.vue"
@@ -878,6 +894,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/flag.vue"
     },
+    "./flask": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/flask.vue"
+    },
     "./flipboard": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/flipboard.vue"
@@ -921,6 +941,10 @@
     "./gamepad-modern": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/gamepad-modern.vue"
+    },
+    "./gauge": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gauge.vue"
     },
     "./gear": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1093,6 +1117,10 @@
     "./hexagon": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/hexagon.vue"
+    },
+    "./history": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/history.vue"
     },
     "./home": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1506,6 +1534,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/pinterest.vue"
     },
+    "./plane": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plane.vue"
+    },
     "./planet": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/planet.vue"
@@ -1522,6 +1554,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/plus.vue"
     },
+    "./pointer": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pointer.vue"
+    },
     "./power": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/power.vue"
@@ -1537,6 +1573,10 @@
     "./prompt": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/prompt.vue"
+    },
+    "./puzzle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/puzzle.vue"
     },
     "./qrcode": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1598,6 +1638,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/rotate.vue"
     },
+    "./route": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/route.vue"
+    },
     "./row": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/row.vue"
@@ -1610,9 +1654,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/rss.vue"
     },
+    "./ruler": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/ruler.vue"
+    },
     "./rust": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/rust.vue"
+    },
+    "./scissors": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/scissors.vue"
     },
     "./search": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1758,6 +1810,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sticker.vue"
     },
+    "./store": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/store.vue"
+    },
     "./strikethrough": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/strikethrough.vue"
@@ -1805,6 +1861,10 @@
     "./table-sheet": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/table-sheet.vue"
+    },
+    "./tablet": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tablet.vue"
     },
     "./tag": {
       "types": "./types/dd0bq22g.d.ts",

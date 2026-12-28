@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/lucide",
   "type": "module",
-  "version": "1.0.103",
+  "version": "1.0.104",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "ISC",
@@ -589,6 +589,10 @@
     "./badge-minus": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/badge-minus.vue"
+    },
+    "./badge-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/badge-off.vue"
     },
     "./badge-percent": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1326,9 +1330,21 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/calendar-cog.vue"
     },
+    "./calendar-day-first": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-day-first.vue"
+    },
+    "./calendar-day-last": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-day-last.vue"
+    },
     "./calendar-days": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/calendar-days.vue"
+    },
+    "./calendar-dot": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-dot.vue"
     },
     "./calendar-fold": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1458,9 +1474,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/car-front.vue"
     },
+    "./car-plug": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/car-plug.vue"
+    },
     "./car-taxi-front": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/car-taxi-front.vue"
+    },
+    "./car-zap": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/car-zap.vue"
     },
     "./caravan": {
       "types": "./types/dd0bq22g.d.ts",
@@ -8182,6 +8206,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/tag.vue"
     },
+    "./tag-cog": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tag-cog.vue"
+    },
     "./tag-plus": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/tag-plus.vue"
@@ -8677,6 +8705,10 @@
     "./user-check": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/user-check.vue"
+    },
+    "./user-clock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-clock.vue"
     },
     "./user-cog": {
       "types": "./types/dd0bq22g.d.ts",

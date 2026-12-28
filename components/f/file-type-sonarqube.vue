@@ -1,0 +1,23 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":32,"height":32};
+const content = `<g class="i-vsz1bav"><path class="cy9jjdbgt"/><path class="kuwwslhyc"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="vscode-icons:file-type-sonarqube" /></template>
+<style>
+.cy9jjdbgt {
+  d: path("M29.1 16.9a.9.9 0 0 1-.91-.9A12.2 12.2 0 0 0 16 3.81A.9.9 0 1 1 16 2c7.72 0 14 6.28 14 14c0 .5-.4.9-.9.9M16 30C8.28 30 2 23.72 2 16a.9.9 0 1 1 1.81 0A12.2 12.2 0 0 0 16 28.19A.9.9 0 1 1 16 30m3.93-13.1a.9.9 0 0 1-.9-.9A3.03 3.03 0 0 0 16 12.98a.9.9 0 1 1 0-1.81A4.84 4.84 0 0 1 20.83 16c0 .5-.4.9-.9.9M16 20.83A4.84 4.84 0 0 1 11.17 16a.9.9 0 1 1 1.8 0A3.03 3.03 0 0 0 16 19.02a.9.9 0 1 1 0 1.81");
+}
+
+.i-vsz1bav {
+  fill: var(--svg-color--126ed3, #126ed3);
+}
+
+.kuwwslhyc {
+  d: path("M24.5 16.9a.9.9 0 0 1-.9-.9c0-4.2-3.4-7.6-7.6-7.6a.9.9 0 1 1 0-1.81A9.43 9.43 0 0 1 25.41 16c0 .5-.4.9-.9.9M16 25.41A9.43 9.43 0 0 1 6.59 16a.9.9 0 1 1 1.8 0c0 4.2 3.42 7.6 7.61 7.6a.9.9 0 1 1 0 1.81");
+}
+
+</style>

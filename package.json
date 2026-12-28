@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/kubai-line",
   "type": "module",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "homepage": "https://icon-sets.iconify.design/kubai-line/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -106,6 +106,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/align-left.vue"
     },
+    "./align-left-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/align-left-ai.vue"
+    },
     "./align-right": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/align-right.vue"
@@ -170,6 +174,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/app-window.vue"
     },
+    "./app-window-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/app-window-ai.vue"
+    },
     "./app-window-mac": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/app-window-mac.vue"
@@ -186,9 +194,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/apple.vue"
     },
+    "./apps": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/apps.vue"
+    },
     "./archive": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/archive.vue"
+    },
+    "./archive-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/archive-ai.vue"
     },
     "./archive-x": {
       "types": "./types/dd0bq22g.d.ts",
@@ -322,6 +338,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/arrows-up-from-line.vue"
     },
+    "./aspect-ratio": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/aspect-ratio.vue"
+    },
     "./asterisk": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/asterisk.vue"
@@ -338,9 +358,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/atom.vue"
     },
+    "./atom-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/atom-ai.vue"
+    },
     "./audio-lines": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/audio-lines.vue"
+    },
+    "./audio-lines-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/audio-lines-ai.vue"
     },
     "./audio-waveform": {
       "types": "./types/dd0bq22g.d.ts",
@@ -365,6 +393,10 @@
     "./backpack": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/backpack.vue"
+    },
+    "./backspace": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/backspace.vue"
     },
     "./bacteria": {
       "types": "./types/dd0bq22g.d.ts",
@@ -506,6 +538,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bell.vue"
     },
+    "./bell-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bell-ai.vue"
+    },
     "./bell-check": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bell-check.vue"
@@ -542,6 +578,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/binary.vue"
     },
+    "./binary-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/binary-ai.vue"
+    },
     "./binoculars": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/binoculars.vue"
@@ -554,9 +594,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/blend.vue"
     },
+    "./blend-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/blend-ai.vue"
+    },
     "./blocks": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/blocks.vue"
+    },
+    "./blocks-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/blocks-ai.vue"
     },
     "./blood-bag": {
       "types": "./types/dd0bq22g.d.ts",
@@ -602,6 +650,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/book-a.vue"
     },
+    "./book-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/book-ai.vue"
+    },
     "./book-check": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/book-check.vue"
@@ -618,6 +670,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/book-open.vue"
     },
+    "./book-open-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/book-open-ai.vue"
+    },
     "./book-open-text": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/book-open-text.vue"
@@ -625,6 +681,10 @@
     "./book-plus": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/book-plus.vue"
+    },
+    "./book-spine": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/book-spine.vue"
     },
     "./book-stack": {
       "types": "./types/dd0bq22g.d.ts",
@@ -641,6 +701,10 @@
     "./bookmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bookmark.vue"
+    },
+    "./bookmark-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bookmark-ai.vue"
     },
     "./bookmark-check": {
       "types": "./types/dd0bq22g.d.ts",
@@ -678,6 +742,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bot-off.vue"
     },
+    "./bot-visor": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bot-visor.vue"
+    },
     "./bowling": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bowling.vue"
@@ -690,6 +758,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/braces.vue"
     },
+    "./braces-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/braces-ai.vue"
+    },
     "./brackets": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/brackets.vue"
@@ -697,6 +769,10 @@
     "./brain": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/brain.vue"
+    },
+    "./brain-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/brain-ai.vue"
     },
     "./brick-wall": {
       "types": "./types/dd0bq22g.d.ts",
@@ -717,6 +793,10 @@
     "./briefcase": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/briefcase.vue"
+    },
+    "./briefcase-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/briefcase-ai.vue"
     },
     "./briefcase-business": {
       "types": "./types/dd0bq22g.d.ts",
@@ -742,6 +822,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bug.vue"
     },
+    "./bug-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/bug-ai.vue"
+    },
     "./bug-off": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/bug-off.vue"
@@ -753,6 +837,10 @@
     "./building": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/building.vue"
+    },
+    "./building-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/building-ai.vue"
     },
     "./building-office": {
       "types": "./types/dd0bq22g.d.ts",
@@ -802,6 +890,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/calculator.vue"
     },
+    "./calculator-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calculator-ai.vue"
+    },
     "./calendar": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/calendar.vue"
@@ -809,6 +901,10 @@
     "./calendar-1": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/calendar-1.vue"
+    },
+    "./calendar-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/calendar-ai.vue"
     },
     "./calendar-check": {
       "types": "./types/dd0bq22g.d.ts",
@@ -866,9 +962,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/camera.vue"
     },
+    "./camera-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/camera-ai.vue"
+    },
     "./camera-off": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/camera-off.vue"
+    },
+    "./camera-rotate": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/camera-rotate.vue"
     },
     "./camper-van": {
       "types": "./types/dd0bq22g.d.ts",
@@ -909,6 +1013,14 @@
     "./car-taxi-front": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/car-taxi-front.vue"
+    },
+    "./carousel": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/carousel.vue"
+    },
+    "./carousel-vertical": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/carousel-vertical.vue"
     },
     "./carrot": {
       "types": "./types/dd0bq22g.d.ts",
@@ -954,6 +1066,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chair.vue"
     },
+    "./chaise-longue": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chaise-longue.vue"
+    },
     "./charger": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/charger.vue"
@@ -962,6 +1078,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chart-area.vue"
     },
+    "./chart-area-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chart-area-ai.vue"
+    },
     "./chart-average": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chart-average.vue"
@@ -969,6 +1089,10 @@
     "./chart-bar": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chart-bar.vue"
+    },
+    "./chart-bar-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chart-bar-ai.vue"
     },
     "./chart-bar-decreasing": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1038,6 +1162,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chart-line.vue"
     },
+    "./chart-line-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chart-line-ai.vue"
+    },
     "./chart-line-dots": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chart-line-dots.vue"
@@ -1057,6 +1185,10 @@
     "./chart-pie": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chart-pie.vue"
+    },
+    "./chart-pie-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chart-pie-ai.vue"
     },
     "./chart-pyramid": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1101,6 +1233,10 @@
     "./chef-hat": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/chef-hat.vue"
+    },
+    "./chef-hat-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/chef-hat-ai.vue"
     },
     "./cherry": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1282,9 +1418,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/clapperboard.vue"
     },
+    "./clapperboard-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clapperboard-ai.vue"
+    },
     "./clipboard": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/clipboard.vue"
+    },
+    "./clipboard-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clipboard-ai.vue"
     },
     "./clipboard-check": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1322,6 +1466,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/clock.vue"
     },
+    "./clock-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clock-ai.vue"
+    },
     "./clock-alert": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/clock-alert.vue"
@@ -1338,6 +1486,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/clock-check.vue"
     },
+    "./clock-dot": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clock-dot.vue"
+    },
     "./clock-fading": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/clock-fading.vue"
@@ -1353,6 +1505,10 @@
     "./cloud": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud.vue"
+    },
+    "./cloud-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cloud-ai.vue"
     },
     "./cloud-alert": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1470,6 +1626,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/code.vue"
     },
+    "./code-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/code-ai.vue"
+    },
     "./coffee": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/coffee.vue"
@@ -1489,6 +1649,10 @@
     "./columns-2": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/columns-2.vue"
+    },
+    "./columns-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/columns-ai.vue"
     },
     "./comb": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1530,6 +1694,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cone.vue"
     },
+    "./conference-camera": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/conference-camera.vue"
+    },
     "./construction": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/construction.vue"
@@ -1554,6 +1722,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/contract.vue"
     },
+    "./contract-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/contract-ai.vue"
+    },
     "./contrast": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/contrast.vue"
@@ -1566,9 +1738,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cooking-pot.vue"
     },
+    "./cooking-pot-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cooking-pot-ai.vue"
+    },
     "./copy": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/copy.vue"
+    },
+    "./copy-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/copy-ai.vue"
     },
     "./corner-down-left": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1606,9 +1786,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cpu.vue"
     },
+    "./cpu-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cpu-ai.vue"
+    },
     "./credit-card": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/credit-card.vue"
+    },
+    "./credit-card-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/credit-card-ai.vue"
     },
     "./credit-card-check": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1638,6 +1826,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/crop.vue"
     },
+    "./crop-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/crop-ai.vue"
+    },
     "./cross": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cross.vue"
@@ -1657,6 +1849,14 @@
     "./cube": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cube.vue"
+    },
+    "./cube-2": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cube-2.vue"
+    },
+    "./cube-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cube-ai.vue"
     },
     "./cuboid": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1714,6 +1914,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cursor.vue"
     },
+    "./cursor-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cursor-ai.vue"
+    },
+    "./cursor-arrow": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/cursor-arrow.vue"
+    },
     "./curtains": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/curtains.vue"
@@ -1722,6 +1930,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cylinder.vue"
     },
+    "./d-pad": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/d-pad.vue"
+    },
     "./dartboard": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/dartboard.vue"
@@ -1729,6 +1941,10 @@
     "./database": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/database.vue"
+    },
+    "./database-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/database-ai.vue"
     },
     "./database-backup": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1866,6 +2082,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/download.vue"
     },
+    "./download-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/download-ai.vue"
+    },
     "./drill": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/drill.vue"
@@ -1930,6 +2150,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/eraser.vue"
     },
+    "./eraser-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eraser-ai.vue"
+    },
     "./ethernet-port": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/ethernet-port.vue"
@@ -1954,6 +2178,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/expand.vue"
     },
+    "./expand-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/expand-ai.vue"
+    },
     "./export": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/export.vue"
@@ -1962,9 +2190,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/external-link.vue"
     },
+    "./external-link-circle": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/external-link-circle.vue"
+    },
     "./eye": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/e/eye.vue"
+    },
+    "./eye-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/e/eye-ai.vue"
     },
     "./eye-closed": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1985,6 +2221,10 @@
     "./factory": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/factory.vue"
+    },
+    "./factory-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/factory-ai.vue"
     },
     "./fan": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2118,6 +2358,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-text.vue"
     },
+    "./file-text-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/file-text-ai.vue"
+    },
     "./file-type": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/file-type.vue"
@@ -2154,6 +2398,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/film.vue"
     },
+    "./film-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/film-ai.vue"
+    },
+    "./film-play": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/film-play.vue"
+    },
     "./filter": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/filter.vue"
@@ -2161,6 +2413,10 @@
     "./fingerprint": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/fingerprint.vue"
+    },
+    "./fingerprint-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/fingerprint-ai.vue"
     },
     "./fire-truck": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2238,6 +2494,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/focus.vue"
     },
+    "./focus-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/focus-ai.vue"
+    },
     "./fold-horizontal": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/fold-horizontal.vue"
@@ -2249,6 +2509,10 @@
     "./folder": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder.vue"
+    },
+    "./folder-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-ai.vue"
     },
     "./folder-archive": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2342,6 +2606,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/form.vue"
     },
+    "./form-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/form-ai.vue"
+    },
     "./forward": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/forward.vue"
@@ -2349,6 +2617,10 @@
     "./frame": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/frame.vue"
+    },
+    "./frame-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/frame-ai.vue"
     },
     "./fridge": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2374,9 +2646,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/function.vue"
     },
+    "./function-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/function-ai.vue"
+    },
     "./funnel": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/funnel.vue"
+    },
+    "./funnel-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/funnel-ai.vue"
     },
     "./gallery-horizontal": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2410,6 +2690,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/gamepad.vue"
     },
+    "./gamepad-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gamepad-ai.vue"
+    },
     "./gamepad-directional": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/gamepad-directional.vue"
@@ -2434,9 +2718,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/gauge.vue"
     },
+    "./gauge-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gauge-ai.vue"
+    },
     "./gem": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/gem.vue"
+    },
+    "./gem-emerald": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gem-emerald.vue"
     },
     "./ghost": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2445,6 +2737,10 @@
     "./gift": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/gift.vue"
+    },
+    "./gift-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/gift-ai.vue"
     },
     "./gift-bag": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2457,6 +2753,10 @@
     "./git-branch": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/git-branch.vue"
+    },
+    "./git-branch-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/git-branch-ai.vue"
     },
     "./git-branch-minus": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2482,6 +2782,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/git-compare-arrows.vue"
     },
+    "./git-conflict": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/git-conflict.vue"
+    },
     "./git-fork": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/git-fork.vue"
@@ -2501,6 +2805,10 @@
     "./git-pull-request": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/git-pull-request.vue"
+    },
+    "./git-pull-request-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/git-pull-request-ai.vue"
     },
     "./git-pull-request-closed": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2526,6 +2834,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/globe.vue"
     },
+    "./globe-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/globe-ai.vue"
+    },
     "./globe-code": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/globe-code.vue"
@@ -2541,6 +2853,10 @@
     "./graduation-cap": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/graduation-cap.vue"
+    },
+    "./graduation-cap-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/graduation-cap-ai.vue"
     },
     "./graph-hub": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2578,6 +2894,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/hammer.vue"
     },
+    "./hammer-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/hammer-ai.vue"
+    },
     "./hand": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/hand.vue"
@@ -2590,6 +2910,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/hand-tap.vue"
     },
+    "./hang-tag": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/hang-tag.vue"
+    },
     "./hanger": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/hanger.vue"
@@ -2597,6 +2921,10 @@
     "./hard-drive": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/hard-drive.vue"
+    },
+    "./hard-drive-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/hard-drive-ai.vue"
     },
     "./hard-drive-download": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2674,9 +3002,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/headset.vue"
     },
+    "./headset-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/headset-ai.vue"
+    },
     "./heart": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/heart.vue"
+    },
+    "./heart-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/heart-ai.vue"
     },
     "./heart-circle": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2706,13 +3042,25 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/highlighter.vue"
     },
+    "./highlighter-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/highlighter-ai.vue"
+    },
     "./history": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/history.vue"
     },
+    "./history-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/history-ai.vue"
+    },
     "./home": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/h/home.vue"
+    },
+    "./home-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/h/home-ai.vue"
     },
     "./hook": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2770,9 +3118,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/id-badge.vue"
     },
+    "./id-photo": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/id-photo.vue"
+    },
     "./image": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/image.vue"
+    },
+    "./image-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/image-ai.vue"
     },
     "./image-check": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2821,6 +3177,10 @@
     "./inbox": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/inbox.vue"
+    },
+    "./inbox-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/inbox-ai.vue"
     },
     "./inbox-arrow-down": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2894,6 +3254,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/k/kanban.vue"
     },
+    "./kanban-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/kanban-ai.vue"
+    },
     "./kettle": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/k/kettle.vue"
@@ -2926,6 +3290,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/k/keyboard.vue"
     },
+    "./keyboard-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/k/keyboard-ai.vue"
+    },
     "./ladder": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/ladder.vue"
@@ -2950,17 +3318,33 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/landmark.vue"
     },
+    "./landmark-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/landmark-ai.vue"
+    },
     "./languages": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/languages.vue"
+    },
+    "./languages-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/languages-ai.vue"
     },
     "./laptop": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/laptop.vue"
     },
+    "./laptop-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/laptop-ai.vue"
+    },
     "./lasso": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/lasso.vue"
+    },
+    "./lasso-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lasso-ai.vue"
     },
     "./lasso-select": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2974,6 +3358,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/layers.vue"
     },
+    "./layers-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layers-ai.vue"
+    },
     "./layers-minus": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/layers-minus.vue"
@@ -2986,13 +3374,29 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/layout-dashboard.vue"
     },
+    "./layout-dashboard-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-dashboard-ai.vue"
+    },
     "./layout-grid": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/layout-grid.vue"
     },
+    "./layout-grid-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-grid-ai.vue"
+    },
+    "./layout-header": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-header.vue"
+    },
     "./layout-list": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/layout-list.vue"
+    },
+    "./layout-masonry": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-masonry.vue"
     },
     "./layout-panel-left": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3002,13 +3406,25 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/layout-panel-top.vue"
     },
+    "./layout-sidebar": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-sidebar.vue"
+    },
     "./layout-template": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/layout-template.vue"
     },
+    "./layout-template-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-template-ai.vue"
+    },
     "./leaf": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/leaf.vue"
+    },
+    "./leaf-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/leaf-ai.vue"
     },
     "./letter-spacing": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3038,6 +3454,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/lightbulb.vue"
     },
+    "./lightbulb-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lightbulb-ai.vue"
+    },
     "./lightbulb-off": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/lightbulb-off.vue"
@@ -3066,6 +3486,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/link-2.vue"
     },
+    "./link-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/link-ai.vue"
+    },
     "./lipstick": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/lipstick.vue"
@@ -3074,6 +3498,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/list.vue"
     },
+    "./list-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/list-ai.vue"
+    },
     "./list-check": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/list-check.vue"
@@ -3081,6 +3509,10 @@
     "./list-checks": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/list-checks.vue"
+    },
+    "./list-checks-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/list-checks-ai.vue"
     },
     "./list-minus": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3138,6 +3570,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/locate.vue"
     },
+    "./locate-2": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/locate-2.vue"
+    },
     "./locate-fixed": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/locate-fixed.vue"
@@ -3153,6 +3589,10 @@
     "./lock": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/lock.vue"
+    },
+    "./lock-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/lock-ai.vue"
     },
     "./lock-keyhole": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3190,6 +3630,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/luggage.vue"
     },
+    "./luggage-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/luggage-ai.vue"
+    },
     "./lungs": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/lungs.vue"
@@ -3201,6 +3645,10 @@
     "./mail": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/mail.vue"
+    },
+    "./mail-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mail-ai.vue"
     },
     "./mail-check": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3254,6 +3702,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/map.vue"
     },
+    "./map-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/map-ai.vue"
+    },
     "./map-minus": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/map-minus.vue"
@@ -3261,6 +3713,10 @@
     "./map-pin": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/map-pin.vue"
+    },
+    "./map-pin-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/map-pin-ai.vue"
     },
     "./map-pin-check": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3314,6 +3770,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/megaphone.vue"
     },
+    "./megaphone-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/megaphone-ai.vue"
+    },
     "./megaphone-off": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/megaphone-off.vue"
@@ -3330,6 +3790,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/memory-stick.vue"
     },
+    "./memory-stick-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/memory-stick-ai.vue"
+    },
     "./menu": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/menu.vue"
@@ -3341,6 +3805,10 @@
     "./message-circle": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/message-circle.vue"
+    },
+    "./message-circle-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/message-circle-ai.vue"
     },
     "./message-circle-heart": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3369,6 +3837,10 @@
     "./message-square": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/message-square.vue"
+    },
+    "./message-square-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/message-square-ai.vue"
     },
     "./message-square-code": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3414,6 +3886,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/message-square-text.vue"
     },
+    "./message-square-text-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/message-square-text-ai.vue"
+    },
     "./message-square-warning": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/message-square-warning.vue"
@@ -3437,6 +3913,10 @@
     "./mic": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/mic.vue"
+    },
+    "./mic-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mic-ai.vue"
     },
     "./mic-off": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3477,6 +3957,10 @@
     "./monitor": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/monitor.vue"
+    },
+    "./monitor-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/monitor-ai.vue"
     },
     "./monitor-check": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3558,6 +4042,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/mouse-pointer-click.vue"
     },
+    "./mouse-wired": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/mouse-wired.vue"
+    },
     "./move": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/move.vue"
@@ -3594,6 +4082,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/music-2.vue"
     },
+    "./music-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/music-ai.vue"
+    },
     "./music-off": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/music-off.vue"
@@ -3622,9 +4114,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/n/network.vue"
     },
+    "./network-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/network-ai.vue"
+    },
     "./newspaper": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/n/newspaper.vue"
+    },
+    "./newspaper-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/newspaper-ai.vue"
     },
     "./nfc": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3645,6 +4145,10 @@
     "./notebook-text": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/n/notebook-text.vue"
+    },
+    "./notebook-text-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/n/notebook-text-ai.vue"
     },
     "./notepad": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3718,6 +4222,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/paint-bucket.vue"
     },
+    "./paint-bucket-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/paint-bucket-ai.vue"
+    },
     "./paint-roller": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/paint-roller.vue"
@@ -3726,9 +4234,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/paintbrush.vue"
     },
+    "./paintbrush-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/paintbrush-ai.vue"
+    },
     "./palette": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/palette.vue"
+    },
+    "./palette-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/palette-ai.vue"
     },
     "./panel-bottom": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3854,6 +4370,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/pen-tool.vue"
     },
+    "./pen-tool-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pen-tool-ai.vue"
+    },
     "./pencil": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/pencil.vue"
@@ -3874,6 +4394,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/pencil-ruler.vue"
     },
+    "./pencil-scribble": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pencil-scribble.vue"
+    },
     "./pencil-sparkles": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/pencil-sparkles.vue"
@@ -3885,6 +4409,10 @@
     "./percent": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/percent.vue"
+    },
+    "./percent-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/percent-ai.vue"
     },
     "./perfume": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3913,6 +4441,10 @@
     "./phone": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/phone.vue"
+    },
+    "./phone-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/phone-ai.vue"
     },
     "./phone-call": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3998,6 +4530,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/pin-off.vue"
     },
+    "./pin-tilt": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pin-tilt.vue"
+    },
     "./ping-pong": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/ping-pong.vue"
@@ -4006,6 +4542,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/pipette.vue"
     },
+    "./pipette-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pipette-ai.vue"
+    },
     "./pizza": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/pizza.vue"
@@ -4013,6 +4553,10 @@
     "./plane": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/plane.vue"
+    },
+    "./plane-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plane-ai.vue"
     },
     "./plane-landing": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4046,9 +4590,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/playlist.vue"
     },
+    "./playlist-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/playlist-ai.vue"
+    },
     "./plug": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/plug.vue"
+    },
+    "./plug-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/plug-ai.vue"
     },
     "./plug-zap": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4066,9 +4618,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/plus-square.vue"
     },
+    "./pocket-compass": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/pocket-compass.vue"
+    },
     "./podcast": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/podcast.vue"
+    },
+    "./podcast-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/podcast-ai.vue"
     },
     "./podium": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4094,9 +4654,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/presentation.vue"
     },
+    "./presentation-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/presentation-ai.vue"
+    },
     "./printer": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/printer.vue"
+    },
+    "./printer-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/printer-ai.vue"
     },
     "./printer-check": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4121,6 +4689,10 @@
     "./puzzle": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/p/puzzle.vue"
+    },
+    "./puzzle-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/p/puzzle-ai.vue"
     },
     "./pyramid": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4173,6 +4745,10 @@
     "./receipt": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/receipt.vue"
+    },
+    "./receipt-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/receipt-ai.vue"
     },
     "./record": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4234,6 +4810,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/reply.vue"
     },
+    "./reply-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/reply-ai.vue"
+    },
     "./reply-all": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/reply-all.vue"
@@ -4258,6 +4838,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/rocket.vue"
     },
+    "./rocket-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/rocket-ai.vue"
+    },
     "./rotate-3d": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/rotate-3d.vue"
@@ -4274,6 +4858,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/route.vue"
     },
+    "./route-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/route-ai.vue"
+    },
     "./router": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/router.vue"
@@ -4285,6 +4873,10 @@
     "./rss": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/rss.vue"
+    },
+    "./rubber-stamp": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/rubber-stamp.vue"
     },
     "./ruler": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4334,6 +4926,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/scaling.vue"
     },
+    "./scaling-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/scaling-ai.vue"
+    },
     "./scalpel": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/scalpel.vue"
@@ -4346,6 +4942,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/scan-barcode.vue"
     },
+    "./scan-barcode-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/scan-barcode-ai.vue"
+    },
     "./scan-eye": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/scan-eye.vue"
@@ -4353,6 +4953,10 @@
     "./scan-face": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/scan-face.vue"
+    },
+    "./scan-face-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/scan-face-ai.vue"
     },
     "./scan-fingerprint": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4374,6 +4978,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/scan-text.vue"
     },
+    "./scan-text-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/scan-text-ai.vue"
+    },
     "./scan-user": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/scan-user.vue"
@@ -4393,6 +5001,10 @@
     "./scissors": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/scissors.vue"
+    },
+    "./scissors-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/scissors-ai.vue"
     },
     "./scooter": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4458,6 +5070,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/send.vue"
     },
+    "./send-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/send-ai.vue"
+    },
     "./send-horizontal": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/send-horizontal.vue"
@@ -4478,6 +5094,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/server.vue"
     },
+    "./server-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/server-ai.vue"
+    },
     "./server-crash": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/server-crash.vue"
@@ -4494,6 +5114,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/settings.vue"
     },
+    "./settings-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/settings-ai.vue"
+    },
     "./settings-hexagon": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/settings-hexagon.vue"
@@ -4501,6 +5125,10 @@
     "./shapes": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/shapes.vue"
+    },
+    "./shapes-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shapes-ai.vue"
     },
     "./share": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4517,6 +5145,10 @@
     "./shield": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/shield.vue"
+    },
+    "./shield-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shield-ai.vue"
     },
     "./shield-alert": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4590,9 +5222,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/shirt.vue"
     },
+    "./shirt-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shirt-ai.vue"
+    },
     "./shopping-bag": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/shopping-bag.vue"
+    },
+    "./shopping-bag-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shopping-bag-ai.vue"
     },
     "./shopping-bag-check": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4605,6 +5245,10 @@
     "./shopping-cart": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/shopping-cart.vue"
+    },
+    "./shopping-cart-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shopping-cart-ai.vue"
     },
     "./shopping-cart-check": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4638,9 +5282,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/shuffle.vue"
     },
+    "./shutter": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/shutter.vue"
+    },
     "./sidebar": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sidebar.vue"
+    },
+    "./sidebar-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sidebar-ai.vue"
     },
     "./sigma": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4669,6 +5321,10 @@
     "./signature": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/signature.vue"
+    },
+    "./signature-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/signature-ai.vue"
     },
     "./signpost": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4710,6 +5366,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sliders.vue"
     },
+    "./sliders-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sliders-ai.vue"
+    },
     "./sliders-vertical": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sliders-vertical.vue"
@@ -4729,6 +5389,10 @@
     "./smartphone": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/smartphone.vue"
+    },
+    "./smartphone-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/smartphone-ai.vue"
     },
     "./smartphone-charging": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4794,6 +5458,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sparkle.vue"
     },
+    "./sparkle-rays": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sparkle-rays.vue"
+    },
     "./sparkles": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sparkles.vue"
@@ -4813,6 +5481,10 @@
     "./spell-check": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/spell-check.vue"
+    },
+    "./spell-check-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/spell-check-ai.vue"
     },
     "./spirit-level": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4910,6 +5582,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/square-pen.vue"
     },
+    "./square-pen-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/square-pen-ai.vue"
+    },
     "./square-play": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/square-play.vue"
@@ -4962,9 +5638,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/stamp.vue"
     },
+    "./stamp-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/stamp-ai.vue"
+    },
     "./star": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/star.vue"
+    },
+    "./star-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/star-ai.vue"
     },
     "./star-circle": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4982,9 +5666,17 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/star-square.vue"
     },
+    "./star-tilt": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/star-tilt.vue"
+    },
     "./steering-wheel": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/steering-wheel.vue"
+    },
+    "./steering-wheel-2": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/steering-wheel-2.vue"
     },
     "./step-back": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4998,6 +5690,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/stethoscope.vue"
     },
+    "./stethoscope-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/stethoscope-ai.vue"
+    },
     "./sticker": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sticker.vue"
@@ -5005,6 +5701,10 @@
     "./sticky-note": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sticky-note.vue"
+    },
+    "./sticky-note-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sticky-note-ai.vue"
     },
     "./sticky-notes": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5021,6 +5721,10 @@
     "./store": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/store.vue"
+    },
+    "./store-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/store-ai.vue"
     },
     "./street-lamp": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5058,6 +5762,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/subtitles.vue"
     },
+    "./subtitles-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/subtitles-ai.vue"
+    },
     "./subway": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/subway.vue"
@@ -5069,6 +5777,10 @@
     "./sun": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sun.vue"
+    },
+    "./sun-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sun-ai.vue"
     },
     "./sun-dim": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5126,6 +5838,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/table.vue"
     },
+    "./table-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/table-ai.vue"
+    },
     "./table-of-contents": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/table-of-contents.vue"
@@ -5134,6 +5850,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/tablet.vue"
     },
+    "./tablet-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tablet-ai.vue"
+    },
     "./tablet-smartphone": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/tablet-smartphone.vue"
@@ -5141,6 +5861,10 @@
     "./tag": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/tag.vue"
+    },
+    "./tag-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/tag-ai.vue"
     },
     "./tags": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5158,6 +5882,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/target.vue"
     },
+    "./target-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/target-ai.vue"
+    },
     "./target-arrow": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/target-arrow.vue"
@@ -5174,6 +5902,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/telescope.vue"
     },
+    "./telescope-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/telescope-ai.vue"
+    },
     "./tennis-ball": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/tennis-ball.vue"
@@ -5185,6 +5917,10 @@
     "./terminal": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/terminal.vue"
+    },
+    "./terminal-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/terminal-ai.vue"
     },
     "./test-tube": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5205,6 +5941,10 @@
     "./text-cursor-input": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/text-cursor-input.vue"
+    },
+    "./text-cursor-input-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/text-cursor-input-ai.vue"
     },
     "./text-initial": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5254,6 +5994,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/thumbs-up.vue"
     },
+    "./thumbs-up-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/thumbs-up-ai.vue"
+    },
     "./ticket": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/ticket.vue"
@@ -5269,6 +6013,10 @@
     "./timer": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/timer.vue"
+    },
+    "./timer-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/timer-ai.vue"
     },
     "./timer-off": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5297,6 +6045,10 @@
     "./toolbox": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/toolbox.vue"
+    },
+    "./toolbox-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/toolbox-ai.vue"
     },
     "./tooth": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5373,6 +6125,10 @@
     "./trending-up": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/trending-up.vue"
+    },
+    "./trending-up-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/trending-up-ai.vue"
     },
     "./trending-up-down": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5474,6 +6230,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/ungroup.vue"
     },
+    "./ungroup-shapes": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/ungroup-shapes.vue"
+    },
     "./unlink": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/unlink.vue"
@@ -5501,6 +6261,10 @@
     "./user": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/user.vue"
+    },
+    "./user-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/user-ai.vue"
     },
     "./user-check": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5590,6 +6354,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/users.vue"
     },
+    "./users-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/users-ai.vue"
+    },
     "./users-round": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/users-round.vue"
@@ -5610,6 +6378,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/v/variable.vue"
     },
+    "./variable-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/variable-ai.vue"
+    },
     "./vault": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/v/vault.vue"
@@ -5629,6 +6401,10 @@
     "./video": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/v/video.vue"
+    },
+    "./video-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/video-ai.vue"
     },
     "./video-call": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5669,6 +6445,10 @@
     "./volume-2": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/v/volume-2.vue"
+    },
+    "./volume-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/volume-ai.vue"
     },
     "./volume-minus": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5726,6 +6506,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/w/watch.vue"
     },
+    "./watch-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/watch-ai.vue"
+    },
     "./waves": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/w/waves.vue"
@@ -5745,6 +6529,10 @@
     "./webhook": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/w/webhook.vue"
+    },
+    "./webhook-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/webhook-ai.vue"
     },
     "./webhook-off": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5818,6 +6606,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/w/workflow.vue"
     },
+    "./workflow-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/workflow-ai.vue"
+    },
+    "./workflow-steps": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/workflow-steps.vue"
+    },
     "./wrap-text": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/w/wrap-text.vue"
@@ -5825,6 +6621,10 @@
     "./wrench": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/w/wrench.vue"
+    },
+    "./wrench-ai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wrench-ai.vue"
     },
     "./wristwatch": {
       "types": "./types/dd0bq22g.d.ts",

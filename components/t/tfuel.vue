@@ -5,6 +5,6 @@ import '../../css/h/hpepx755w.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="hpepx755w"/>`;
+const content = `<path class="hpepx755w"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:tfuel" /></template>

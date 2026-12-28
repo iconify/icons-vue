@@ -5,6 +5,6 @@ import '../../css/k/ks4jvob4y.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="ks4jvob4y"/>`;
+const content = `<path class="ks4jvob4y"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:eti" /></template>

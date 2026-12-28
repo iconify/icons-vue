@@ -6,6 +6,6 @@ import '../../css/t/ttfe232er.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="qapg4nbep"/><path class="ttfe232er"/>`;
+const content = `<path class="qapg4nbep"/><path class="ttfe232er"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:carbon" /></template>

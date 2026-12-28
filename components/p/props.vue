@@ -5,6 +5,6 @@ import '../../css/t/tnjos3bch.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="tnjos3bch"/>`;
+const content = `<path class="tnjos3bch"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:props" /></template>

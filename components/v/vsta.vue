@@ -7,6 +7,6 @@ import '../../css/z/zv6lc8bha.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="fi4gflb_o"/><path class="srtt_j7am"/><path class="zv6lc8bha"/>`;
+const content = `<path class="fi4gflb_o"/><path class="srtt_j7am"/><path class="zv6lc8bha"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:vsta" /></template>

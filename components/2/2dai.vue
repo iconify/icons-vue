@@ -8,6 +8,6 @@ import '../../css/u/uh_58qkir.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="op6-5trqx"/><path class="kufg_y_4u"/><path clip-rule="evenodd" class="dl849rwsk"/><path clip-rule="evenodd" class="uh_58qkir"/>`;
+const content = `<path class="op6-5trqx"/><path class="kufg_y_4u"/><path class="dl849rwsk"/><path class="uh_58qkir"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:2dai" /></template>

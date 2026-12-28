@@ -8,6 +8,6 @@ import '../../css/d/d6-s8fbyh.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="fnxfqpbmo"/><path clip-rule="evenodd" class="rv1y__2ie"/><path class="uoqs5ac6i"/><path class="d6-s8fbyh"/>`;
+const content = `<path class="fnxfqpbmo"/><path class="rv1y__2ie"/><path class="uoqs5ac6i"/><path class="d6-s8fbyh"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:chain" /></template>

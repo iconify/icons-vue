@@ -5,6 +5,6 @@ import '../../css/c/czu8ml68d.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="czu8ml68d"/>`;
+const content = `<path class="czu8ml68d"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:nwc" /></template>

@@ -8,6 +8,6 @@ import '../../css/c/c567p_bvn.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="upa1hq44h"/><path class="qmqyfo5li"/><path class="x_6hhwb6i"/><path class="c567p_bvn"/>`;
+const content = `<path class="upa1hq44h"/><path class="qmqyfo5li"/><path class="x_6hhwb6i"/><path class="c567p_bvn"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:adapad" /></template>

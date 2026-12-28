@@ -8,6 +8,6 @@ import '../../css/i/inlew3bgh.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="dor-qnbot"/><path class="uzfziisgz"/><path clip-rule="evenodd" class="jv7_enpyu"/><path clip-rule="evenodd" class="inlew3bgh"/>`;
+const content = `<path class="dor-qnbot"/><path class="uzfziisgz"/><path class="jv7_enpyu"/><path class="inlew3bgh"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:eth" /></template>

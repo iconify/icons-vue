@@ -9,6 +9,6 @@ import '../../css/k/k7hj2lt9d.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="zfo7ih4ii"/><path class="uo8ej_iun"/><path class="hbsz9tbuj"/><path clip-rule="evenodd" class="uxr0fqbrg"/><path class="k7hj2lt9d"/>`;
+const content = `<path class="zfo7ih4ii"/><path class="uo8ej_iun"/><path class="hbsz9tbuj"/><path class="uxr0fqbrg"/><path class="k7hj2lt9d"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:bbank" /></template>

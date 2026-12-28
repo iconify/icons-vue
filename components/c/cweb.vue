@@ -5,6 +5,6 @@ import '../../css/f/ff5ivpbev.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="ff5ivpbev"/>`;
+const content = `<path class="ff5ivpbev"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:cweb" /></template>

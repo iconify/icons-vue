@@ -5,6 +5,6 @@ import '../../css/e/e-64hbpsi.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="e-64hbpsi"/>`;
+const content = `<path class="e-64hbpsi"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:hbb" /></template>

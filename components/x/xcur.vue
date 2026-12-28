@@ -5,6 +5,6 @@ import '../../css/j/jhlu70bij.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="jhlu70bij"/>`;
+const content = `<path class="jhlu70bij"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:xcur" /></template>

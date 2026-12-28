@@ -5,6 +5,6 @@ import '../../css/v/vof7ihrjh.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="vof7ihrjh"/>`;
+const content = `<path class="vof7ihrjh"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:canton" /></template>

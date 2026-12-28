@@ -8,6 +8,6 @@ import '../../css/c/c1r-wtblo.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="f2cvywb3g"/><path clip-rule="evenodd" class="x1i6yhgya"/><path clip-rule="evenodd" class="k5gujvbth"/><path clip-rule="evenodd" class="c1r-wtblo"/>`;
+const content = `<path class="f2cvywb3g"/><path class="x1i6yhgya"/><path class="k5gujvbth"/><path class="c1r-wtblo"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:pex" /></template>

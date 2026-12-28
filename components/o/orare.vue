@@ -5,6 +5,6 @@ import '../../css/k/k7knhzb_t.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="k7knhzb_t"/>`;
+const content = `<path class="k7knhzb_t"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:orare" /></template>

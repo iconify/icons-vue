@@ -5,6 +5,6 @@ import '../../css/z/znh1p3cxt.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="znh1p3cxt"/>`;
+const content = `<path class="znh1p3cxt"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:egc" /></template>

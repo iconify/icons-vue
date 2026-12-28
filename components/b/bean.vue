@@ -5,6 +5,6 @@ import '../../css/s/shvqdb_ak.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="shvqdb_ak"/>`;
+const content = `<path class="shvqdb_ak"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:bean" /></template>

@@ -5,6 +5,6 @@ import '../../css/m/m2hovyb_y.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="m2hovyb_y"/>`;
+const content = `<path class="m2hovyb_y"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:swissborg" /></template>

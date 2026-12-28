@@ -5,6 +5,6 @@ import '../../css/h/h8_28dbhi.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="h8_28dbhi"/>`;
+const content = `<path class="h8_28dbhi"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:gram" /></template>

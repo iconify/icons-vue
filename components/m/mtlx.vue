@@ -5,6 +5,6 @@ import '../../css/f/f4ndxyr-p.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="f4ndxyr-p"/>`;
+const content = `<path class="f4ndxyr-p"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:mtlx" /></template>

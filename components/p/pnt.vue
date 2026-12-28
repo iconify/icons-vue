@@ -5,6 +5,6 @@ import '../../css/i/iw8g1x_vn.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="iw8g1x_vn"/>`;
+const content = `<path class="iw8g1x_vn"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:pnt" /></template>

@@ -9,6 +9,6 @@ import '../../css/x/x6tqtm9ls.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="v82e24b6u"/><path class="xesggzbzh"/><path clip-rule="evenodd" class="o0t_mxbai"/><path class="u4xuplbqa"/><path clip-rule="evenodd" class="x6tqtm9ls"/>`;
+const content = `<path class="v82e24b6u"/><path class="xesggzbzh"/><path class="o0t_mxbai"/><path class="u4xuplbqa"/><path class="x6tqtm9ls"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:future" /></template>

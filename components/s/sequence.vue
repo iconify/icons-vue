@@ -5,6 +5,6 @@ import '../../css/n/n6sglgzbw.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="n6sglgzbw"/>`;
+const content = `<path class="n6sglgzbw"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:sequence" /></template>

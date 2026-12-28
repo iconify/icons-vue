@@ -6,6 +6,6 @@ import '../../css/n/n_iamfbpj.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="ss2xjkb3d"/><path class="n_iamfbpj"/>`;
+const content = `<path class="ss2xjkb3d"/><path class="n_iamfbpj"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:metav" /></template>

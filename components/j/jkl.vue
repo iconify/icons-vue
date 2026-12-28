@@ -5,6 +5,6 @@ import '../../css/j/j31nssb2n.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="j31nssb2n"/>`;
+const content = `<path class="j31nssb2n"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:jkl" /></template>

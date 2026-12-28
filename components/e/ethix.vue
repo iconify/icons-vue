@@ -5,6 +5,6 @@ import '../../css/p/pk16isbqr.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="pk16isbqr"/>`;
+const content = `<path class="pk16isbqr"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:ethix" /></template>

@@ -5,6 +5,6 @@ import '../../css/v/v3d21z9sg.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="v3d21z9sg"/>`;
+const content = `<path class="v3d21z9sg"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:enkrypt" /></template>

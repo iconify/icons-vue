@@ -5,6 +5,6 @@ import '../../css/b/b3dt5cctf.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="b3dt5cctf"/>`;
+const content = `<path class="b3dt5cctf"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:dlc" /></template>

@@ -15,6 +15,6 @@ import '../../css/y/yqc8tabmz.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="csl5isvbk"/><path class="uf1adw_xr"/><path clip-rule="evenodd" class="ng6g_ncvv"/><path class="tsht64rpf"/><path clip-rule="evenodd" class="opqvbccwx"/><path class="fjncp5bbf"/><path class="mvxg8pm-w"/><path class="txh45owyo"/><path class="r2jt9_b6y"/><path class="s8v1_mn5t"/><path class="yqc8tabmz"/>`;
+const content = `<path class="csl5isvbk"/><path class="uf1adw_xr"/><path class="ng6g_ncvv"/><path class="tsht64rpf"/><path class="opqvbccwx"/><path class="fjncp5bbf"/><path class="mvxg8pm-w"/><path class="txh45owyo"/><path class="r2jt9_b6y"/><path class="s8v1_mn5t"/><path class="yqc8tabmz"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:obsr" /></template>

@@ -5,6 +5,6 @@ import '../../css/b/brcwsrjui.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="brcwsrjui"/>`;
+const content = `<path class="brcwsrjui"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:wozx" /></template>

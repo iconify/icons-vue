@@ -7,6 +7,6 @@ import '../../css/n/n3q-_-bof.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g clip-rule="evenodd" class="n1lsf0bnc"><path class="arykzvbqg"/><path class="n3q-_-bof"/></g>`;
+const content = `<g class="n1lsf0bnc"><path class="arykzvbqg"/><path class="n3q-_-bof"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:lon" /></template>

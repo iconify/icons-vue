@@ -5,6 +5,6 @@ import '../../css/g/g82cs2e2y.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="g82cs2e2y"/>`;
+const content = `<path class="g82cs2e2y"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:ali" /></template>

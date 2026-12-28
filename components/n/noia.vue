@@ -5,6 +5,6 @@ import '../../css/j/j7_aaqnuy.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="j7_aaqnuy"/>`;
+const content = `<path class="j7_aaqnuy"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:noia" /></template>

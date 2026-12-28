@@ -5,6 +5,6 @@ import '../../css/h/h5_s15unc.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="h5_s15unc"/>`;
+const content = `<path class="h5_s15unc"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:mina" /></template>

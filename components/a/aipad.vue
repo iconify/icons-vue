@@ -5,6 +5,6 @@ import '../../css/l/ljjea8bpm.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="ljjea8bpm"/>`;
+const content = `<path class="ljjea8bpm"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:aipad" /></template>

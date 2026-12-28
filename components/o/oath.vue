@@ -6,6 +6,6 @@ import '../../css/d/d0za96bnn.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="ehpyr2bhb"/><path class="d0za96bnn"/>`;
+const content = `<path class="ehpyr2bhb"/><path class="d0za96bnn"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:oath" /></template>

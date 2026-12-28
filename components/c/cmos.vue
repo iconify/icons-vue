@@ -15,6 +15,6 @@ import '../../css/n/nzkrizz9p.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="kmkfzkbcc"/><path class="uum6b2bch"/><path class="ms1qi7b-c"/><path class="ooi45kngq"/><path class="q2bkg4b2g"/><path class="o9c7v_i_f"/><path class="qvhz-nept"/><path class="cigcokbga"/><path class="h2fx8bcjl"/><path class="t75lpvdze"/><path clip-rule="evenodd" class="nzkrizz9p"/>`;
+const content = `<path class="kmkfzkbcc"/><path class="uum6b2bch"/><path class="ms1qi7b-c"/><path class="ooi45kngq"/><path class="q2bkg4b2g"/><path class="o9c7v_i_f"/><path class="qvhz-nept"/><path class="cigcokbga"/><path class="h2fx8bcjl"/><path class="t75lpvdze"/><path class="nzkrizz9p"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:cmos" /></template>

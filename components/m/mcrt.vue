@@ -18,6 +18,6 @@ import '../../css/i/ia8f4tbnv.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="ury6c83fr"/><path clip-rule="evenodd" class="x91udfb2n"/><path class="uereeiwkx"/><path class="niku9i3zl"/><path class="wnpw1c4cm"/><path class="scmvo830e"/><path class="vnw2pab7j"/><path class="dax60kygw"/><path class="r5r7n1yui"/><path class="s88b243ne"/><path class="miulme4xg"/><path class="wwq6fqn3u"/><path class="j17hq-b9g"/><path class="ia8f4tbnv"/>`;
+const content = `<path class="ury6c83fr"/><path class="x91udfb2n"/><path class="uereeiwkx"/><path class="niku9i3zl"/><path class="wnpw1c4cm"/><path class="scmvo830e"/><path class="vnw2pab7j"/><path class="dax60kygw"/><path class="r5r7n1yui"/><path class="s88b243ne"/><path class="miulme4xg"/><path class="wwq6fqn3u"/><path class="j17hq-b9g"/><path class="ia8f4tbnv"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:mcrt" /></template>

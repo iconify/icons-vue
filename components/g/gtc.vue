@@ -7,6 +7,6 @@ import '../../css/b/bhgkw0brf.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g clip-rule="evenodd" class="n1lsf0bnc"><path class="fealmqqvi"/><path class="bhgkw0brf"/></g>`;
+const content = `<g class="n1lsf0bnc"><path class="fealmqqvi"/><path class="bhgkw0brf"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:gtc" /></template>

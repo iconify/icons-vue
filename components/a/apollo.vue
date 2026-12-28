@@ -5,6 +5,6 @@ import '../../css/n/ninkgibjg.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="ninkgibjg"/>`;
+const content = `<path class="ninkgibjg"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:apollo" /></template>

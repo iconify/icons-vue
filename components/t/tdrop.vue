@@ -5,6 +5,6 @@ import '../../css/u/u83iggicj.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="u83iggicj"/>`;
+const content = `<path class="u83iggicj"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:tdrop" /></template>

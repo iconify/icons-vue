@@ -7,6 +7,6 @@ import '../../css/a/ajilzybch.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="ybxut3bqm"/><path clip-rule="evenodd" class="qapg4nbep"/><path class="ajilzybch"/>`;
+const content = `<path class="ybxut3bqm"/><path class="qapg4nbep"/><path class="ajilzybch"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:blxm" /></template>

@@ -6,6 +6,6 @@ import '../../css/i/icy1kprcx.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="j0mjxcc0d"/><path clip-rule="evenodd" class="icy1kprcx"/>`;
+const content = `<path class="j0mjxcc0d"/><path class="icy1kprcx"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:tips" /></template>

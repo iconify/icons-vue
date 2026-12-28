@@ -5,6 +5,6 @@ import '../../css/y/yd6gstblg.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="yd6gstblg"/>`;
+const content = `<path class="yd6gstblg"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:obot" /></template>

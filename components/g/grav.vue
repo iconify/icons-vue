@@ -11,6 +11,6 @@ import '../../css/q/q8rlsqbfu.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="wjcralbgb"/><path clip-rule="evenodd" class="c69tzz_ao"/><path clip-rule="evenodd" class="x01tv3b7d"/><path clip-rule="evenodd" class="qsb2wdkcm"/><path clip-rule="evenodd" class="or-s3ab2l"/><path class="oidwmib6t"/><path class="q8rlsqbfu"/>`;
+const content = `<path class="wjcralbgb"/><path class="c69tzz_ao"/><path class="x01tv3b7d"/><path class="qsb2wdkcm"/><path class="or-s3ab2l"/><path class="oidwmib6t"/><path class="q8rlsqbfu"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="token:grav" /></template>

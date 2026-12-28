@@ -22,6 +22,6 @@ import '../../css/g/g0pee4bau.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":512,"height":512};
-const content = `<defs><clipPath id="SVGsPhdzeTn"><path class="sx269eb7s"/></clipPath></defs><g clip-path="url(#SVGsPhdzeTn)" transform="translate(-128)scale(1.0321)" class="d2kvgvbvc"><path class="zj84r6bmn"/><path class="ksbod8zpj"/><path class="p90q2o2we"/><path class="d5mjq3_di"/><path class="d_g_xnx6n"/><path class="i_3cwub8n"/><path class="rklwr9b8e"/><path class="r8km3bcpa"/><path class="p5au6hbzu"/><path class="t54ymubhh"/><path class="coxdnqbmn"/><path class="ufiu_l3nf"/><path class="ryc8e9b1s"/><path class="y-rcx7b7r"/><path class="xp0wdmb2r"/><path class="g0pee4bau"/></g>`;
+const content = `<defs><clipPath id="SVGsPhdzeTn"><path class="sx269eb7s"/></clipPath></defs><g clip-path="url(#SVGsPhdzeTn)" transform="translate(-128)scale(1.0323)" class="d2kvgvbvc"><path class="zj84r6bmn"/><path class="ksbod8zpj"/><path class="p90q2o2we"/><path class="d5mjq3_di"/><path class="d_g_xnx6n"/><path class="i_3cwub8n"/><path class="rklwr9b8e"/><path class="r8km3bcpa"/><path class="p5au6hbzu"/><path class="t54ymubhh"/><path class="coxdnqbmn"/><path class="ufiu_l3nf"/><path class="ryc8e9b1s"/><path class="y-rcx7b7r"/><path class="xp0wdmb2r"/><path class="g0pee4bau"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="flag:sa-1x1" /></template>

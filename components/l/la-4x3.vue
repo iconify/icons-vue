@@ -1,14 +1,12 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/o/o83hmlbdl.css';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/v/v6ez2ob9b.css';
-import '../../css/f/fc94kxbxf.css';
-import '../../css/s/sbq4c8a0b.css';
+import '../../css/d/dbwss0bxe.css';
+import '../../css/a/aktxs40lt.css';
+import '../../css/s/so6awobqx.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":640,"height":480};
-const content = `<defs><clipPath id="SVGw2PjFdIA"><path class="o83hmlbdl"/></clipPath></defs><g clip-path="url(#SVGw2PjFdIA)" class="d2kvgvbvc"><path class="v6ez2ob9b"/><path class="fc94kxbxf"/><path class="sbq4c8a0b"/></g>`;
+const content = `<path class="dbwss0bxe"/><path class="aktxs40lt"/><circle class="so6awobqx"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="flag:la-4x3" /></template>

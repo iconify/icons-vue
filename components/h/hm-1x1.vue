@@ -1,15 +1,15 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
 import '../../css/v/v72wjjzip.css';
-import '../../css/c/c1kcvvb4w.css';
-import '../../css/n/nh9al-bvy.css';
-import '../../css/v/v3canabei.css';
-import '../../css/e/evlb-cchq.css';
-import '../../css/h/hs0og3bqf.css';
+import '../../css/z/zxtzfcbwu.css';
+import '../../css/m/myi-9yufn.css';
+import '../../css/p/p5iiwl7lj.css';
+import '../../css/b/bb2ifdqfr.css';
+import '../../css/a/a9gajpuni.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":512,"height":512};
-const content = `<path class="v72wjjzip"/><path class="c1kcvvb4w"/><path class="nh9al-bvy"/><path class="v3canabei"/><path class="evlb-cchq"/><path class="hs0og3bqf"/>`;
+const content = `<path class="v72wjjzip"/><path class="zxtzfcbwu"/><path class="myi-9yufn"/><path class="p5iiwl7lj"/><path class="bb2ifdqfr"/><path class="a9gajpuni"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="flag:hm-1x1" /></template>

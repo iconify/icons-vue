@@ -12,6 +12,6 @@ import '../../css/p/py7_q2ucp.css';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":512,"height":512};
-const content = `<path class="qksq_ubpp"/><path class="zf_go4j9d"/><path class="b3f_eccjm"/><path class="m3gnm5brv"/><g transform="translate(-35.6 26.7)scale(.96552)" class="b2gkfgb8m"><path class="kj16_z_mi"/><g id="SVG2vNlse9L"><path class="im442_tet"/><path class="py7_q2ucp"/></g><use width="100%" height="100%" href="#SVG2vNlse9L" transform="matrix(-1 0 0 1 220 0)"/></g>`;
+const content = `<path class="qksq_ubpp"/><path class="zf_go4j9d"/><path class="b3f_eccjm"/><path class="m3gnm5brv"/><g transform="translate(-38.2 -.2)scale(1.0788)" class="b2gkfgb8m"><path class="kj16_z_mi"/><g id="SVG2vNlse9L"><path class="im442_tet"/><path class="py7_q2ucp"/></g><use width="100%" height="100%" href="#SVG2vNlse9L" transform="matrix(-1 0 0 1 220 0)"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="flag:vu-1x1" /></template>

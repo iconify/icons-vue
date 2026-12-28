@@ -1,15 +1,15 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/y/ygkzszo4g.css';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/a/aw0wz_bot.css';
-import '../../css/n/nhsvu5unl.css';
-import '../../css/f/fd89gybyn.css';
-import '../../css/q/q9sn6zbpf.css';
+import '../../css/w/womnkwc8d.css';
+import '../../css/e/ee3n-ybbc.css';
+import '../../css/a/acicsl2rh.css';
+import '../../css/d/d20s0p7uf.css';
+import '../../css/r/rmhngxw5i.css';
+import '../../css/l/l6ucw1zma.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":640,"height":480};
-const content = `<defs><clipPath id="SVG2j6L5NBb"><path class="ygkzszo4g"/></clipPath></defs><g clip-path="url(#SVG2j6L5NBb)" transform="translate(115.7)scale(.94)" class="d2kvgvbvc"><path class="aw0wz_bot"/><path class="nhsvu5unl"/><path class="fd89gybyn"/><path class="q9sn6zbpf"/></g>`;
+const content = `<path class="womnkwc8d"/><path class="ee3n-ybbc"/><path class="acicsl2rh"/><path class="d20s0p7uf"/><path class="rmhngxw5i"/><path class="l6ucw1zma"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="flag:cv-4x3" /></template>

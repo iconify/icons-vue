@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/gravity-ui",
   "type": "module",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "homepage": "https://icon-sets.iconify.design/gravity-ui/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -2081,6 +2081,10 @@
     "./layout-split-rows": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/l/layout-split-rows.vue"
+    },
+    "./layout-split-rows-mixed": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/l/layout-split-rows-mixed.vue"
     },
     "./layout-split-side-content-left": {
       "types": "./types/dd0bq22g.d.ts",

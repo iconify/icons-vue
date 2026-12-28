@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/devicon",
   "type": "module",
-  "version": "1.0.53",
+  "version": "1.0.54",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -198,6 +198,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/apacheignite-wordmark.vue"
     },
+    "./apachejmeter": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/apachejmeter.vue"
+    },
+    "./apachejmeter-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/apachejmeter-wordmark.vue"
+    },
     "./apachekafka": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/apachekafka.vue"
@@ -205,6 +213,14 @@
     "./apachekafka-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/apachekafka-wordmark.vue"
+    },
+    "./apachesolr": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/apachesolr.vue"
+    },
+    "./apachesolr-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/apachesolr-wordmark.vue"
     },
     "./apachespark": {
       "types": "./types/dd0bq22g.d.ts",
@@ -345,6 +361,10 @@
     "./azurelogicapps": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/azurelogicapps.vue"
+    },
+    "./azureopenai": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/azureopenai.vue"
     },
     "./azuresqldatabase": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1062,6 +1082,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/discordjs-wordmark.vue"
     },
+    "./discordpy": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/d/discordpy.vue"
+    },
     "./djangorest": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/d/djangorest.vue"
@@ -1329,6 +1353,10 @@
     "./feathersjs": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/feathersjs.vue"
+    },
+    "./fediverse": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/fediverse.vue"
     },
     "./fedora": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1706,6 +1734,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/googlecolab.vue"
     },
+    "./googleforms": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/googleforms.vue"
+    },
     "./goravel": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/goravel.vue"
@@ -1745,6 +1777,14 @@
     "./grails": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/grails.vue"
+    },
+    "./grav": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/grav.vue"
+    },
+    "./grav-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/grav-wordmark.vue"
     },
     "./groovy": {
       "types": "./types/dd0bq22g.d.ts",
@@ -1958,6 +1998,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/illustrator.vue"
     },
+    "./imba": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/imba.vue"
+    },
+    "./imba-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/imba-wordmark.vue"
+    },
     "./inertiajs": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/inertiajs.vue"
@@ -2157,6 +2205,14 @@
     "./juce-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/j/juce-wordmark.vue"
+    },
+    "./judge0": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/j/judge0.vue"
+    },
+    "./judge0-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/j/judge0-wordmark.vue"
     },
     "./jule": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2665,6 +2721,10 @@
     "./micronaut-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/micronaut-wordmark.vue"
+    },
+    "./microsoftentraid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/microsoftentraid.vue"
     },
     "./microsoftgraph": {
       "types": "./types/dd0bq22g.d.ts",
@@ -3786,6 +3846,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/remix-wordmark.vue"
     },
+    "./remixide": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/remixide.vue"
+    },
+    "./remixide-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/remixide-wordmark.vue"
+    },
     "./render": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/render.vue"
@@ -3950,6 +4018,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/scikitlearn.vue"
     },
+    "./scrapy": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/scrapy.vue"
+    },
+    "./scrapy-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/scrapy-wordmark.vue"
+    },
     "./sdl": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sdl.vue"
@@ -4102,6 +4178,14 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sonarqubeforide-wordmark.vue"
     },
+    "./sonarqubeserver": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sonarqubeserver.vue"
+    },
+    "./sonarqubeserver-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/sonarqubeserver-wordmark.vue"
+    },
     "./sourceengine": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sourceengine.vue"
@@ -4177,6 +4261,14 @@
     "./sqlite-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/sqlite-wordmark.vue"
+    },
+    "./squid": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/squid.vue"
+    },
+    "./squid-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/squid-wordmark.vue"
     },
     "./ssh": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4438,6 +4530,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/tauri-wordmark.vue"
     },
+    "./teal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/teal.vue"
+    },
     "./teamcity": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/teamcity.vue"
@@ -4445,6 +4541,14 @@
     "./teamcity-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/teamcity-wordmark.vue"
+    },
+    "./telegraf": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/telegraf.vue"
+    },
+    "./telegraf-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/telegraf-wordmark.vue"
     },
     "./teleport": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4493,6 +4597,14 @@
     "./terramate-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/terramate-wordmark.vue"
+    },
+    "./testcafe": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/testcafe.vue"
+    },
+    "./testcafe-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/testcafe-wordmark.vue"
     },
     "./testinglibrary": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4625,6 +4737,14 @@
     "./trello-wordmark": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/trello-wordmark.vue"
+    },
+    "./trino": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/trino.vue"
+    },
+    "./trino-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/trino-wordmark.vue"
     },
     "./trpc": {
       "types": "./types/dd0bq22g.d.ts",
@@ -4790,6 +4910,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/v/vault-wordmark.vue"
     },
+    "./vector": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/vector.vue"
+    },
     "./veevalidate": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/v/veevalidate.vue"
@@ -4918,6 +5042,22 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/v/vyper-wordmark.vue"
     },
+    "./wagtail": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wagtail.vue"
+    },
+    "./wagtail-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wagtail-wordmark.vue"
+    },
+    "./wails": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wails.vue"
+    },
+    "./wails-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/wails-wordmark.vue"
+    },
     "./wakatime": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/w/wakatime.vue"
@@ -4945,6 +5085,14 @@
     "./web3js": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/w/web3js.vue"
+    },
+    "./webcomponents": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/webcomponents.vue"
+    },
+    "./webdriverio": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/webdriverio.vue"
     },
     "./webflow": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5113,6 +5261,14 @@
     "./yunohost": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/y/yunohost.vue"
+    },
+    "./zabbix": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/z/zabbix.vue"
+    },
+    "./zabbix-wordmark": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/z/zabbix-wordmark.vue"
     },
     "./zed": {
       "types": "./types/dd0bq22g.d.ts",

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/cbi",
   "type": "module",
-  "version": "1.0.65",
+  "version": "1.0.66",
   "homepage": "https://icon-sets.iconify.design/cbi/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -3154,6 +3154,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/immich.vue"
     },
+    "./indigo-o2-roundall": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/indigo-o2-roundall.vue"
+    },
     "./infimech": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/infimech.vue"
@@ -4333,6 +4337,18 @@
     "./nzpost": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/n/nzpost.vue"
+    },
+    "./o2": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/o2.vue"
+    },
+    "./o2-arena": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/o2-arena.vue"
+    },
+    "./o2-arena-roundall": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/o/o2-arena-roundall.vue"
     },
     "./oauth": {
       "types": "./types/dd0bq22g.d.ts",

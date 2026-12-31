@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/lucide",
   "type": "module",
-  "version": "1.0.104",
+  "version": "1.0.105",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "ISC",
@@ -462,6 +462,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/arrows-from-axis-vertical.vue"
     },
+    "./arrows-out-vertical-in-horizontal": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/a/arrows-out-vertical-in-horizontal.vue"
+    },
     "./arrows-to-axis-dashed-horizontal": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/a/arrows-to-axis-dashed-horizontal.vue"
@@ -661,6 +665,10 @@
     "./banknote": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/b/banknote.vue"
+    },
+    "./banknote-arrow-bend-up-left": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/b/banknote-arrow-bend-up-left.vue"
     },
     "./banknote-arrow-down": {
       "types": "./types/dd0bq22g.d.ts",
@@ -2370,6 +2378,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/closed-caption.vue"
     },
+    "./clothes-iron": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/c/clothes-iron.vue"
+    },
     "./cloud": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/c/cloud.vue"
@@ -3669,6 +3681,10 @@
     "./folder-network": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/folder-network.vue"
+    },
+    "./folder-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/folder-off.vue"
     },
     "./folder-open": {
       "types": "./types/dd0bq22g.d.ts",
@@ -5273,6 +5289,14 @@
     "./martini": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/m/martini.vue"
+    },
+    "./material-roll": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/material-roll.vue"
+    },
+    "./material-roll-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/m/material-roll-off.vue"
     },
     "./maximize": {
       "types": "./types/dd0bq22g.d.ts",
@@ -7246,6 +7270,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/smartphone-charging.vue"
     },
+    "./smartphone-music": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/s/smartphone-music.vue"
+    },
     "./smartphone-nfc": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/s/smartphone-nfc.vue"
@@ -8326,6 +8354,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/text-initial.vue"
     },
+    "./text-margins": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/text-margins.vue"
+    },
     "./text-pen": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/text-pen.vue"
@@ -8529,6 +8561,10 @@
     "./trash-off": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/t/trash-off.vue"
+    },
+    "./trash-rotate-ccw": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/t/trash-rotate-ccw.vue"
     },
     "./tree-deciduous": {
       "types": "./types/dd0bq22g.d.ts",
@@ -8838,6 +8874,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/users-collaboration.vue"
     },
+    "./users-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/users-plus.vue"
+    },
     "./users-round": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/users-round.vue"
@@ -8845,6 +8885,10 @@
     "./users-round-collaboration": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/u/users-round-collaboration.vue"
+    },
+    "./users-round-plus": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/u/users-round-plus.vue"
     },
     "./utensils": {
       "types": "./types/dd0bq22g.d.ts",
@@ -8993,6 +9037,26 @@
     "./warehouse": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/w/warehouse.vue"
+    },
+    "./warehouse-arrow-down": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/warehouse-arrow-down.vue"
+    },
+    "./warehouse-arrow-up": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/warehouse-arrow-up.vue"
+    },
+    "./warehouse-lock": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/warehouse-lock.vue"
+    },
+    "./warehouse-opened": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/warehouse-opened.vue"
+    },
+    "./warehouse-plug": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/w/warehouse-plug.vue"
     },
     "./warehouse-waves": {
       "types": "./types/dd0bq22g.d.ts",

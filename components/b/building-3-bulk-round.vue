@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="u_8fa3j-i"/><path class="df8w3-fyp"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="u_8fa3j-i"/><path class="r6ydckbug"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:building-3-bulk-round" /></template>
 <style>
@@ -12,8 +12,8 @@ const content = `<g class="cuyn6tgcc"><path class="u_8fa3j-i"/><path class="df8w
   fill: currentColor;
 }
 
-.df8w3-fyp {
-  d: path("M6 4a1 1 0 0 1 1-1h8a5 5 0 0 1 5 5v11h1a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2h1v-4.078a5 5 0 0 1 1.876-3.904L6 10.919Zm7.124 6.218l1 .8A5 5 0 0 1 16 14.922V19h2V8a3 3 0 0 0-3-3H8v4.539a5 5 0 0 1 5.124.679M7.126 12.58A3 3 0 0 0 6 14.922V19h8v-4.078c0-.911-.414-1.773-1.126-2.342l-1-.8a3 3 0 0 0-3.748 0Z");
+.r6ydckbug {
+  d: path("M3 19h1v-4.078a5 5 0 0 1 1.876-3.904l1-.8a5 5 0 0 1 6.248 0l1 .8A5 5 0 0 1 16 14.922V19h5a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2m11 0v-4.078c0-.911-.414-1.773-1.126-2.342l-1-.8a3 3 0 0 0-3.748 0l-1 .8A3 3 0 0 0 6 14.922V19Z");
 }
 
 .u_8fa3j-i {

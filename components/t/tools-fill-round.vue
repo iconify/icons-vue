@@ -1,0 +1,16 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<path class="sbsnoq2jp"/>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:tools-fill-round" /></template>
+<style>
+.sbsnoq2jp {
+  fill: currentColor;
+  d: path("M8.883 8.703a5.73 5.73 0 0 1 .48-3.772A5.73 5.73 0 0 1 14.5 1.757c.617 0 1.231.098 1.816.294a1 1 0 0 1 .391 1.656L15.414 5L17 6.586l1.293-1.293a1 1 0 0 1 1.656.391c.196.585.294 1.199.294 1.816a5.73 5.73 0 0 1-3.174 5.137a5.73 5.73 0 0 1-3.772.48l-5.59 5.59a3.121 3.121 0 1 1-4.414-4.414Zm-5.176-6.41l3 3a.999.999 0 1 1-1.414 1.414l-3-3a.999.999 0 1 1 1.414-1.414m12.586 18.414l-2-2a1 1 0 0 1 0-1.414l3-3a1 1 0 0 1 1.414 0l2 2a3.121 3.121 0 1 1-4.414 4.414");
+}
+
+</style>

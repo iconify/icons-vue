@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="cuyn6tgcc"><path class="kxb14t88r"/><path class="j2ocj64rv"/></g>`;
+const content = `<g class="cuyn6tgcc"><path class="tckc00nel"/><path class="k_v93ubdp"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:shopping-bag-bulk-round" /></template>
 <style>
@@ -12,13 +12,13 @@ const content = `<g class="cuyn6tgcc"><path class="kxb14t88r"/><path class="j2oc
   fill: currentColor;
 }
 
-.j2ocj64rv {
-  d: path("M8 6a4 4 0 0 1 8 0a1 1 0 0 1-2 0a2 2 0 1 0-4 0a1 1 0 0 1-2 0");
+.k_v93ubdp {
+  d: path("M7.393 5.053A5 5 0 0 1 17 7a1 1 0 0 1-2 0a2.998 2.998 0 0 0-4.962-2.269A3 3 0 0 0 9 7a1 1 0 0 1-2 0c0-.67.132-1.329.393-1.947");
 }
 
-.kxb14t88r {
+.tckc00nel {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M4 10a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v7a5 5 0 0 1-1.464 3.536A5 5 0 0 1 15 22H9a5 5 0 0 1-5-5Z");
+  d: path("M4 11a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v6a5 5 0 0 1-1.464 3.536A5 5 0 0 1 15 22H9a5 5 0 0 1-5-5Z");
 }
 
 </style>

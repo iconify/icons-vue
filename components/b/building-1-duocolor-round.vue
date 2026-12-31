@@ -4,7 +4,7 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="opcwam8gv"/><path class="admnv1bfe"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="tgcl51bwp"/><path class="admnv1bfe"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:building-1-duocolor-round" /></template>
 <style>
@@ -20,9 +20,9 @@ const content = `<g class="nrj6p8qat"><path class="opcwam8gv"/><path class="admn
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.opcwam8gv {
+.tgcl51bwp {
   stroke-opacity: 0.4;
-  d: path("M12 10.6V4H9a4 4 0 0 0-4 4v12");
+  d: path("M12 10.6V7a3 3 0 0 0-3-3H8a3 3 0 0 0-3 3v13");
 }
 
 </style>

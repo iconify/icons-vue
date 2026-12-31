@@ -4,10 +4,14 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="ycvtv5baz"/><path class="zhrqf2vcz"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="xfh2-1vdb"/><path class="cdf9veber"/></g>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:star-half-duocolor-round" /></template>
 <style>
+.cdf9veber {
+  d: path("m18.5 9.5l2.51.359a.5.5 0 0 1 .283.848l-3.93 3.93a1 1 0 0 0-.278.87l.75 4.507a.51.51 0 0 1-.73.539l-4.658-2.33a1 1 0 0 0-.894 0l-4.659 2.33a.51.51 0 0 1-.73-.54l.751-4.505a1 1 0 0 0-.279-.872l-3.929-3.929a.5.5 0 0 1 .283-.848l5.491-.785a1 1 0 0 0 .753-.543l2.319-4.637a.5.5 0 0 1 .894 0l2.319 4.637a1 1 0 0 0 .753.543z");
+}
+
 .nrj6p8qat {
   fill: none;
   stroke: currentColor;
@@ -16,13 +20,9 @@ const content = `<g class="nrj6p8qat"><path class="ycvtv5baz"/><path class="zhrq
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.ycvtv5baz {
+.xfh2-1vdb {
   stroke-opacity: 0.4;
-  d: path("M12 3v15");
-}
-
-.zhrqf2vcz {
-  d: path("m12 3l3 6l7 1l-5 5l1 6l-6-3l-6 3l1-6l-5-5l7-1z");
+  d: path("M12 3.618v14.5");
 }
 
 </style>

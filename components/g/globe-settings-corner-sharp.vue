@@ -1,0 +1,20 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<path class="qag8rs7oo"/>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:globe-settings-corner-sharp" /></template>
+<style>
+.qag8rs7oo {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.706 9.71A9 9 0 0 0 12 3a9 9 0 0 0-9 9a9 9 0 0 0 6.285 8.583M12 3c-2.21 0-4 4.03-4 9c0 1.696.208 3.283.571 4.637M12 3c1.765 0 3.262 2.571 3.794 6.138M3 12h7.073M14 17a3 3 0 1 0 6 0a3 3 0 0 0-6 0m3-3v-1m2.598 2.5l.866-.5m-.866 3.5l.866.5M17 20v1m-2.598-2.5l-.866.5m.866-3.5l-.866-.5");
+}
+
+</style>

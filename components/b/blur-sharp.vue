@@ -1,0 +1,20 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<path class="m8peu54zp"/>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:blur-sharp" /></template>
+<style>
+.m8peu54zp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 7.5a.5.5 0 1 0 1 0a.5.5 0 0 0-1 0m.5 0h.01M7 12a.5.5 0 1 0 1 0a.5.5 0 0 0-1 0m.5 0h.01M7 16.5a.5.5 0 1 0 1 0a.5.5 0 0 0-1 0m.5 0h.01m3.99-9a.5.5 0 1 0 1 0a.5.5 0 0 0-1 0m.5 0h.01M11 12a1 1 0 1 0 2 0a1 1 0 0 0-2 0m.5 4.5a.5.5 0 1 0 1 0a.5.5 0 0 0-1 0m.5 0h.01m3.99-9a.5.5 0 1 0 1 0a.5.5 0 0 0-1 0m.5 0h.01M16 12a.5.5 0 1 0 1 0a.5.5 0 0 0-1 0m.5 0h.01M16 16.5a.5.5 0 1 0 1 0a.5.5 0 0 0-1 0m.5 0h.01M3 7.5h.01M21 7.5h-.01M7.5 3h.01M7.5 21h.01M3 12h.01M21 12h-.01M12 3h.01M12 21h.01M3 16.5h.01m17.99 0h-.01M16.5 3h.01m-.01 18h.01");
+}
+
+</style>

@@ -4,17 +4,17 @@ import { Icon } from '@iconify/css-vue';
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="bngo-yb3c"/>`;
+const content = `<path class="n2nz_34qi"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:police-station-alt-sharp" /></template>
 <style>
-.bngo-yb3c {
+.n2nz_34qi {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M3 21h18M5 21V3h14v18m-9 0v-4h4v4M12 6h3v2.625c0 2.063-1.312 3.375-3 4.125c-1.687-.75-3-2.062-3-4.125V6z");
+  d: path("M3 21h18M5 21V3h14v18m-9 0v-4h4v4M12 6q1.5 1.125 3 1.125v1.5c0 2.063-1.312 3.375-3 4.125c-1.687-.75-3-2.062-3-4.125v-1.5q1.5 0 3-1.125");
 }
 
 </style>

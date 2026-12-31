@@ -1,0 +1,20 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<path class="v-nnktbxd"/>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="coolicons:mistral" /></template>
+<style>
+.v-nnktbxd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5.9 12h12.2M5.9 15h1m4.6 0h1m4.6 0h1m-15 3h6.6m4.6 0h6.6M5.9 6h1m10.2 0h1M5.9 9h3.8m4.6 0h3.8");
+}
+
+</style>

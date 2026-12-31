@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/kubai-line",
   "type": "module",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "homepage": "https://icon-sets.iconify.design/kubai-line/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -4853,6 +4853,14 @@
     "./rotate-cw": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/r/rotate-cw.vue"
+    },
+    "./rotate-to-landscape": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/rotate-to-landscape.vue"
+    },
+    "./rotate-to-portrait": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/r/rotate-to-portrait.vue"
     },
     "./route": {
       "types": "./types/dd0bq22g.d.ts",

@@ -1,10 +1,10 @@
 <script setup>
 import { Icon } from '@iconify/css-vue';
-import '../../css/r/r-hpaybft.css';
+import '../../css/b/b4fqr2bot.css';
 
 const props = defineProps(["width","height"]);
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="r-hpaybft"/>`;
+const content = `<path class="b4fqr2bot"/>`;
 </script>
 <template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="tabler:user-x" /></template>

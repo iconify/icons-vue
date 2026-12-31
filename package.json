@@ -1,7 +1,7 @@
 {
   "name": "@iconify-vue/codex",
   "type": "module",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "homepage": "https://icon-sets.iconify.design/codex/",
   "bugs": "https://github.com/iconify/icons-vue/issues",
   "license": "MIT",
@@ -362,6 +362,10 @@
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/flag.vue"
     },
+    "./flame": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/f/flame.vue"
+    },
     "./flask": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/f/flask.vue"
@@ -381,6 +385,10 @@
     "./git-branch": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/g/git-branch.vue"
+    },
+    "./git-pull-request": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/g/git-pull-request.vue"
     },
     "./globe": {
       "types": "./types/dd0bq22g.d.ts",
@@ -457,6 +465,10 @@
     "./inbox": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/i/inbox.vue"
+    },
+    "./indent": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/i/indent.vue"
     },
     "./info": {
       "types": "./types/dd0bq22g.d.ts",
@@ -869,6 +881,10 @@
     "./video": {
       "types": "./types/dd0bq22g.d.ts",
       "default": "./components/v/video.vue"
+    },
+    "./video-off": {
+      "types": "./types/dd0bq22g.d.ts",
+      "default": "./components/v/video-off.vue"
     },
     "./volume": {
       "types": "./types/dd0bq22g.d.ts",

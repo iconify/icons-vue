@@ -1,0 +1,28 @@
+<script setup>
+import { Icon } from '@iconify/css-vue';
+
+const props = defineProps(["width","height"]);
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="gp_8x1bzb"><path class="cliv7kbvy"/><path class="rlmuanbbl"/></g>`;
+</script>
+<template><Icon :width="width" :height="height" :viewBox="viewBox" :content="content" fallback="keyline-icons:heart-x-sharp-fill" /></template>
+<style>
+.cliv7kbvy {
+  fill: currentColor;
+  d: path("M11.3505 21.7604C6.8469 17.9139 1 14.3082 1 8.75C1 5.1476 4.2844 2 8 2C9.4261 2 10.8308 2.479 12 3.2568C13.1692 2.479 14.5739 2 16 2C19.7156 2 23 5.1476 23 8.75C23 9.6569 22.8454 10.5123 22.5653 11.3247L22.3334 12L13 12L13 20.3972L11.6311 22Z");
+  stroke: none;
+}
+
+.gp_8x1bzb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.rlmuanbbl {
+  d: path("M15.7071 14.7071L22.2929 21.2929M22.2929 14.7071L15.7071 21.2929");
+}
+
+</style>
